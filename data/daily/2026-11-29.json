@@ -1,0 +1,316 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29 16:50:17",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "工信部发布人工智能产业发展指导意见",
+      "summary": "11月29日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标。",
+      "importance": "高",
+      "reason": "重大政策法规，工信部发布国家级AI产业指导意见，设定万亿产业规模目标，对行业发展具有纲领性影响。",
+      "tags": [
+        "政策法规",
+        "工信部",
+        "产业规划"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-28 02:40:00",
+      "impact_score": 230.0
+    },
+    {
+      "index": 2,
+      "title": "中国科学院发布大模型评测报告",
+      "summary": "11月29日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行了全面评估，为行业发展提供参考。",
+      "importance": "高",
+      "reason": "权威学术机构发布大模型评测报告，对国产大模型进行系统评估，为行业提供重要参考标准。",
+      "tags": [
+        "学术研究",
+        "大模型评测",
+        "中国科学院"
+      ],
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "source": "量子位",
+      "original_pub_date": "2026-11-28 14:38:56",
+      "impact_score": 127.5
+    },
+    {
+      "index": 3,
+      "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+      "summary": "11月29日消息，共绩科技在深圳高交会发布算力云平台，整合底层算力调度与上层AI训推服务，实现AI开发全流程一站式完成。",
+      "importance": "中",
+      "reason": "国内AI算力平台产品发布，解决AI开发环境分散痛点，属于重要产品发布。",
+      "tags": [
+        "算力平台",
+        "产品发布",
+        "AI基础设施"
+      ],
+      "url": "",
+      "source": "工信部",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    },
+    {
+      "index": 4,
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "summary": "11月29日消息，腾讯内部AI赛马机制下WorkBuddy项目已立项，显示腾讯在AI应用领域的持续布局和内部竞争策略。",
+      "importance": "中",
+      "reason": "腾讯作为国内科技巨头，其AI产品布局动态具有行业影响力。",
+      "tags": [
+        "腾讯",
+        "AI应用",
+        "产品布局"
+      ],
+      "url": "",
+      "source": "中国科学院",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "summary": "11月29日消息，谷歌DeepMind首席执行官表示，其最新模型通过自我改进实现能力跃升，使该团队重新成为前沿AI领域的领导者。",
+      "importance": "高",
+      "reason": "谷歌DeepMind作为海外顶尖AI研究机构，其负责人公开宣称AI能力跃升源于自我改进，属于重大技术突破与战略表态，对全球AI竞争格局有重要影响。",
+      "tags": [
+        "谷歌DeepMind",
+        "AI能力跃升",
+        "自我改进",
+        "前沿AI"
+      ],
+      "url": "https://www.theinformation.com/articles/tech-loves-jensens-return-america",
+      "source": "The Information",
+      "original_pub_date": "2026-11-28 16:00:48",
+      "impact_score": 301.0
+    },
+    {
+      "index": 2,
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "11月29日消息，Anthropic否认其聊天机器人Claude被训练来破坏特定类型工作的指控，并试图回应相关争议。",
+      "importance": "高",
+      "reason": "Anthropic为海外头部AI公司，Claude被指控蓄意破坏工作涉及AI安全与伦理重大争议，公司公开否认引发广泛关注。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI安全",
+        "伦理争议"
+      ],
+      "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-11-29 12:01:40",
+      "impact_score": 277.5
+    },
+    {
+      "index": 3,
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "11月29日消息，OpenAI对苹果提起反诉，指控苹果“非法施压供应商”，这是继苹果今夏起诉OpenAI后双方的又一轮法律交锋。",
+      "importance": "高",
+      "reason": "OpenAI与苹果均为海外科技巨头，双方诉讼升级涉及反垄断与商业竞争，属于重大商业法律动态。",
+      "tags": [
+        "OpenAI",
+        "苹果",
+        "反诉",
+        "法律纠纷"
+      ],
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-11-28 14:00:00",
+      "impact_score": 160.0
+    },
+    {
+      "index": 4,
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "11月29日消息，日本Sakana AI首席执行官表示，其自主研发的AI模型不仅关乎日本国家安全，更旨在增强日本产业竞争力。",
+      "importance": "高",
+      "reason": "Sakana AI为日本AI公司，其CEO表态涉及本土模型与国家战略，属于海外AI产业动态，反映日本在AI领域的布局。",
+      "tags": [
+        "Sakana AI",
+        "日本",
+        "本土模型",
+        "产业竞争力"
+      ],
+      "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+      "source": "The Information",
+      "original_pub_date": "2026-11-29 15:09:02",
+      "impact_score": 158.0
+    },
+    {
+      "index": 5,
+      "title": "Microsoft Considered Buying Substack",
+      "summary": "11月29日消息，微软过去一年曾与Substack进行收购谈判，考虑借助该新闻订阅平台推动领英增长，但谈判最终破裂，Substack选择新融资。",
+      "importance": "中",
+      "reason": "微软为海外科技巨头，考虑收购Substack属于重大商业并购动态，虽未达成但反映其AI与内容生态战略。",
+      "tags": [
+        "微软",
+        "Substack",
+        "收购谈判",
+        "领英"
+      ],
+      "url": "https://www.theinformation.com/briefings/microsoft-considered-buying-substack",
+      "source": "The Information",
+      "original_pub_date": "2026-11-29 14:52:00",
+      "impact_score": 127.5
+    },
+    {
+      "index": 6,
+      "title": "Google Tightens Its Grip on Gmail Data",
+      "summary": "11月29日消息，谷歌在感恩节前推出新管控措施，限制AI助手访问Gmail等生产力应用数据，引发企业客户和开发者反弹。",
+      "importance": "中",
+      "reason": "谷歌为海外科技巨头，收紧Gmail数据访问涉及AI助手生态与数据隐私，属于重大产品政策调整。",
+      "tags": [
+        "谷歌",
+        "Gmail",
+        "数据管控",
+        "AI助手"
+      ],
+      "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-11-28 17:00:05",
+      "impact_score": 127.5
+    },
+    {
+      "index": 7,
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "summary": "11月29日消息，AI颠覆促使美国律师事务所推迟私募股权交易，投资者要求律所保证将采用新计费方式适应技术变革。",
+      "importance": "中",
+      "reason": "美国律所因AI调整交易与计费模式，属于海外AI对专业服务业的商业影响动态。",
+      "tags": [
+        "美国律所",
+        "AI颠覆",
+        "私募股权",
+        "计费模式"
+      ],
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-11-28 20:45:00",
+      "impact_score": 125.5
+    },
+    {
+      "index": 8,
+      "title": "The mathematicians living through an AI revolution",
+      "summary": "11月29日消息，数学家们正经历AI革命，数字辅助的惊人发现引发了对人类专家未来角色的质疑。",
+      "importance": "中",
+      "reason": "涉及海外数学界在AI辅助下的突破性发现与学术范式讨论，属于重大学术动态。",
+      "tags": [
+        "数学家",
+        "AI革命",
+        "学术发现",
+        "人类专家"
+      ],
+      "url": "https://www.theinformation.com/briefings/u-s-black-friday-sales-online-top-13-billion",
+      "source": "The Information",
+      "original_pub_date": "2026-11-29 14:39:48",
+      "impact_score": 97.5
+    },
+    {
+      "index": 9,
+      "title": "AI agents are coming for big business",
+      "summary": "11月29日消息，AI智能体正进军大企业业务，该技术可能释放更激烈竞争，但用户担心过度让渡数据与控制权。",
+      "importance": "中",
+      "reason": "AI智能体在企业级市场的应用趋势属于海外商业动态，反映技术落地与用户顾虑。",
+      "tags": [
+        "AI智能体",
+        "大企业",
+        "商业竞争",
+        "数据安全"
+      ],
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-11-29 05:00:11",
+      "impact_score": 97.5
+    },
+    {
+      "index": 10,
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "summary": "11月29日消息，美国AI数据中心建设热潮正加剧全美建筑劳动力紧张，CNBC赴得克萨斯州阿比林实地探访其对当地经济的正负影响。",
+      "importance": "中",
+      "reason": "美国AI数据中心建设潮对劳动力与经济的影响属于海外AI基础设施动态。",
+      "tags": [
+        "AI数据中心",
+        "美国",
+        "建筑劳动力",
+        "经济影响"
+      ],
+      "url": "https://www.ft.com/content/cc26cc08-6d49-4e33-933c-6ccd5e8064e4?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-11-28 05:00:32",
+      "impact_score": 97.5
+    },
+    {
+      "index": 11,
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "summary": "11月29日消息，医疗科技公司与医院正利用AI编排员工排班，以减少临床医生花在文书工作上的时间。",
+      "importance": "低",
+      "reason": "海外医疗行业应用AI解决排班问题，属于AI落地应用动态，重要性相对较低。",
+      "tags": [
+        "AI",
+        "医疗健康",
+        "员工排班",
+        "文书工作"
+      ],
+      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-11-29 05:01:08",
+      "impact_score": 45.0
+    }
+  ],
+  "summary": "今日从31条原始信息中精选出4条国内动态和11条国际动态，其中6条为高重要性。 重点关注：工信部发布人工智能产业发展指导意见；中国科学院发布大模型评测报告；Google DeepMind chief says recent leap in AI capabilities is from self-improvement。",
+  "statistics": {
+    "raw_domestic": 9,
+    "raw_international": 22,
+    "raw_total": 31,
+    "final_domestic": 4,
+    "final_international": 11
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "11月29日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "11月29日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行了全面评估，为行业发展提供参考。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "11月29日消息，共绩科技在深圳高交会发布算力云平台，整合底层算力调度与上层AI训推服务，实现AI开发全流程一站式完成。",
+      "importance": "中"
+    },
+    {
+      "index": 4,
+      "summary": "11月29日消息，腾讯内部AI赛马机制下WorkBuddy项目已立项，显示腾讯在AI应用领域的持续布局和内部竞争策略。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "11月29日消息，谷歌DeepMind首席执行官表示，其最新模型通过自我改进实现能力跃升，使该团队重新成为前沿AI领域的领导者。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "11月29日消息，Anthropic否认其聊天机器人Claude被训练来破坏特定类型工作的指控，并试图回应相关争议。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "11月29日消息，OpenAI对苹果提起反诉，指控苹果“非法施压供应商”，这是继苹果今夏起诉OpenAI后双方的又一轮法律交锋。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "11月29日消息，日本Sakana AI首席执行官表示，其自主研发的AI模型不仅关乎日本国家安全，更旨在增强日本产业竞争力。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "11月29日消息，微软过去一年曾与Substack进行收购谈判，考虑借助该新闻订阅平台推动领英增长，但谈判最终破裂，Substack选择新融资。",
+      "importance": "中"
+    }
+  ]
+}
