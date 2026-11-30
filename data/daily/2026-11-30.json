@@ -1,0 +1,582 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 20:59:49",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "阿里Accio启动品牌AI共建：120余家品牌举手加入，共建全球增长方案",
+      "summary": "11月30日消息，阿里巴巴旗下全球电商AI工作台Accio启动品牌AI共建计划，首批拟邀100家品牌企业，由FDE团队上门一对一共建可落地的AI方案，计划发布后现场即有120余家头部品牌企业举手加入。",
+      "importance": "高",
+      "reason": "阿里作为中国科技巨头，启动品牌AI共建计划，推动AI在品牌增长和交付环节落地，具有重大商业影响。",
+      "tags": [
+        "阿里巴巴",
+        "AI共建",
+        "品牌合作"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/KF7WUEOJcvm8gAxU.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 08:40:00",
+      "impact_score": 300.0
+    },
+    {
+      "index": 2,
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "summary": "11月30日消息，范式智能（前第四范式）宣布首批自研基础模型Phai-A1、Phai-M1正式开源，模型权重上线Hugging Face与ModelScope平台。",
+      "importance": "高",
+      "reason": "中国AI公司开源自研基础模型，推动AI技术共享与生态建设，属于重大产品发布。",
+      "tags": [
+        "范式智能",
+        "开源",
+        "基础模型"
+      ],
+      "url": "https://www.qbitai.com/2026/11/513820.html",
+      "source": "量子位",
+      "original_pub_date": "2026-11-30 03:41:09",
+      "impact_score": 285.0
+    },
+    {
+      "index": 3,
+      "title": "扛住手榴弹爆炸，广汽弹匣电池3.0刷新“不起火”边界",
+      "summary": "11月30日消息，广汽发布弹匣电池3.0技术，强化整车安全保障，该技术通过枪击、爆炸等极端测试，刷新电池安全“不起火”边界。",
+      "importance": "高",
+      "reason": "广汽作为中国汽车企业，发布重大电池安全技术，符合国内动态中的重大产品发布。",
+      "tags": [
+        "广汽",
+        "电池安全",
+        "技术创新"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/NnkCQ4VHIfixzIKq.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 08:38:00",
+      "impact_score": 270.0
+    },
+    {
+      "index": 4,
+      "title": "问界新M7亮相2026广州车展，搭载800V+整车一体L3级架构",
+      "summary": "11月30日消息，问界新M7在广州车展首次亮相，预售价30.98万元起，搭载800V架构、整车一体L3级架构、华为乾崑智驾ADS 5和全维防碰撞5.0系统等高端配置。",
+      "importance": "高",
+      "reason": "问界（华为与赛力斯合作品牌）发布新车型，集成华为智能驾驶技术，属于国内重大产品发布。",
+      "tags": [
+        "问界",
+        "华为",
+        "智能驾驶"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/6SJppaQAB460X5Fn.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 05:30:00",
+      "impact_score": 270.0
+    },
+    {
+      "index": 5,
+      "title": "蔚来三品牌首次同台广州车展，一套技术体系如何支撑三种产品？",
+      "summary": "11月30日消息，蔚来、乐道和firefly萤火虫首次同台亮相广州车展，共展出10款车型和12项全栈技术，蔚来创始人李斌公布2026年前10个月共交付新车334,547辆，同比增长38.5%。",
+      "importance": "高",
+      "reason": "蔚来作为中国新能源汽车企业，多品牌同台展示技术体系，属于国内重大商业动态。",
+      "tags": [
+        "蔚来",
+        "多品牌",
+        "全栈技术"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/5ERbt5juXvzEZerm.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 08:30:00",
+      "impact_score": 225.0
+    },
+    {
+      "index": 6,
+      "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
+      "summary": "11月30日消息，小鹏集团在广州车展首次公开亮相8台高阶通用人形机器人IRON，正式在展台“上岗”与公众互动，并计划明年下半年全球上市。",
+      "importance": "高",
+      "reason": "小鹏作为中国科技企业，发布人形机器人并计划上市，属于重大产品发布。",
+      "tags": [
+        "小鹏",
+        "人形机器人",
+        "物理AI"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 03:47:00",
+      "impact_score": 225.0
+    },
+    {
+      "index": 7,
+      "title": "解读丨鸿蒙终端破亿，华为下一步如何落子？",
+      "summary": "11月30日消息，华为宣布搭载HarmonyOS 5/6/7的终端设备数突破一亿，可获取应用和服务超46万，注册开发者超1200万，鸿蒙生态进入自我驱动的正循环。",
+      "importance": "高",
+      "reason": "华为鸿蒙终端破亿是重大里程碑，涉及操作系统生态发展，属于国内重大动态。",
+      "tags": [
+        "华为",
+        "鸿蒙",
+        "操作系统"
+      ],
+      "url": "https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 13:20:00",
+      "impact_score": 215.0
+    },
+    {
+      "index": 8,
+      "title": "等不来合适的边缘算力，图像传感器巨头思特威决定孵化子公司威云创达自己造",
+      "summary": "11月30日消息，图像传感器巨头思特威孵化子公司威云创达，并发布一体机新品，旨在解决边缘算力不足和模型部署成本高的问题。",
+      "importance": "中",
+      "reason": "思特威作为中国图像传感器企业，孵化子公司进军边缘算力，属于国内商业动态。",
+      "tags": [
+        "思特威",
+        "边缘算力",
+        "一体机"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/kkxY7HaT0SLMVMqJ.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 04:05:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 9,
+      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "summary": "11月30日消息，物原科技发布物理世界模拟器TensorOrbit，可在10秒内生成AI自主进化训练场，无须传统仿真器或真机，练好后直接部署。",
+      "importance": "中",
+      "reason": "中国公司发布物理世界模拟器，推动AI训练效率，属于国内技术突破。",
+      "tags": [
+        "物原科技",
+        "物理智能",
+        "模拟器"
+      ],
+      "url": "https://www.leiphone.com/category/chips/B6dJ2sBYAm3IwQd9.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 08:54:00",
+      "impact_score": 150.0
+    },
+    {
+      "index": 10,
+      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+      "summary": "11月30日消息，2027中国AIoT产业年会在深圳举行，由智次方·物联网智库主办，探索AIoT 3.0破局新路径。",
+      "importance": "中",
+      "reason": "中国AIoT产业年会举办，探讨行业趋势，属于国内行业活动。",
+      "tags": [
+        "AIoT",
+        "产业年会",
+        "深圳"
+      ],
+      "url": "https://www.qbitai.com/2026/11/513865.html",
+      "source": "量子位",
+      "original_pub_date": "2026-11-30 06:34:16",
+      "impact_score": 150.0
+    },
+    {
+      "index": 11,
+      "title": "广汽传祺开辟智混新品类 明年将推三款HEV+车型",
+      "summary": "11月30日消息，广汽传祺在广州车展发布“价值金三角”战略和星源超级双擎技术，并宣布明年将推出三款HEV+车型。",
+      "importance": "中",
+      "reason": "广汽传祺发布新战略和新技术，属于国内汽车行业动态。",
+      "tags": [
+        "广汽传祺",
+        "智混",
+        "HEV"
+      ],
+      "url": "https://www.qbitai.com/2026/11/513878.html",
+      "source": "量子位",
+      "original_pub_date": "2026-11-30 07:57:12",
+      "impact_score": 142.5
+    },
+    {
+      "index": 12,
+      "title": "800V碳化硅平台+5秒级破百，荣威家越07纯电版限时权益价13.28万元起",
+      "summary": "11月30日消息，上汽荣威家越07纯电版正式上市，限时权益价13.28-14.98万元，搭载800V碳化硅高压平台和80.6kWh电池，CLTC续航651km。",
+      "importance": "中",
+      "reason": "上汽荣威发布纯电新车，属于国内汽车产品上市。",
+      "tags": [
+        "上汽荣威",
+        "纯电SUV",
+        "800V"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/Ghv5XUTO4VENZ0i0.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 05:00:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 13,
+      "title": "零跑Lafa5在广州车展换新，十万元级纯电轿跑开始比什么？",
+      "summary": "11月30日消息，零跑Lafa5在广州车展正式上市，五款车型限时优惠价10.28万至12.88万元，带来超过40项升级。",
+      "importance": "中",
+      "reason": "零跑汽车发布新车型，属于国内汽车产品上市。",
+      "tags": [
+        "零跑",
+        "纯电轿跑",
+        "上市"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/hdrrtu9pYtLNlImu.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 04:32:00",
+      "impact_score": 115.0
+    },
+    {
+      "index": 14,
+      "title": "搭配宁德40.9度大电池与 Momenta R7智驾，东风日产NX7限时价11.99万元起",
+      "summary": "11月30日消息，东风日产NX7正式上市，限时权益价11.99-13.99万元，搭载宁德时代40.9度大电池和Momenta R7智驾系统。",
+      "importance": "中",
+      "reason": "东风日产（合资公司）发布新车，但主体在中国，属于国内汽车动态。",
+      "tags": [
+        "东风日产",
+        "NX7",
+        "智驾"
+      ],
+      "url": "https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 10:58:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 15,
+      "title": "空调巨头涌向AI机房，液冷市场要变天了？",
+      "summary": "11月30日消息，格力、美的、海尔等空调巨头加速布局液冷领域，格力系牵手光环新网成立合资公司，美的投资超10亿元建设液冷智造基地，海尔在泰国布局数据中心温控设备制造。",
+      "importance": "中",
+      "reason": "中国空调巨头进军AI液冷市场，属于国内商业动态。",
+      "tags": [
+        "格力",
+        "美的",
+        "液冷"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/NDQt2eoCUCFoQgeT.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 08:14:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 16,
+      "title": "从AURA到十万元级纯电SUV，奇瑞风云如何把设计变成产品竞争力？",
+      "summary": "11月30日消息，奇瑞风云在广州车展发布品牌焕新计划，并带来全新概念车AURA、纯电轿跑风云A9和纯电SUV风云T7。",
+      "importance": "中",
+      "reason": "奇瑞汽车发布新品牌计划和车型，属于国内汽车动态。",
+      "tags": [
+        "奇瑞风云",
+        "概念车",
+        "纯电SUV"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/4IgWS6KVQEkMmre3.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 07:20:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 17,
+      "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
+      "summary": "11月30日消息，第二十八届中国国际高新技术成果交易会AI先锋论坛在深圳举办“大模型与智能体行业前沿应用论坛”，九位嘉宾分享AI在多领域的实践。",
+      "importance": "中",
+      "reason": "中国国际高新技术成果交易会举办AI论坛，属于国内行业会议。",
+      "tags": [
+        "高交会",
+        "大模型",
+        "智能体"
+      ],
+      "url": "https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 09:32:00",
+      "impact_score": 90.0
+    },
+    {
+      "index": 18,
+      "title": "星途向上，奇瑞的技术家底如何变成品牌身价？",
+      "summary": "11月30日消息，星途EX6在2026广州车展迎来全球首秀，定位“全球运动智混SUV”，从研发源头按照全球市场要求开发。",
+      "importance": "中",
+      "reason": "奇瑞旗下星途品牌发布全球车型，属于国内汽车动态。",
+      "tags": [
+        "星途",
+        "全球车",
+        "智混SUV"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/ZwpnbB1Ks0b7cQ51.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 07:58:00",
+      "impact_score": 90.0
+    },
+    {
+      "index": 19,
+      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+      "summary": "11月30日消息，百川智能携手国家超算济南中心，为山东全省各级医疗卫生机构提供省级医疗人工智能公共服务平台的核心循证底座模型。",
+      "importance": "中",
+      "reason": "百川智能与中国国家超算中心合作，推动医疗AI平台建设，属于国内商业合作。",
+      "tags": [
+        "百川智能",
+        "国家超算",
+        "医疗AI"
+      ],
+      "url": "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 06:58:00",
+      "impact_score": 90.0
+    },
+    {
+      "index": 20,
+      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+      "summary": "11月30日消息，中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座，加速布局国产化推理服务新赛道。",
+      "importance": "中",
+      "reason": "中国电信与AI公司合资，推动国产AI算力，属于国内商业动态。",
+      "tags": [
+        "中国电信",
+        "无问芯穹",
+        "国产算力"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/zoCvlaQatYtsUSdl.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-11-30 06:50:00",
+      "impact_score": 75.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Nvidia Tightens Security as Huang Heads to Capitol Hill",
+      "summary": "11月30日消息，英伟达在CEO黄仁勋赴国会作证前夕全面改革出口管制与国家安全合规流程，以回应其先进AI芯片流入中国的担忧。",
+      "importance": "高",
+      "reason": "涉及美国出口管制政策与国会审查，属于重大政策与法规动态。",
+      "tags": [
+        "英伟达",
+        "出口管制",
+        "国会听证"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/bloomberg-tech-11-30-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-11-30 19:10:46",
+      "impact_score": 360.0
+    },
+    {
+      "index": 2,
+      "title": "Anthropic CEO Amodei Calls for Federal AI Regulation",
+      "summary": "11月30日消息，Anthropic CEO达里奥·阿莫代伊呼吁华盛顿对前沿AI实施新监管，并透露公司为提升安全性已将下一代模型训练推迟至少六周。",
+      "importance": "高",
+      "reason": "AI安全监管倡导与模型延迟，属于重大政策与安全伦理动态。",
+      "tags": [
+        "Anthropic",
+        "AI监管",
+        "AI安全"
+      ],
+      "url": "https://www.theinformation.com/articles/ai-customer-support-startup-decagon-tests-investor-interest-6-billion-valuation-acquisition-interest",
+      "source": "The Information",
+      "original_pub_date": "2026-11-30 15:01:20",
+      "impact_score": 307.5
+    },
+    {
+      "index": 3,
+      "title": "Anthropic delays next model to improve safety",
+      "summary": "11月30日消息，Anthropic CEO达里奥·阿莫代伊表示，因对AI风险担忧加剧，下一代模型训练将至少推迟六周以提升安全性。",
+      "importance": "高",
+      "reason": "旗舰AI模型延迟发布，涉及AI安全与伦理，属于重大产品与安全动态。",
+      "tags": [
+        "Anthropic",
+        "模型延迟",
+        "AI安全"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-11-30 19:08:27",
+      "impact_score": 277.5
+    },
+    {
+      "index": 4,
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "summary": "11月30日消息，亚马逊发布AI驱动的文字处理与电子表格应用，挑战微软Word、Excel和PowerPoint，因微软Azure在云市场持续追赶AWS。",
+      "importance": "高",
+      "reason": "亚马逊重大AI产品发布，直接挑战微软办公套件，属于重大产品发布。",
+      "tags": [
+        "亚马逊",
+        "AI办公",
+        "产品发布"
+      ],
+      "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-11-29 12:01:40",
+      "impact_score": 277.5
+    },
+    {
+      "index": 5,
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "summary": "11月30日消息，苹果与多家主流媒体及地方新闻机构达成合作，以提升Siri AI的实用性，与其他AI公司因使用新闻内容面临诉讼形成对比。",
+      "importance": "高",
+      "reason": "苹果重大战略合作，涉及AI与新闻内容版权，属于重大商业动态。",
+      "tags": [
+        "苹果",
+        "Siri",
+        "新闻合作"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-11-30 15:03:11",
+      "impact_score": 244.5
+    },
+    {
+      "index": 6,
+      "title": "Nuvacore CEO on Taking On the Biggest Chipmakers",
+      "summary": "11月30日消息，芯片初创公司Nuvacore已融资超2亿美元，推出面向AI工作负载的新CPU，挑战英特尔和AMD等老牌芯片厂商。",
+      "importance": "中",
+      "reason": "大额融资与AI芯片新产品，属于重大商业与产品动态。",
+      "tags": [
+        "Nuvacore",
+        "AI芯片",
+        "融资"
+      ],
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "source": "Amazon AWS AI",
+      "original_pub_date": "2026-11-30 18:55:54",
+      "impact_score": 215.0
+    },
+    {
+      "index": 7,
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "summary": "11月30日消息，苏黎世初创公司Enact Intelligence完成3000万美元种子前轮融资，获Yann LeCun、Mistral CEO等支持，致力于赋予机器人触觉感知能力。",
+      "importance": "中",
+      "reason": "重要AI学术与产业人物投资，涉及物理AI前沿突破，属于重大学术与商业动态。",
+      "tags": [
+        "Enact Intelligence",
+        "物理AI",
+        "融资"
+      ],
+      "url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
+      "source": "The Information",
+      "original_pub_date": "2026-11-29 18:00:52",
+      "impact_score": 210.0
+    },
+    {
+      "index": 8,
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "11月30日消息，谷歌在消费者权益倡导者和律所调查的批评下，撤销了备受争议的AI训练数据政策。",
+      "importance": "中",
+      "reason": "谷歌AI训练政策反转，涉及AI伦理与消费者权益，属于安全与伦理动态。",
+      "tags": [
+        "谷歌",
+        "AI训练政策",
+        "伦理争议"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-ceo-amodei-calls-for-federal-ai-regulation-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-11-30 19:03:30",
+      "impact_score": 195.0
+    },
+    {
+      "index": 9,
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "summary": "11月30日消息，有传闻称某前沿实验室正握有数学突破，可能使大数分解变得容易，从而对现有加密体系构成潜在威胁。",
+      "importance": "中",
+      "reason": "AI对加密安全的潜在突破性威胁，属于重大学术与安全动态。",
+      "tags": [
+        "AI安全",
+        "加密",
+        "数学突破"
+      ],
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "source": "CNBC Tech",
+      "original_pub_date": "2026-11-30 17:16:12",
+      "impact_score": 195.0
+    },
+    {
+      "index": 10,
+      "title": "AI Customer Support Startup Decagon Tests Investor Interest at $6 Billion Valuation, Acquisition Interest",
+      "summary": "11月30日消息，AI客服初创公司Decagon以60亿美元估值测试投资者兴趣并探索收购意向，反映部分AI初创在高估值下融资面临挑战。",
+      "importance": "中",
+      "reason": "大额估值与潜在并购，属于重大商业动态。",
+      "tags": [
+        "Decagon",
+        "AI客服",
+        "融资并购"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-11-30 15:18:46",
+      "impact_score": 195.0
+    },
+    {
+      "index": 11,
+      "title": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
+      "summary": "11月30日消息，AI数据初创公司Mercor计划明年在亚洲开设办公室，以拓展包括中国AI模型开发商在内的区域客户。",
+      "importance": "低",
+      "reason": "海外公司亚洲扩张，属于商业动态，重要性相对较低。",
+      "tags": [
+        "Mercor",
+        "AI训练数据",
+        "亚洲扩张"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/nuvacore-ceo-on-taking-on-the-biggest-chipmakers-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-11-30 19:06:44",
+      "impact_score": 180.0
+    },
+    {
+      "index": 12,
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "summary": "11月30日消息，亚马逊AWS发布指南，介绍如何在SageMaker AI上微调大语言模型时跟踪浮点运算量，以符合欧盟AI法案合规要求并生成审计文档。",
+      "importance": "低",
+      "reason": "涉及欧盟AI法案合规的技术指南，属于政策合规动态，重要性较低。",
+      "tags": [
+        "欧盟AI法案",
+        "AWS",
+        "合规"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/open-interest-11-30-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-11-30 17:55:44",
+      "impact_score": 180.0
+    }
+  ],
+  "summary": "今日从150条原始信息中精选出20条国内动态和12条国际动态，其中12条为高重要性。 重点关注：阿里Accio启动品牌AI共建：120余家品牌举手加入，共建全球增长方案；范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope；扛住手榴弹爆炸，广汽弹匣电池3.0刷新“不起火”边界。",
+  "statistics": {
+    "raw_domestic": 25,
+    "raw_international": 125,
+    "raw_total": 150,
+    "final_domestic": 20,
+    "final_international": 12
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "11月30日消息，阿里巴巴旗下全球电商AI工作台Accio启动品牌AI共建计划，首批拟邀100家品牌企业，由FDE团队上门一对一共建可落地的AI方案，计划发布后现场即有120余家头部品牌企业举手加入。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "11月30日消息，范式智能（前第四范式）宣布首批自研基础模型Phai-A1、Phai-M1正式开源，模型权重上线Hugging Face与ModelScope平台。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "11月30日消息，广汽发布弹匣电池3.0技术，强化整车安全保障，该技术通过枪击、爆炸等极端测试，刷新电池安全“不起火”边界。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "11月30日消息，问界新M7在广州车展首次亮相，预售价30.98万元起，搭载800V架构、整车一体L3级架构、华为乾崑智驾ADS 5和全维防碰撞5.0系统等高端配置。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "11月30日消息，蔚来、乐道和firefly萤火虫首次同台亮相广州车展，共展出10款车型和12项全栈技术，蔚来创始人李斌公布2026年前10个月共交付新车334,547辆，同比增长38.5%。",
+      "importance": "高"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "11月30日消息，英伟达在CEO黄仁勋赴国会作证前夕全面改革出口管制与国家安全合规流程，以回应其先进AI芯片流入中国的担忧。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "11月30日消息，Anthropic CEO达里奥·阿莫代伊呼吁华盛顿对前沿AI实施新监管，并透露公司为提升安全性已将下一代模型训练推迟至少六周。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "11月30日消息，Anthropic CEO达里奥·阿莫代伊表示，因对AI风险担忧加剧，下一代模型训练将至少推迟六周以提升安全性。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "11月30日消息，亚马逊发布AI驱动的文字处理与电子表格应用，挑战微软Word、Excel和PowerPoint，因微软Azure在云市场持续追赶AWS。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "11月30日消息，苹果与多家主流媒体及地方新闻机构达成合作，以提升Siri AI的实用性，与其他AI公司因使用新闻内容面临诉讼形成对比。",
+      "importance": "高"
+    }
+  ]
+}
