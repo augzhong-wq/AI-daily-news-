@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03 10:01:15",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "安谋科技与清华AIR合作启航，聚焦视觉感知前沿技术",
+      "summary": "12月3日消息，安谋科技与清华大学智能产业研究院签署研究项目合作协议，围绕视觉感知模型、AI计算、AI Agent等关键技术方向展开合作，深化产学研协同创新，加速AI技术向具身智能等物理世界应用场景延伸。",
+      "importance": "高",
+      "reason": "国内领先芯片IP公司与顶尖高校研究机构合作，聚焦AI前沿技术，产学研协同创新，对产业应用有重要推动作用。",
+      "tags": [
+        "合作",
+        "视觉感知",
+        "AI计算",
+        "具身智能"
+      ],
+      "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-02 10:23:00",
+      "impact_score": 375.0
+    },
+    {
+      "index": 2,
+      "title": "智谱GLM-5.4上架百度词元所",
+      "summary": "12月3日消息，智谱新一代旗舰模型GLM-5.4正式上线百度词元所模型市场，该模型采用Loop Transformer架构，新增视觉理解能力，支持100万tokens上下文窗口，百度词元所与智谱深度合作提供可信模型服务。",
+      "importance": "高",
+      "reason": "国内重要大模型发布并上线模型市场，展示技术突破和商业合作，对AI开发者生态有积极影响。",
+      "tags": [
+        "大模型",
+        "发布",
+        "合作",
+        "视觉理解"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-02 03:53:00",
+      "impact_score": 315.0
+    },
+    {
+      "index": 3,
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "summary": "12月3日消息，元点科技在北京举办发布会，全球首发物理AI操作系统Matrix OS 1.0，推动物理AI数据供应迈向规模化，为具身智能等领域提供数据支撑。",
+      "importance": "高",
+      "reason": "国内公司发布物理AI操作系统，瞄准数据供应规模化，对具身智能发展有基础设施意义。",
+      "tags": [
+        "物理AI",
+        "操作系统",
+        "发布",
+        "数据供应"
+      ],
+      "url": "https://www.leiphone.com/category/ai/CibWe2P4OqaoAw6A.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-02 02:48:00",
+      "impact_score": 300.0
+    },
+    {
+      "index": 4,
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "summary": "12月3日消息，上海创智学院学生团队从零训练出千亿级开源基础模型，跻身300B量级第一梯队，展现国内高校在开源大模型领域的研发实力。",
+      "importance": "高",
+      "reason": "国内高校学生团队成功训练千亿级开源模型，体现学术机构在大模型研发上的突破，对开源生态有贡献。",
+      "tags": [
+        "开源",
+        "大模型",
+        "学术突破",
+        "高校"
+      ],
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-02 06:22:10",
+      "impact_score": 285.0
+    },
+    {
+      "index": 5,
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "summary": "12月3日消息，OmAI联汇完成新一轮融资，以端侧原生多模态基础模型推动人工智能在真实物理世界的规模化落地，加速领跑物理AI基础模型赛道。",
+      "importance": "高",
+      "reason": "国内物理AI基础模型公司获得融资，显示资本对端侧多模态AI的关注，推动技术落地。",
+      "tags": [
+        "融资",
+        "物理AI",
+        "多模态",
+        "端侧"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-02 09:44:00",
+      "impact_score": 255.0
+    },
+    {
+      "index": 6,
+      "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+      "summary": "12月3日消息，PICO正式发布全新分体式MR设备PICO Space Pro，以双芯分体式架构实现264克轻量化佩戴和全链路AI能力落地，重构MR产品体验，推动空间智能融入日常工作与生活。",
+      "importance": "高",
+      "reason": "国内公司发布旗舰MR设备，集成AI能力，对空间计算和智能硬件市场有重要影响。",
+      "tags": [
+        "MR设备",
+        "发布",
+        "空间智能",
+        "AI能力"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-03 07:08:00",
+      "impact_score": 210.0
+    },
+    {
+      "index": 7,
+      "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+      "summary": "12月3日消息，清华系具身大脑公司千诀的PoliAct在长程任务榜单LADDER-Lite上以75.7%的成绩登顶，跑通具身智能第三条路，展示国内在具身智能领域的领先实力。",
+      "importance": "中",
+      "reason": "国内具身智能公司在国际榜单取得最高成绩，体现技术突破，对具身智能发展有推动作用。",
+      "tags": [
+        "具身智能",
+        "榜单",
+        "技术突破",
+        "清华系"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-02 04:23:00",
+      "impact_score": 210.0
+    },
+    {
+      "index": 8,
+      "title": "Astra 冲击下具身需要什么数据？自变量：只堆数量做不出好模型",
+      "summary": "12月3日消息，自变量在深圳举办开发者生态大会，发布具身基础模型WALL-OSS-1.0，通过API和Agent控制机械臂，将任务开发时间节省100倍，强调数据质量而非数量对具身模型的重要性。",
+      "importance": "中",
+      "reason": "国内具身智能公司发布基础模型并举办黑客松，推动开发者生态，对具身智能落地有探索意义。",
+      "tags": [
+        "具身智能",
+        "基础模型",
+        "开发者生态",
+        "数据质量"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-03 03:44:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 9,
+      "title": "NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人",
+      "summary": "12月3日消息，NeurIPS 2026首次跨三洲办会，清华大学刘铁岩成为首位以国内高校在职学者身份在NeurIPS主会场进行特邀演讲的学者，彰显国内AI学术影响力提升。",
+      "importance": "中",
+      "reason": "国内学者首次在NeurIPS主会场特邀演讲，体现中国AI学术界的国际认可，对学术交流有积极意义。",
+      "tags": [
+        "学术会议",
+        "特邀演讲",
+        "NeurIPS",
+        "学者"
+      ],
+      "url": "https://www.qbitai.com/2026/12/514476.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-02 06:36:55",
+      "impact_score": 170.0
+    },
+    {
+      "index": 10,
+      "title": "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
+      "summary": "12月3日消息，阿里出身的盖坤、周畅、张迪分别执掌快手可灵、字节Seedance、阿里HappyHorse，形成多模态视频生成赛道三强竞速格局，展现阿里系人才在国内AI视频领域的广泛影响力。",
+      "importance": "中",
+      "reason": "国内多模态视频生成领域的重要人才流动和竞争格局，反映行业热度，对技术竞速有观察价值。",
+      "tags": [
+        "多模态",
+        "视频生成",
+        "人才流动",
+        "竞争"
+      ],
+      "url": "https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-02 09:32:00",
+      "impact_score": 165.0
+    },
+    {
+      "index": 11,
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "summary": "12月3日消息，12月成都将举办中国AI产业重要活动，汇聚国内AI力量，一次性展示中国人工智能全貌，成为观察中国AI硬实力的关键窗口。",
+      "importance": "中",
+      "reason": "国内AI产业重要会议活动，集中展示中国AI成果，对行业交流有推动作用。",
+      "tags": [
+        "AI活动",
+        "成都",
+        "产业展示"
+      ],
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-03 04:59:37",
+      "impact_score": 135.0
+    },
+    {
+      "index": 12,
+      "title": "买得到模型，管不好数据：AI时代存储厂商的新生意",
+      "summary": "12月3日消息，联想凌拓首席执行官杨旭指出，随着Agent进入企业业务流程，存储厂商需要帮助企业治理和利用历史数据训练专有模型，数据质量成为模型能力天花板，存储厂商迎来新生意机会。",
+      "importance": "中",
+      "reason": "国内存储厂商在AI时代的数据管理新机遇，涉及企业AI落地痛点，对产业有启示意义。",
+      "tags": [
+        "存储",
+        "数据治理",
+        "企业AI",
+        "联想凌拓"
+      ],
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-02 06:04:44",
+      "impact_score": 127.5
+    },
+    {
+      "index": 13,
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "summary": "12月3日消息，中国AI数据公司对标200亿美元独角兽Mercor，在高阶数据领域实现10倍增长，改变AI数据行业游戏规则，展现国内数据服务商的竞争力。",
+      "importance": "中",
+      "reason": "国内AI数据公司高速增长，对标国际独角兽，反映数据服务赛道活力，对行业格局有影响。",
+      "tags": [
+        "AI数据",
+        "增长",
+        "独角兽",
+        "数据服务"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/BEeVM2flxV7AhyWb.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-03 04:07:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 14,
+      "title": "ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计",
+      "summary": "12月3日消息，ACM MM 2026最佳论文DesignAsCode提出将设计需求拆解为可编辑HTML/CSS代码并迭代修正的方法，重新定义AI海报设计，提升生成结果的结构可编辑性。",
+      "importance": "中",
+      "reason": "国内团队获得ACM MM最佳论文，在AI设计领域提出创新方法，学术突破有应用价值。",
+      "tags": [
+        "学术论文",
+        "最佳论文",
+        "AI设计",
+        "ACM MM"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/OyjRVsXj8KPcql7F.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-03 01:31:00",
+      "impact_score": 120.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Huang admits Nvidia chips were smuggled into China",
+      "summary": "12月3日消息，英伟达首席执行官黄仁勋在美国国会闭门听证会上承认公司芯片被走私至中国，众议院委员会负责人指责其对美国国家安全关切过于天真。",
+      "importance": "高",
+      "reason": "涉及美国对华芯片出口管制与国家安全，英伟达CEO在国会作证承认芯片走私，属重大政策与合规事件。",
+      "tags": [
+        "出口管制",
+        "国家安全",
+        "英伟达",
+        "国会听证"
+      ],
+      "url": "https://www.theinformation.com/briefings/nvidia-ceo-gave-answers-china-left-devices-unattended-mistress-u-s-reps-said",
+      "source": "The Information",
+      "original_pub_date": "2026-12-02 02:52:02",
+      "impact_score": 229.5
+    },
+    {
+      "index": 2,
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "summary": "12月3日消息，英伟达首席执行官黄仁勋在长达12小时的闭门听证中承认芯片流向中国，并作证称美国副总统万斯曾施压英伟达董事会让其复职，引发舆论哗然。",
+      "importance": "高",
+      "reason": "英伟达CEO国会听证爆出芯片流向中国及政治施压细节，涉及国家安全与公司治理，影响重大。",
+      "tags": [
+        "英伟达",
+        "国会听证",
+        "芯片走私",
+        "国家安全"
+      ],
+      "url": "https://www.theinformation.com/articles/nvidia-concedes-nothing",
+      "source": "The Information",
+      "original_pub_date": "2026-12-02 01:01:26",
+      "impact_score": 229.5
+    },
+    {
+      "index": 3,
+      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
+      "summary": "12月3日消息，英伟达首席执行官黄仁勋在华盛顿接受国会质询后承诺将国家安全铭记于心，共和党高层批评其对中国间谍活动过于天真，国会要求披露与涉嫌间谍人员的关系细节。",
+      "importance": "高",
+      "reason": "英伟达CEO就国家安全问题向国会作出承诺，涉及美中科技竞争与出口管制，属重大政策动态。",
+      "tags": [
+        "国家安全",
+        "英伟达",
+        "国会质询",
+        "出口管制"
+      ],
+      "url": "https://www.theinformation.com/briefings/genesis-molecular-ai-expands-gilead-pact-worth-1-3-billion",
+      "source": "The Information",
+      "original_pub_date": "2026-12-02 20:15:37",
+      "impact_score": 210.0
+    },
+    {
+      "index": 4,
+      "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
+      "summary": "12月3日消息，美国众议员穆勒纳尔在国会山严厉批评英伟达首席律师泰特的证词表现出令人震惊的无知，称其属于一贯无视国家安全的模式。",
+      "importance": "高",
+      "reason": "美国国会议员公开抨击英伟达高管，反映美国政府对华芯片出口管制的强硬立场，属重大政策信号。",
+      "tags": [
+        "国家安全",
+        "英伟达",
+        "国会",
+        "出口管制"
+      ],
+      "url": "https://www.theinformation.com/articles/drone-startup-chaos-industries-talks-8-25-billion-valuation",
+      "source": "The Information",
+      "original_pub_date": "2026-12-02 00:42:20",
+      "impact_score": 210.0
+    },
+    {
+      "index": 5,
+      "title": "NSA Advises Immediate Switch to Post-Quantum Cryptography After AI Findings",
+      "summary": "12月3日消息，美国国家安全局在AI研究发现后呼吁所有国家安全系统立即升级至抗量子密码方法，以加速向可抵御量子计算机破解的加密技术过渡。",
+      "importance": "高",
+      "reason": "美国NSA基于AI发现发布抗量子密码迁移指令，涉及国家安全与AI安全交叉领域，属重大政策与技术动态。",
+      "tags": [
+        "国家安全",
+        "后量子密码",
+        "AI安全",
+        "NSA"
+      ],
+      "url": "https://arxiv.org/abs/2612.02850",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-03 05:00:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 6,
+      "title": "Tech firms and US warn of urgent encryption threat",
+      "summary": "12月3日消息，美国国家安全局表示AI公司的发现显示加密系统面临重大风险，科技公司与美国政府联合警告加密技术面临紧迫威胁。",
+      "importance": "高",
+      "reason": "美国官方与科技企业联合警告AI对加密系统的威胁，涉及国家安全与AI安全，属重大政策动态。",
+      "tags": [
+        "国家安全",
+        "加密安全",
+        "AI安全",
+        "NSA"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/how-ai-is-changing-the-cyber-threat-landscape-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-03 07:17:41",
+      "impact_score": 180.0
+    },
+    {
+      "index": 7,
+      "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+      "summary": "12月3日消息，欧盟委员会就禁止AI系统生成非自愿亲密材料和儿童性虐待材料的实践指南草案公开征求意见，意见征集期至2027年1月8日。",
+      "importance": "高",
+      "reason": "欧盟依据AI法案就禁止性AI实践发布指南草案并公开咨询，属重大AI法规与伦理政策动态。",
+      "tags": [
+        "欧盟",
+        "AI法案",
+        "AI伦理",
+        "法规"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/what-nvidia-s-top-counsel-revealed-about-jensen-huang-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-03 06:33:33",
+      "impact_score": 180.0
+    },
+    {
+      "index": 8,
+      "title": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
+      "summary": "12月3日消息，特斯拉取消原计划用于全自动驾驶的下一代AI4.5芯片，首席执行官马斯克在遇到制造问题后决定放弃该芯片，迫使公司重新思考车辆硬件战略。",
+      "importance": "高",
+      "reason": "特斯拉取消关键自动驾驶AI芯片，涉及重大产品路线调整与自动驾驶硬件战略，属重要商业与技术动态。",
+      "tags": [
+        "特斯拉",
+        "AI芯片",
+        "自动驾驶",
+        "马斯克"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-03 06:31:59",
+      "impact_score": 180.0
+    },
+    {
+      "index": 9,
+      "title": "Exclusive: OpenAI Has Held Talks To Buy AI Agent Startup Cowboy Labs",
+      "summary": "12月3日消息，OpenAI已就收购AI智能体初创公司Cowboy Labs进行谈判，后者运营开发者创建的智能体交易市场，成立于2025年11月并于上月结束隐身模式。",
+      "importance": "高",
+      "reason": "OpenAI洽谈收购AI智能体初创公司，属重大商业并购动态，反映AI智能体领域整合趋势。",
+      "tags": [
+        "OpenAI",
+        "收购",
+        "AI智能体",
+        "商业动态"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/sakana-ai-ceo-on-growth-business-plans-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-03 04:37:50",
+      "impact_score": 180.0
+    },
+    {
+      "index": 10,
+      "title": "Genesis Molecular AI Expands Gilead Pact, Worth Up to $1.3 Billion",
+      "summary": "12月3日消息，Genesis Molecular AI扩大与吉利德科学的合作，协议价值最高达13亿美元，Genesis将获得2500万美元预付款用于开展AI药物发现初步工作。",
+      "importance": "高",
+      "reason": "AI药物发现领域超十亿美元级战略合作，属重大商业动态，体现AI在生物医药领域的商业化加速。",
+      "tags": [
+        "AI制药",
+        "吉利德",
+        "战略合作",
+        "商业动态"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-03 04:36:20",
+      "impact_score": 180.0
+    },
+    {
+      "index": 11,
+      "title": "Drone Startup Chaos Industries in Talks for $8.25 Billion Valuation",
+      "summary": "12月3日消息，制造雷达系统和自主拦截无人机网络的初创公司Chaos Industries正洽谈以82.5亿美元估值融资约7.5亿美元，现有投资者Valor Equity参与。",
+      "importance": "中",
+      "reason": "AI无人机防务初创公司大额融资，估值超80亿美元，属重要商业动态，涉及AI与国防科技结合。",
+      "tags": [
+        "无人机",
+        "融资",
+        "AI防务",
+        "商业动态"
+      ],
+      "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-02 05:14:33",
+      "impact_score": 180.0
+    },
+    {
+      "index": 12,
+      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+      "summary": "12月3日消息，研究团队发布Nemotron 3 Embed与Nemotron 3.5 Embed及Rerank系列开放权重检索模型，覆盖多语言文本检索、视觉文档检索与重排序，提供80亿和10亿参数规模。",
+      "importance": "中",
+      "reason": "开放权重的多模态多语言检索SOTA模型发布，属重大学术与技术突破，推动检索增强生成技术发展。",
+      "tags": [
+        "多模态",
+        "检索模型",
+        "开放权重",
+        "学术突破"
+      ],
+      "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-03 07:08:11",
+      "impact_score": 165.0
+    },
+    {
+      "index": 13,
+      "title": "Sakana AI CEO Says ‘Perfect Time’ to Build Japanese Model",
+      "summary": "12月3日消息，Sakana AI首席执行官大卫·哈表示当前正是从零构建日本专属大语言模型的完美时机，主张减少对美国和中国模型的依赖。",
+      "importance": "中",
+      "reason": "日本AI公司CEO呼吁构建本土大模型，反映全球AI主权化趋势，属重要国际AI产业动态。",
+      "tags": [
+        "Sakana AI",
+        "日本",
+        "大语言模型",
+        "AI主权"
+      ],
+      "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-03 01:57:24",
+      "impact_score": 165.0
+    },
+    {
+      "index": 14,
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "12月3日消息，美国参议员伯尼·桑德斯宣布AI为国家紧急状态，呼吁国会采取行动防止人类灾难，此番警告正值英伟达首席执行官黄仁勋在国会作证之际。",
+      "importance": "中",
+      "reason": "美国参议员将AI定性为国家紧急状态并呼吁国会立法，属重要政策与安全伦理动态。",
+      "tags": [
+        "AI安全",
+        "美国国会",
+        "政策",
+        "伦理"
+      ],
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "source": "EU AI Policy",
+      "original_pub_date": "2026-12-02 01:00:00",
+      "impact_score": 165.0
+    },
+    {
+      "index": 15,
+      "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
+      "summary": "12月3日消息，一笔由英伟达背书、价值31亿美元的AI芯片贷款在向贷款机构推销时遇阻，导致原本被视为相对安全的债务出售延迟。",
+      "importance": "中",
+      "reason": "英伟达背书的AI芯片大额贷款遇阻，反映AI芯片融资市场风险，属重要商业与金融动态。",
+      "tags": [
+        "AI芯片",
+        "融资",
+        "英伟达",
+        "商业动态"
+      ],
+      "url": "https://www.theinformation.com/briefings/alice-huang-asked-nvidia-ceo-government-relations-job-lawmaker-says",
+      "source": "The Information",
+      "original_pub_date": "2026-12-03 08:34:45",
+      "impact_score": 158.0
+    },
+    {
+      "index": 16,
+      "title": "Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms",
+      "summary": "12月3日消息，马斯克旗下Terafab项目模糊了SpaceX与特斯拉的界限，两家公司可能在年底前向股东提交合并提案，马斯克正豪赌建设最大芯片制造设施。",
+      "importance": "中",
+      "reason": "马斯克推动SpaceX与特斯拉合并并建设大型芯片厂，涉及AI芯片制造与重大商业整合，属重要商业动态。",
+      "tags": [
+        "马斯克",
+        "SpaceX",
+        "特斯拉",
+        "芯片制造"
+      ],
+      "url": "https://www.theinformation.com/articles/nvidias-top-lawyer-day-washington",
+      "source": "The Information",
+      "original_pub_date": "2026-12-03 02:12:54",
+      "impact_score": 158.0
+    }
+  ],
+  "summary": "今日从159条原始信息中精选出14条国内动态和16条国际动态，其中16条为高重要性。 重点关注：安谋科技与清华AIR合作启航，聚焦视觉感知前沿技术；智谱GLM-5.4上架百度词元所；物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0。",
+  "statistics": {
+    "raw_domestic": 24,
+    "raw_international": 135,
+    "raw_total": 159,
+    "final_domestic": 14,
+    "final_international": 16
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月3日消息，安谋科技与清华大学智能产业研究院签署研究项目合作协议，围绕视觉感知模型、AI计算、AI Agent等关键技术方向展开合作，深化产学研协同创新，加速AI技术向具身智能等物理世界应用场景延伸。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月3日消息，智谱新一代旗舰模型GLM-5.4正式上线百度词元所模型市场，该模型采用Loop Transformer架构，新增视觉理解能力，支持100万tokens上下文窗口，百度词元所与智谱深度合作提供可信模型服务。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月3日消息，元点科技在北京举办发布会，全球首发物理AI操作系统Matrix OS 1.0，推动物理AI数据供应迈向规模化，为具身智能等领域提供数据支撑。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月3日消息，上海创智学院学生团队从零训练出千亿级开源基础模型，跻身300B量级第一梯队，展现国内高校在开源大模型领域的研发实力。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月3日消息，OmAI联汇完成新一轮融资，以端侧原生多模态基础模型推动人工智能在真实物理世界的规模化落地，加速领跑物理AI基础模型赛道。",
+      "importance": "高"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月3日消息，英伟达首席执行官黄仁勋在美国国会闭门听证会上承认公司芯片被走私至中国，众议院委员会负责人指责其对美国国家安全关切过于天真。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月3日消息，英伟达首席执行官黄仁勋在长达12小时的闭门听证中承认芯片流向中国，并作证称美国副总统万斯曾施压英伟达董事会让其复职，引发舆论哗然。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月3日消息，英伟达首席执行官黄仁勋在华盛顿接受国会质询后承诺将国家安全铭记于心，共和党高层批评其对中国间谍活动过于天真，国会要求披露与涉嫌间谍人员的关系细节。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月3日消息，美国众议员穆勒纳尔在国会山严厉批评英伟达首席律师泰特的证词表现出令人震惊的无知，称其属于一贯无视国家安全的模式。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月3日消息，美国国家安全局在AI研究发现后呼吁所有国家安全系统立即升级至抗量子密码方法，以加速向可抵御量子计算机破解的加密技术过渡。",
+      "importance": "高"
+    }
+  ]
+}
