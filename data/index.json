@@ -1,6 +1,7 @@
 {
-  "last_updated": "2026-12-04 16:44:57",
+  "last_updated": "2026-12-05 16:55:50",
   "dates": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -319,10 +320,15 @@
     "2025-12-09"
   ],
   "statistics": {
-    "total_days": 316,
-    "total_domestic": 4297,
-    "total_international": 4496,
+    "total_days": 317,
+    "total_domestic": 4313,
+    "total_international": 4506,
     "by_date": [
+      {
+        "date": "2026-12-05",
+        "domestic": 16,
+        "international": 10
+      },
       {
         "date": "2026-12-04",
         "domestic": 16,
@@ -1905,9 +1911,9 @@
       }
     ],
     "by_importance": {
-      "高": 3767,
-      "中": 3846,
-      "低": 1179
+      "高": 3774,
+      "中": 3858,
+      "低": 1186
     }
   }
 }
