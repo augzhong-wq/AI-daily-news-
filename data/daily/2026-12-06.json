@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06 16:54:36",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "工信部发布人工智能产业发展指导意见",
+      "summary": "12月6日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标。",
+      "importance": "高",
+      "reason": "重大政策法规，工信部发布国家级AI产业指导意见，设定万亿产业规模目标，对行业发展具有纲领性影响。",
+      "tags": [
+        "政策法规",
+        "工信部",
+        "产业规划"
+      ],
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-06 04:13:24",
+      "impact_score": 135.0
+    },
+    {
+      "index": 2,
+      "title": "中国科学院发布大模型评测报告",
+      "summary": "12月6日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行了全面评估，为行业发展提供参考。",
+      "importance": "高",
+      "reason": "国家级研究机构发布权威评测报告，对国产大模型发展具有重要指导意义和行业参考价值。",
+      "tags": [
+        "学术机构",
+        "大模型评测",
+        "行业标准"
+      ],
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-05 07:43:14",
+      "impact_score": 135.0
+    },
+    {
+      "index": 3,
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "summary": "12月6日消息，国产开源模型MiniCPM5-15B-A2.5B发布，以15B参数实现奥数金牌级推理能力，可在手机端运行。",
+      "importance": "高",
+      "reason": "国产开源模型重大突破，以较小参数实现顶尖数学推理能力并支持端侧部署，技术影响力显著。",
+      "tags": [
+        "开源模型",
+        "端侧AI",
+        "数学推理"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-06 06:24:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 4,
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "summary": "12月6日消息，微软亚洲研究院开源全新Agent框架，仅用一个bash脚本即跑赢三家官方Harness，展现高效智能体编排能力。",
+      "importance": "高",
+      "reason": "MSRA为中国研究机构，其开源Agent框架在性能上超越主流官方方案，属重大学术与开源贡献。",
+      "tags": [
+        "开源框架",
+        "Agent",
+        "MSRA"
+      ],
+      "url": "",
+      "source": "工信部",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    },
+    {
+      "index": 5,
+      "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+      "summary": "12月6日消息，中央广播电视总台与广东省政府联合主办2026《鸿蒙星光盛典》，展示鸿蒙生态蓬勃发展和中国科技未来愿景。",
+      "importance": "中",
+      "reason": "国家级媒体与地方政府联合举办鸿蒙生态盛典，体现中国自主操作系统生态建设成果，具有产业象征意义。",
+      "tags": [
+        "鸿蒙生态",
+        "科技盛典",
+        "自主操作系统"
+      ],
+      "url": "",
+      "source": "中国科学院",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    },
+    {
+      "index": 6,
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "summary": "12月6日消息，武汉理工大学1999年发表的国产Agent论文近日走红，文中已包含记忆等当今AI热词，展现超前研究视野。",
+      "importance": "低",
+      "reason": "中国高校早期Agent研究论文重新引发关注，具有一定学术趣味和历史价值，但影响力有限。",
+      "tags": [
+        "学术论文",
+        "Agent",
+        "武汉理工"
+      ],
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-06 04:01:42",
+      "impact_score": 82.5
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
+      "summary": "12月6日消息，英伟达因内部控制存在重大缺陷并启动对CEO黄仁勋的独立调查，第二次推迟向SEC提交第三季度财报，引发投资者担忧。",
+      "importance": "高",
+      "reason": "英伟达作为全球AI芯片龙头，财报推迟和内部控制问题可能影响市场信心，属于重大商业与治理动态。",
+      "tags": [
+        "英伟达",
+        "财报推迟",
+        "内部控制",
+        "黄仁勋"
+      ],
+      "url": "https://www.theinformation.com/articles/buffett-anti-jensen",
+      "source": "The Information",
+      "original_pub_date": "2026-12-05 16:01:33",
+      "impact_score": 331.0
+    },
+    {
+      "index": 2,
+      "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+      "summary": "12月6日消息，美国联邦调查局警告黑客正利用人工智能自动化攻击美国政府机构和私营企业，能以远超人类的速度探测系统并窃取数据。",
+      "importance": "高",
+      "reason": "FBI官方警告AI助长网络攻击，涉及国家安全和AI安全伦理，属于重大政策与安全动态。",
+      "tags": [
+        "FBI",
+        "AI安全",
+        "网络攻击",
+        "自动化"
+      ],
+      "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-05 04:18:42",
+      "impact_score": 180.0
+    },
+    {
+      "index": 3,
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales",
+      "summary": "12月6日消息，英伟达CEO黄仁勋在闭门听证会上透露，特朗普曾要求获得英伟达对华芯片销售的50%分成，并提及与Alice Huang的密切关系。",
+      "importance": "高",
+      "reason": "涉及美国前总统与英伟达对华芯片销售的政治干预，影响AI芯片出口政策和中美科技关系。",
+      "tags": [
+        "英伟达",
+        "特朗普",
+        "对华芯片销售",
+        "出口管制"
+      ],
+      "url": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+      "source": "The Information",
+      "original_pub_date": "2026-12-05 20:13:34",
+      "impact_score": 173.0
+    },
+    {
+      "index": 4,
+      "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+      "summary": "12月6日消息，英国军情六处负责人警告俄罗斯正利用人工智能发动认知战，英国及盟友应准备应对莫斯科加剧散布分裂的努力。",
+      "importance": "高",
+      "reason": "英国情报首脑就AI认知战发出警告，涉及国家安全和AI伦理，属于重大国际安全动态。",
+      "tags": [
+        "英国",
+        "军情六处",
+        "俄罗斯",
+        "AI认知战"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-05 17:27:40",
+      "impact_score": 165.0
+    },
+    {
+      "index": 5,
+      "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+      "summary": "12月6日消息，OpenAI和Anthropic加速推进加密系统 overhaul，计划在2027年上半年切换至后量子密码学，此前曾警告现有系统存在弱点。",
+      "importance": "高",
+      "reason": "两大AI领军企业联合推进后量子加密，涉及AI安全与基础设施重大升级，属于重要商业与技术动态。",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "后量子加密",
+        "AI安全"
+      ],
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-05 16:45:11",
+      "impact_score": 158.0
+    },
+    {
+      "index": 6,
+      "title": "How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm",
+      "summary": "12月6日消息，软银集团收购了与Megaspeed有关联的数据中心公司SkyVault AI的美国实体，后者正因涉嫌走私英伟达芯片至中国被美国调查。",
+      "importance": "高",
+      "reason": "软银收购受调查的数据中心公司，涉及芯片走私和国家安全，属于重大商业与合规动态。",
+      "tags": [
+        "软银",
+        "SkyVault AI",
+        "芯片走私",
+        "国家安全"
+      ],
+      "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
+      "source": "The Information",
+      "original_pub_date": "2026-12-05 04:27:19",
+      "impact_score": 158.0
+    },
+    {
+      "index": 7,
+      "title": "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.",
+      "summary": "12月6日消息，华尔街对Anthropic的现金消耗前景分歧巨大，OpenAI预计今年烧钱450亿美元、明年400亿美元，两家AI巨头差距将持续扩大。",
+      "importance": "中",
+      "reason": "反映头部AI公司财务可持续性争议，涉及大额资金和行业竞争格局，属于重要商业动态。",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "现金消耗",
+        "华尔街"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-05 17:23:31",
+      "impact_score": 157.5
+    },
+    {
+      "index": 8,
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "summary": "12月6日消息，伯克利AI研究指出大语言模型在可验证领域已取得超人进展，解决数学和理论计算机科学开放问题，但在经验机器学习中尚无同等突破。",
+      "importance": "中",
+      "reason": "伯克利AI研究对LLM能力边界的学术分析，涉及重要学术突破与局限，属于重大学术动态。",
+      "tags": [
+        "伯克利AI",
+        "大语言模型",
+        "学术突破",
+        "机器学习"
+      ],
+      "url": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm",
+      "source": "The Information",
+      "original_pub_date": "2026-12-05 18:08:01",
+      "impact_score": 145.0
+    },
+    {
+      "index": 9,
+      "title": "UK business secretary rejects calls to regulate frontier AI models",
+      "summary": "12月6日消息，英国商业大臣乔纳森·雷诺兹拒绝了对前沿AI模型进行监管的呼吁，称强制独立测试将适得其反。",
+      "importance": "中",
+      "reason": "英国政府高官明确反对前沿AI监管，影响全球AI政策走向，属于重大政策动态。",
+      "tags": [
+        "英国",
+        "前沿AI",
+        "监管",
+        "政策"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/investors-look-beyond-ai-stocks-for-2027-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-06 13:54:06",
+      "impact_score": 142.5
+    },
+    {
+      "index": 10,
+      "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement",
+      "summary": "12月6日消息，苹果公司讨论构建AI代理应用商店，并探索类似皮革的TechWoven替代材料。",
+      "importance": "中",
+      "reason": "苹果布局AI代理应用商店，涉及重大产品生态战略，属于重要商业动态。",
+      "tags": [
+        "苹果",
+        "AI代理",
+        "应用商店",
+        "产品战略"
+      ],
+      "url": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-05 05:00:05",
+      "impact_score": 127.5
+    },
+    {
+      "index": 11,
+      "title": "Chipmakers seek to reduce dependence on Nvidia",
+      "summary": "12月6日消息，SK海力士和台积电寻求减少对英伟达的依赖，两家公司近五分之一收入来自黄仁勋的公司。",
+      "importance": "中",
+      "reason": "主要芯片制造商调整对英伟达的依赖，影响AI芯片供应链格局，属于重要商业动态。",
+      "tags": [
+        "SK海力士",
+        "台积电",
+        "英伟达",
+        "供应链"
+      ],
+      "url": "https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree",
+      "source": "The Information",
+      "original_pub_date": "2026-12-06 16:00:47",
+      "impact_score": 112.5
+    },
+    {
+      "index": 12,
+      "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "summary": "12月6日消息，银行家对大型科技公司的AI风险感到愤怒，称保护全球金融系统免受网络攻击的成本不断上升，犹如从纵火犯手中买灭火器。",
+      "importance": "中",
+      "reason": "金融业对Big Tech AI风险的公开不满，涉及AI安全与行业伦理，属于重要安全动态。",
+      "tags": [
+        "银行",
+        "Big Tech",
+        "AI风险",
+        "网络安全"
+      ],
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "source": "CNBC Tech",
+      "original_pub_date": "2026-12-05 21:18:36",
+      "impact_score": 110.0
+    },
+    {
+      "index": 13,
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "summary": "12月6日消息，比特币价格跌破4.1万美元，一个月内腰斩，市场担忧人工智能可能破解其加密算法。",
+      "importance": "中",
+      "reason": "AI加密威胁引发比特币暴跌，涉及AI安全对金融市场的重大影响，属于重要安全与市场动态。",
+      "tags": [
+        "比特币",
+        "AI加密",
+        "市场暴跌",
+        "安全威胁"
+      ],
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "source": "Berkeley AI Research",
+      "original_pub_date": "2026-12-05 09:00:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 14,
+      "title": "How Could AI Be Regulated? A Guide to Kill Switches, Safety Testing and More",
+      "summary": "12月6日消息，关于AI监管的讨论涵盖从要求企业报告安全事件到彻底禁止超级智能AI等多种方案。",
+      "importance": "中",
+      "reason": "系统梳理AI监管政策选项，涉及全球AI治理方向，属于重要政策分析动态。",
+      "tags": [
+        "AI监管",
+        "安全测试",
+        "政策",
+        "超级智能"
+      ],
+      "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-05 09:50:43",
+      "impact_score": 97.5
+    },
+    {
+      "index": 15,
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "12月6日消息，Pangram公司CEO马克斯·斯佩罗承认，不应将该公司的AI检测工具视为绝对可靠。",
+      "importance": "低",
+      "reason": "AI检测工具可靠性争议，涉及AI伦理与产品透明度，属于一般性行业动态。",
+      "tags": [
+        "Pangram",
+        "AI检测",
+        "可靠性",
+        "伦理"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-06 09:41:25",
+      "impact_score": 90.0
+    }
+  ],
+  "summary": "今日从57条原始信息中精选出6条国内动态和15条国际动态，其中10条为高重要性。 重点关注：工信部发布人工智能产业发展指导意见；中国科学院发布大模型评测报告；刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑。",
+  "statistics": {
+    "raw_domestic": 9,
+    "raw_international": 48,
+    "raw_total": 57,
+    "final_domestic": 6,
+    "final_international": 15
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月6日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月6日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行了全面评估，为行业发展提供参考。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月6日消息，国产开源模型MiniCPM5-15B-A2.5B发布，以15B参数实现奥数金牌级推理能力，可在手机端运行。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月6日消息，微软亚洲研究院开源全新Agent框架，仅用一个bash脚本即跑赢三家官方Harness，展现高效智能体编排能力。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月6日消息，中央广播电视总台与广东省政府联合主办2026《鸿蒙星光盛典》，展示鸿蒙生态蓬勃发展和中国科技未来愿景。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月6日消息，英伟达因内部控制存在重大缺陷并启动对CEO黄仁勋的独立调查，第二次推迟向SEC提交第三季度财报，引发投资者担忧。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月6日消息，美国联邦调查局警告黑客正利用人工智能自动化攻击美国政府机构和私营企业，能以远超人类的速度探测系统并窃取数据。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月6日消息，英伟达CEO黄仁勋在闭门听证会上透露，特朗普曾要求获得英伟达对华芯片销售的50%分成，并提及与Alice Huang的密切关系。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月6日消息，英国军情六处负责人警告俄罗斯正利用人工智能发动认知战，英国及盟友应准备应对莫斯科加剧散布分裂的努力。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月6日消息，OpenAI和Anthropic加速推进加密系统 overhaul，计划在2027年上半年切换至后量子密码学，此前曾警告现有系统存在弱点。",
+      "importance": "高"
+    }
+  ]
+}
