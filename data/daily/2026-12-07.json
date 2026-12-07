@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07 21:34:49",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "中国模型的大规模 RL 终于跑通了",
+      "summary": "12月7日消息，MiniMax发布MiniMax M4开源大模型，这是目前唯一可大规模强化学习训练的3T量级高上限模型，并公布技术报告探讨有限算力下提升模型智能的路径。",
+      "importance": "高",
+      "reason": "中国AI公司在大规模强化学习领域取得突破，开源3T量级模型，对国产大模型发展具有里程碑意义。",
+      "tags": [
+        "大模型",
+        "强化学习",
+        "开源",
+        "MiniMax"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/3vPXydP6NDtirHaR.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-07 05:55:00",
+      "impact_score": 300.0
+    },
+    {
+      "index": 2,
+      "title": "商汤大装置携手昆明市呈贡区，打造万P国产智算集群",
+      "summary": "12月7日消息，商汤大装置与昆明市呈贡区签约，共建国产智算中心并探索Token工厂运营模式，一期将完成4100P国产算力建设，后续扩容至10000P，打造西南地区算力枢纽。",
+      "importance": "高",
+      "reason": "商汤与地方政府合作建设大规模国产智算集群，涉及万P级算力，对国产AI基础设施布局有重大影响。",
+      "tags": [
+        "商汤",
+        "智算集群",
+        "国产算力",
+        "新基建"
+      ],
+      "url": "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-07 01:59:00",
+      "impact_score": 300.0
+    },
+    {
+      "index": 3,
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "summary": "12月7日消息，中国电信正式发布285B参数大模型，并在7个场景中进行了实测，展示了其在多个应用领域的能力。",
+      "importance": "高",
+      "reason": "中国电信作为央企发布285B大模型，属于重大产品发布，体现国内大模型竞争加剧。",
+      "tags": [
+        "中国电信",
+        "大模型",
+        "发布",
+        "央企"
+      ],
+      "url": "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-07 08:09:00",
+      "impact_score": 285.0
+    },
+    {
+      "index": 4,
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "summary": "12月7日消息，蚂蚁数科旗下蚂蚁链宣布开源自主研发的零知识证明虚拟机zkDTVM，可在单张显卡上实现实时证明，降低零知识证明应用门槛。",
+      "importance": "高",
+      "reason": "蚂蚁链开源零知识证明虚拟机，属于重要技术开源，对区块链和隐私计算领域有积极影响。",
+      "tags": [
+        "蚂蚁链",
+        "零知识证明",
+        "开源",
+        "区块链"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-07 10:22:00",
+      "impact_score": 200.0
+    },
+    {
+      "index": 5,
+      "title": "独家丨Adobe Zhoutong Zhang将加入腾讯混元",
+      "summary": "12月7日消息，Adobe研究科学家Zhoutong Zhang将加入腾讯混元，从事VAE相关研发，其本科毕业于清华大学，博士毕业于麻省理工学院。",
+      "importance": "中",
+      "reason": "海外顶尖AI人才回流加入腾讯，反映国内大模型公司对高端人才的吸引力。",
+      "tags": [
+        "腾讯混元",
+        "人才流动",
+        "VAE",
+        "大模型"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/euVpWmXAwfv7sBRO.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-07 10:14:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 6,
+      "title": "中国电信举行资本生态合作论坛，蚂蚁灵波等企业参与战略签约",
+      "summary": "12月7日消息，中国电信资本生态合作论坛上，蚂蚁灵波科技等企业与中国电信签署资本生态战略合作协议，共同探索具身智能等前沿技术在企业数字化中的实践。",
+      "importance": "中",
+      "reason": "中国电信与蚂蚁灵波等企业战略合作，推动具身智能产业落地，属于重要商业动态。",
+      "tags": [
+        "中国电信",
+        "蚂蚁灵波",
+        "具身智能",
+        "战略合作"
+      ],
+      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-07 07:21:56",
+      "impact_score": 150.0
+    },
+    {
+      "index": 7,
+      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+      "summary": "12月7日消息，2026通明湖论坛在北京举行，发布首届openvela AI硬件全球开发者大赛创新成果，大赛历时五个月吸引700余支队伍，推动AI硬件创意落地。",
+      "importance": "中",
+      "reason": "国内AI硬件开发者生态活动，涉及开源底座和创意落地，属于国内AI产业生态动态。",
+      "tags": [
+        "openvela",
+        "AI硬件",
+        "开发者大赛",
+        "开源"
+      ],
+      "url": "https://www.qbitai.com/2026/12/515669.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-07 04:55:49",
+      "impact_score": 150.0
+    },
+    {
+      "index": 8,
+      "title": "扣子官宣品牌升级为“TRAE轻量版”",
+      "summary": "12月7日消息，扣子宣布自12月11日起品牌升级为“TRAE轻量版”，纳入TRAE产品体系，用户原有功能、权益和数据保持不变，并打通两端积分和会员权益。",
+      "importance": "中",
+      "reason": "国内AI产品品牌升级，涉及产品体系整合，属于商业动态。",
+      "tags": [
+        "扣子",
+        "TRAE",
+        "品牌升级",
+        "AI产品"
+      ],
+      "url": "https://www.qbitai.com/2026/12/515845.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-07 09:22:45",
+      "impact_score": 135.0
+    },
+    {
+      "index": 9,
+      "title": "具身数采的风向变了：模型公司正在成为主角",
+      "summary": "12月7日消息，高交会显示具身智能数据采集趋势变化，模型公司开始推出自研数采设备，但行业在设备形态和参数上尚未达成共识。",
+      "importance": "中",
+      "reason": "反映国内具身智能领域数据采集新趋势，模型公司成为主角，属于行业动态。",
+      "tags": [
+        "具身智能",
+        "数据采集",
+        "高交会",
+        "模型公司"
+      ],
+      "url": "https://www.qbitai.com/2026/12/515661.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-07 03:48:56",
+      "impact_score": 135.0
+    },
+    {
+      "index": 10,
+      "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+      "summary": "12月7日消息，中央广播电视总台与广东省政府联合主办2026《鸿蒙星光盛典》在深圳直播，展示鸿蒙生态蓬勃发展和终端设备数突破，祝福中国科技未来。",
+      "importance": "中",
+      "reason": "官方媒体举办鸿蒙盛典，展示鸿蒙生态成果，属于国内科技生态重要事件。",
+      "tags": [
+        "鸿蒙",
+        "央视",
+        "科技盛典",
+        "生态"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-07 06:01:00",
+      "impact_score": 130.0
+    },
+    {
+      "index": 11,
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "summary": "12月7日消息，AI志愿填报助手已覆盖29省招录库，服务20万用户，串起升学规划全流程，标志高考志愿填报进入AI助理时代。",
+      "importance": "低",
+      "reason": "国内AI应用落地案例，属于教育领域AI应用动态。",
+      "tags": [
+        "AI教育",
+        "高考志愿",
+        "应用落地"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-07 08:59:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 12,
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "summary": "12月7日消息，评测正成为端侧AI的“最后一公里”，从研发流程末端工序转变为与算力、模型并列的第三种产能，推动端侧AI发展。",
+      "importance": "低",
+      "reason": "讨论国内端侧AI评测趋势，属于行业观察。",
+      "tags": [
+        "端侧AI",
+        "评测",
+        "行业趋势"
+      ],
+      "url": "https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-07 03:16:00",
+      "impact_score": 105.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "summary": "12月7日消息，美国国家安全局正考虑对AI企业的密码学研究实施广泛限制，可能要求从事敏感密码学工作的AI人员获得政府许可。",
+      "importance": "高",
+      "reason": "美国政府机构对AI密码学研究的潜在出口管制/限制，属于重大政策法规动态。",
+      "tags": [
+        "NSA",
+        "密码学",
+        "出口管制",
+        "AI安全"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-tech-12-07-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-07 19:39:57",
+      "impact_score": 277.5
+    },
+    {
+      "index": 2,
+      "title": "California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research",
+      "summary": "12月7日消息，加州议员计划在新立法会期提出一系列针对AI公司的法案，其中主法案旨在出于安全考虑放缓AI开发速度。",
+      "importance": "高",
+      "reason": "美国州级AI立法动态，涉及AI开发节奏与安全监管，属于重大政策法规。",
+      "tags": [
+        "加州",
+        "AI法案",
+        "安全监管",
+        "立法"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-deal-off-investors-reassess-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-07 19:38:34",
+      "impact_score": 277.5
+    },
+    {
+      "index": 3,
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "12月7日消息，OpenAI请求法院驳回与校园枪击案相关的诉讼，否认法律责任，此前联邦法官拒绝封存ChatGPT对话摘录。",
+      "importance": "高",
+      "reason": "OpenAI面临重大法律诉讼与AI安全伦理争议，涉及AI产品责任与用户隐私。",
+      "tags": [
+        "OpenAI",
+        "诉讼",
+        "AI安全",
+        "隐私"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-open-interest-12-7-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-07 18:41:58",
+      "impact_score": 277.5
+    },
+    {
+      "index": 4,
+      "title": "Blue Origin Closes $10 Billion Funding Round at $140 Billion Valuation",
+      "summary": "12月7日消息，蓝色起源完成首轮外部融资，筹集100亿美元，估值达1400亿美元，亚马逊创始人贝索斯旗下火箭公司加速挑战SpaceX。",
+      "importance": "高",
+      "reason": "海外公司超大额融资（100亿美元），属于重大商业动态。",
+      "tags": [
+        "蓝色起源",
+        "融资",
+        "贝索斯",
+        "航天"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-merger-may-not-be-dead-yet-william-blair-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-07 19:33:44",
+      "impact_score": 255.0
+    },
+    {
+      "index": 5,
+      "title": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
+      "summary": "12月7日消息，亚马逊支持创始人贝索斯的蓝色起源以1400亿美元估值完成100亿美元融资，以挑战SpaceX在发射市场的主导地位。",
+      "importance": "高",
+      "reason": "亚马逊对蓝色起源的战略支持与大额融资，属于重大商业动态。",
+      "tags": [
+        "亚马逊",
+        "蓝色起源",
+        "融资",
+        "SpaceX"
+      ],
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-07 17:53:26",
+      "impact_score": 255.0
+    },
+    {
+      "index": 6,
+      "title": "Greg Brockman steps out of Altman’s shadow at OpenAI",
+      "summary": "12月7日消息，OpenAI联合创始人格雷格·布罗克曼走出奥特曼阴影，在IPO前被赋予为公司带来纪律与专注的重任。",
+      "importance": "中",
+      "reason": "OpenAI核心管理层变动与IPO筹备，属于重要商业动态。",
+      "tags": [
+        "OpenAI",
+        "布罗克曼",
+        "IPO",
+        "管理层"
+      ],
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-07 14:09:15",
+      "impact_score": 210.0
+    },
+    {
+      "index": 7,
+      "title": "AI Breakthroughs Raise New Encryption Fears",
+      "summary": "12月7日消息，Cognition首席信息安全官亚历克斯·斯塔莫斯警告，AI进展正暴露软件长期漏洞，并引发对互联网加密保护的新担忧。",
+      "importance": "中",
+      "reason": "AI安全与加密技术风险，属于安全与伦理动态。",
+      "tags": [
+        "AI安全",
+        "加密",
+        "网络安全",
+        "Cognition"
+      ],
+      "url": "https://www.theinformation.com/briefings/blue-origin-closes-10-billion-funding-round-140-billion-valuation",
+      "source": "The Information",
+      "original_pub_date": "2026-12-07 10:30:43",
+      "impact_score": 210.0
+    },
+    {
+      "index": 8,
+      "title": "'Can't Afford' AI Gaps in National Security, Says Miriam Vogel",
+      "summary": "12月7日消息，EqualAI首席执行官米里亚姆·沃格尔表示，AI行业国家安全存在缺口，关键安全要素被托付给英伟达黄仁勋等单一个体，令人无法承受。",
+      "importance": "中",
+      "reason": "美国AI国家安全与治理讨论，涉及行业集中度风险。",
+      "tags": [
+        "国家安全",
+        "AI治理",
+        "英伟达",
+        "EqualAI"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/ai-breakthroughs-raise-new-encryption-fears-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-07 19:44:23",
+      "impact_score": 195.0
+    },
+    {
+      "index": 9,
+      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+      "summary": "12月7日消息，AMD因中国收入面临审查，分析师称其并非另一个英伟达，黄仁勋证词揭示芯片供应链复杂性。",
+      "importance": "中",
+      "reason": "美国芯片公司AMD受审查，涉及对华出口与供应链，属于国际动态。",
+      "tags": [
+        "AMD",
+        "中国收入",
+        "芯片供应链",
+        "审查"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/-can-t-afford-ai-gaps-in-national-security-says-vogel-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-07 19:37:42",
+      "impact_score": 195.0
+    },
+    {
+      "index": 10,
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "12月7日消息，Suno推出新标签，旨在重新定义何为AI生成音乐，该标签并不表示创作过程中未使用或极少使用AI。",
+      "importance": "低",
+      "reason": "海外AI音乐公司产品与标签动态，属于商业与伦理关注。",
+      "tags": [
+        "Suno",
+        "AI音乐",
+        "标签",
+        "版权"
+      ],
+      "url": "https://arxiv.org/abs/2612.06564",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-07 05:00:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 11,
+      "title": "Cyber attack derails Japan’s biggest IPO this year",
+      "summary": "12月7日消息，贝恩资本支持的WHI Holdings因网络攻击取消7.52亿美元上市计划，成为日本今年最大IPO搁浅事件。",
+      "importance": "低",
+      "reason": "日本市场网络攻击导致IPO取消，涉及AI相关安全事件，属于国际动态。",
+      "tags": [
+        "日本",
+        "网络攻击",
+        "IPO",
+        "贝恩资本"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-partnerships-survive-merger-collapse-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-07 19:43:13",
+      "impact_score": 180.0
+    }
+  ],
+  "summary": "今日从150条原始信息中精选出12条国内动态和11条国际动态，其中9条为高重要性。 重点关注：中国模型的大规模 RL 终于跑通了；商汤大装置携手昆明市呈贡区，打造万P国产智算集群；中国电信的285B大模型正式发布！我们一口气测了7个场景。",
+  "statistics": {
+    "raw_domestic": 23,
+    "raw_international": 127,
+    "raw_total": 150,
+    "final_domestic": 12,
+    "final_international": 11
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月7日消息，MiniMax发布MiniMax M4开源大模型，这是目前唯一可大规模强化学习训练的3T量级高上限模型，并公布技术报告探讨有限算力下提升模型智能的路径。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月7日消息，商汤大装置与昆明市呈贡区签约，共建国产智算中心并探索Token工厂运营模式，一期将完成4100P国产算力建设，后续扩容至10000P，打造西南地区算力枢纽。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月7日消息，中国电信正式发布285B参数大模型，并在7个场景中进行了实测，展示了其在多个应用领域的能力。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月7日消息，蚂蚁数科旗下蚂蚁链宣布开源自主研发的零知识证明虚拟机zkDTVM，可在单张显卡上实现实时证明，降低零知识证明应用门槛。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月7日消息，Adobe研究科学家Zhoutong Zhang将加入腾讯混元，从事VAE相关研发，其本科毕业于清华大学，博士毕业于麻省理工学院。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月7日消息，美国国家安全局正考虑对AI企业的密码学研究实施广泛限制，可能要求从事敏感密码学工作的AI人员获得政府许可。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月7日消息，加州议员计划在新立法会期提出一系列针对AI公司的法案，其中主法案旨在出于安全考虑放缓AI开发速度。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月7日消息，OpenAI请求法院驳回与校园枪击案相关的诉讼，否认法律责任，此前联邦法官拒绝封存ChatGPT对话摘录。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月7日消息，蓝色起源完成首轮外部融资，筹集100亿美元，估值达1400亿美元，亚马逊创始人贝索斯旗下火箭公司加速挑战SpaceX。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月7日消息，亚马逊支持创始人贝索斯的蓝色起源以1400亿美元估值完成100亿美元融资，以挑战SpaceX在发射市场的主导地位。",
+      "importance": "高"
+    }
+  ]
+}
