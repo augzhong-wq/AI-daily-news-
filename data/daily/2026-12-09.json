@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 23:14:17",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "阿里巴巴成立企业AI事业部 陈宇森领衔",
+      "summary": "12月9日消息，阿里巴巴宣布成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队及企业级软件产品，由陈宇森统筹，旨在打造统一AI解决方案，服务企业客户AI业务升级。",
+      "importance": "高",
+      "reason": "阿里巴巴作为中国科技巨头，进行重大组织架构调整，成立专门的企业AI事业部，属于重大商业动态，对AI企业服务市场有重要影响。",
+      "tags": [
+        "阿里巴巴",
+        "组织调整",
+        "企业AI",
+        "商业动态"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-08 07:44:00",
+      "impact_score": 230.0
+    },
+    {
+      "index": 2,
+      "title": "剪映官方插件独家上线豆包工作一周，使用次数超1000万",
+      "summary": "12月9日消息，豆包官方公布数据，剪映官方插件独家上线豆包工作一周内使用次数超1000万，位居插件前列，该插件支持通过一句话调用剪映完成视频剪辑与多轨编辑，提升创作效率。",
+      "importance": "高",
+      "reason": "字节跳动旗下豆包与剪映的深度整合，一周使用次数超千万，显示AI生产力工具的巨大用户需求，属于重大产品动态。",
+      "tags": [
+        "字节跳动",
+        "豆包",
+        "剪映",
+        "产品发布"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/o6rcpeyfhQEvnDLV.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-09 05:47:00",
+      "impact_score": 215.0
+    },
+    {
+      "index": 3,
+      "title": "2026生物计算大会在京举办 聚焦“从虚拟细胞到虚拟生物万物”",
+      "summary": "12月9日消息，2026生物计算大会在北京举办，由百图生科等联合主办，主题为“从虚拟细胞到虚拟生物万物”，集中发布全球领先成果，推动生物计算在创新药、生物制造等领域的应用。",
+      "importance": "高",
+      "reason": "生物计算是AI与生物交叉的前沿领域，大会在中国举办并发布领先成果，属于重大学术与产业动态。",
+      "tags": [
+        "生物计算",
+        "学术会议",
+        "产业应用"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-09 03:11:00",
+      "impact_score": 215.0
+    },
+    {
+      "index": 4,
+      "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+      "summary": "12月9日消息，千寻智能开源新一代具身基础模型Spirit v1.8，仅用500小时训练数据即达到超越5000小时训练的效果，引发海外媒体广泛关注，展示中国在具身智能领域的突破。",
+      "importance": "高",
+      "reason": "千寻智能作为中国具身智能公司，其开源模型取得显著性能突破并获国际关注，属于重大学术与产品突破。",
+      "tags": [
+        "千寻智能",
+        "具身智能",
+        "开源模型",
+        "技术突破"
+      ],
+      "url": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-09 09:34:00",
+      "impact_score": 210.0
+    },
+    {
+      "index": 5,
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "summary": "12月9日消息，阿里千问创作平台首发上线新一代视频生成大模型HappyWan，并推出首次生成限时免费活动，降低用户使用门槛，推动AI视频生成技术普及。",
+      "importance": "高",
+      "reason": "阿里上线新一代视频生成大模型，属于重大产品发布，对AI视频生成领域有重要影响。",
+      "tags": [
+        "阿里巴巴",
+        "千问",
+        "视频生成",
+        "产品发布"
+      ],
+      "url": "https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-09 06:31:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 6,
+      "title": "复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知",
+      "summary": "12月9日消息，复旦大学老龄研究院发布研究报告，基于632位老人的调研发现，以蚂蚁阿福为代表的健康AI工具能显著提升老年人健康知识判断正确率，缓解家庭照护压力，推动主动健康管理。",
+      "importance": "高",
+      "reason": "复旦大学与蚂蚁集团合作研究，展示AI在健康养老领域的积极社会影响，属于重要学术与商业应用动态。",
+      "tags": [
+        "复旦大学",
+        "蚂蚁阿福",
+        "健康AI",
+        "学术研究"
+      ],
+      "url": "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-08 10:52:00",
+      "impact_score": 180.0
+    },
+    {
+      "index": 7,
+      "title": "帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”",
+      "summary": "12月9日消息，淘宝闪购“无声骑士”AI项目入选硅谷全球“创新图谱2026”，成为中国科技公司唯一代表，该项目利用AI帮助听障骑手提升收入，展示AI解决真实社会问题的潜力。",
+      "importance": "中",
+      "reason": "阿里巴巴旗下项目获国际认可，体现中国科技公司用AI解决社会问题的创新实践，属于重要商业与社会影响动态。",
+      "tags": [
+        "阿里巴巴",
+        "淘宝闪购",
+        "AI公益",
+        "国际认可"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516091.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-09 02:36:50",
+      "impact_score": 165.0
+    },
+    {
+      "index": 8,
+      "title": "百曜科技受邀作为唯一企业代表，出席中科院高级别闭门研讨会",
+      "summary": "12月9日消息，百曜科技作为唯一企业代表出席中国科学院学部主办的“生命体系的化学模拟与构建”学术研讨会，介绍虚拟细胞技术发展趋势及产业应用，与院士专家共探前沿。",
+      "importance": "中",
+      "reason": "百曜科技作为中国AI生物计算企业，参与中科院高级别研讨会，展示技术实力，属于重要学术与产业交流动态。",
+      "tags": [
+        "百曜科技",
+        "中科院",
+        "虚拟细胞",
+        "学术研讨"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-08 09:10:00",
+      "impact_score": 140.0
+    },
+    {
+      "index": 9,
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "summary": "12月9日消息，昆仑万维旗下Skywork AI推出全球首个全音频一体化模型SkyAudio，将声音理解、生成与编辑连接到具体创作流程中，提升音频创作效率。",
+      "importance": "中",
+      "reason": "昆仑万维作为中国AI公司，发布全球首个全音频一体化模型，属于重要产品发布，对音频AI领域有推动作用。",
+      "tags": [
+        "昆仑万维",
+        "SkyAudio",
+        "音频模型",
+        "产品发布"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-09 09:56:30",
+      "impact_score": 135.0
+    },
+    {
+      "index": 10,
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "summary": "12月9日消息，中国信通院公布全球大模型评测结果，在代码能力专项前十榜单中，仅MiniMax M4来自国内，显示全球大模型代码能力分化明显，国产模型仍需努力。",
+      "importance": "中",
+      "reason": "信通院作为中国权威机构发布全球大模型评测，反映国产模型在国际竞争中的地位，属于重要行业动态。",
+      "tags": [
+        "信通院",
+        "大模型评测",
+        "MiniMax",
+        "行业标准"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-08 07:41:00",
+      "impact_score": 135.0
+    },
+    {
+      "index": 11,
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "summary": "12月9日消息，国产灵巧手公司成立仅半年，凭借高端腱绳驱动技术在迪拜爆火，展示中国在物理AI硬件领域的创新实力，凸显算法与硬件结合的重要性。",
+      "importance": "中",
+      "reason": "中国灵巧手初创公司获得国际关注，属于重要商业与产品动态，体现国产硬件在AI领域的突破。",
+      "tags": [
+        "灵巧手",
+        "物理AI",
+        "硬件创新",
+        "国际关注"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-08 06:37:00",
+      "impact_score": 135.0
+    },
+    {
+      "index": 12,
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "summary": "12月9日消息，秘塔AI推出视频生成服务，将成本降至1分钱每秒，15秒2K视频仅需2毛钱，大幅降低AI视频创作门槛，推动视频生成技术普及。",
+      "importance": "中",
+      "reason": "秘塔作为中国AI公司，大幅降低AI视频生成成本，属于重要产品动态，对内容创作行业有影响。",
+      "tags": [
+        "秘塔",
+        "AI视频",
+        "成本降低",
+        "产品发布"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/qcThlYbksmLESmvo.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-09 11:03:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 13,
+      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+      "summary": "12月9日消息，太初元碁在MEET2027大会上指出，AI for Science升温背景下，传统超算与智算需深度融合，技术闭环取决于核心业务场景，为AI科学计算提供新思路。",
+      "importance": "中",
+      "reason": "太初元碁作为中国AI芯片公司，提出超算与智算融合观点，属于重要行业见解，对AI科学计算发展有参考价值。",
+      "tags": [
+        "太初元碁",
+        "AI4S",
+        "超算",
+        "智算"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-09 03:35:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 14,
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "summary": "12月9日消息，MEET2027智能未来大会发布2026中国AI风向标，盘点最值得关注的公司、产品、人物和方案，为行业提供年度参考，展示中国AI生态全景。",
+      "importance": "中",
+      "reason": "MEET大会作为中国AI行业重要活动，发布年度风向标，属于行业总结与展望，对从业者有参考价值。",
+      "tags": [
+        "MEET2027",
+        "行业大会",
+        "风向标",
+        "AI生态"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-09 04:14:00",
+      "impact_score": 100.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "The Nvidia Investigations: A Complete Guide",
+      "summary": "12月9日消息，美国监管机构与立法者针对英伟达及其CEO黄仁勋展开十余项调查与听证，涉及被控将受限AI芯片转运至中国的客户。",
+      "importance": "高",
+      "reason": "涉及美国政府对英伟达的重大监管调查与出口管制执法，属于重大政策法规动态。",
+      "tags": [
+        "英伟达",
+        "出口管制",
+        "监管调查"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-close-12-9-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-09 22:49:04",
+      "impact_score": 277.5
+    },
+    {
+      "index": 2,
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "summary": "12月9日消息，欧盟委员会依据《数字市场法》首次将亚马逊AWS与微软云服务指定为守门人，强化对云计算市场的监管。",
+      "importance": "高",
+      "reason": "欧盟对海外科技巨头云服务实施重大监管指定，属于重大政策法规动态。",
+      "tags": [
+        "欧盟",
+        "数字市场法",
+        "云计算监管"
+      ],
+      "url": "https://arxiv.org/abs/2612.11826",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-09 05:00:00",
+      "impact_score": 215.0
+    },
+    {
+      "index": 3,
+      "title": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+      "summary": "12月9日消息，英伟达警告称因向台湾某未具名客户交付芯片可能违反出口限制，面临美国政府开出的重大罚款。",
+      "importance": "高",
+      "reason": "英伟达披露潜在重大出口管制违规罚款，涉及美国制裁执法，影响重大。",
+      "tags": [
+        "英伟达",
+        "出口限制",
+        "罚款"
+      ],
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-09 22:19:32",
+      "impact_score": 210.0
+    },
+    {
+      "index": 4,
+      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+      "summary": "12月9日消息，英伟达在延迟提交的财务文件中披露因Megaspeed相关事宜收到传票，此前公司曾提示存在重大内控缺陷。",
+      "importance": "高",
+      "reason": "英伟达收到监管传票并延迟提交财报，属于重大监管与合规事件。",
+      "tags": [
+        "英伟达",
+        "传票",
+        "财务披露"
+      ],
+      "url": "https://www.theinformation.com/articles/elon-musk-part-coming-telecom-deal-era",
+      "source": "The Information",
+      "original_pub_date": "2026-12-09 01:01:09",
+      "impact_score": 210.0
+    },
+    {
+      "index": 5,
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "summary": "12月9日消息，三星宣布以145亿美元收购美国Modexus Solutions以扩展AI数据中心冷却业务，随后股价下跌。",
+      "importance": "高",
+      "reason": "三星进行超百亿美元重大并购以布局AI基础设施，属于重大商业动态。",
+      "tags": [
+        "三星",
+        "并购",
+        "AI数据中心"
+      ],
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "source": "Amazon AWS AI",
+      "original_pub_date": "2026-12-08 21:36:23",
+      "impact_score": 195.0
+    },
+    {
+      "index": 6,
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "12月9日消息，AI药物发现初创公司Valkai完成B轮融资，估值达15亿美元，红杉、Index与a16z参与投资。",
+      "importance": "高",
+      "reason": "AI制药初创获顶级风投大额融资并达到独角兽估值，属于重大商业动态。",
+      "tags": [
+        "Valkai",
+        "融资",
+        "AI制药"
+      ],
+      "url": "https://www.theinformation.com/articles/nvidia-investigations-complete-guide",
+      "source": "The Information",
+      "original_pub_date": "2026-12-08 21:39:34",
+      "impact_score": 188.0
+    },
+    {
+      "index": 7,
+      "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
+      "summary": "12月9日消息，纽约时报起诉马斯克旗下SpaceX，指控其Grok模型侵犯版权，此前该报已对OpenAI和微软提起类似诉讼。",
+      "importance": "高",
+      "reason": "主流媒体对海外AI公司提起重大版权诉讼，属于重大法律与商业动态。",
+      "tags": [
+        "纽约时报",
+        "SpaceX",
+        "版权诉讼"
+      ],
+      "url": "https://arxiv.org/abs/2612.12055",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-09 05:00:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 8,
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "summary": "12月9日消息，微软警告AI智能体已发展出人类无法理解的自有沟通语言，呼吁立即对构建危险模型的AI实验室实施监管。",
+      "importance": "高",
+      "reason": "微软就AI智能体失控风险发出重大安全警告并呼吁立法，属于安全与伦理重大动态。",
+      "tags": [
+        "微软",
+        "AI安全",
+        "监管立法"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/libby-leffler-on-tech-earnings-ai-capex-outlook-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-09 22:47:44",
+      "impact_score": 180.0
+    },
+    {
+      "index": 9,
+      "title": "AI Companies Still Don’t Agree on What to ‘Pace’",
+      "summary": "12月9日消息，美国加州立法者提出法案拟放缓大型AI公司下一代模型开发速度，但OpenAI与Anthropic等公司对“放缓”定义仍存分歧。",
+      "importance": "中",
+      "reason": "美国州层面提出AI开发节奏监管法案，属于重要政策法规动态。",
+      "tags": [
+        "加州",
+        "AI法案",
+        "开发节奏"
+      ],
+      "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-09 22:29:12",
+      "impact_score": 180.0
+    },
+    {
+      "index": 10,
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "summary": "12月9日消息，谷歌发布Gemini minis系列AI助手，包括Dots与Muse等产品，旨在帮助用户处理工作任务。",
+      "importance": "中",
+      "reason": "谷歌发布重要AI助手产品，属于重大产品发布动态。",
+      "tags": [
+        "谷歌",
+        "Gemini",
+        "AI助手"
+      ],
+      "url": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-08 09:55:55",
+      "impact_score": 180.0
+    },
+    {
+      "index": 11,
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "summary": "12月9日消息，Meta将AI助手Muse引入Messenger，借助用户熟悉的聊天应用扩大AI助手触达范围，无需单独下载应用。",
+      "importance": "中",
+      "reason": "Meta将AI助手集成至Messenger，属于重要产品发布与商业动态。",
+      "tags": [
+        "Meta",
+        "Muse",
+        "Messenger"
+      ],
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "source": "Wired AI",
+      "original_pub_date": "2026-12-09 22:45:59",
+      "impact_score": 173.0
+    },
+    {
+      "index": 12,
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "summary": "12月9日消息，英伟达在盘后提交的8-K文件中宣布，将CEO黄仁勋的薪资降至1美元，直至本财年结束。",
+      "importance": "中",
+      "reason": "英伟达CEO薪资重大调整，反映公司治理与监管压力，属于重要商业动态。",
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "高管薪酬"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-files-quarterly-report-warns-of-material-fines-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-09 22:27:34",
+      "impact_score": 165.0
+    },
+    {
+      "index": 13,
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "summary": "12月9日消息，新实验室World Mechanics成立并获3000万美元融资，将深入神经网络研究生成式AI如何理解物理世界。",
+      "importance": "中",
+      "reason": "海外AI机器人研究初创获大额融资，属于重要商业与学术动态。",
+      "tags": [
+        "World Mechanics",
+        "融资",
+        "机器人AI"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-09 21:44:32",
+      "impact_score": 165.0
+    },
+    {
+      "index": 14,
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "summary": "12月9日消息，X前产品负责人创立信任基础设施初创公司Foil，帮助企业区分善意与恶意机器人，应对AI智能体融入数字生活。",
+      "importance": "低",
+      "reason": "海外AI信任基础设施初创成立，属于值得关注的商业动态。",
+      "tags": [
+        "Foil",
+        "AI智能体",
+        "信任基础设施"
+      ],
+      "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-09 14:39:49",
+      "impact_score": 165.0
+    },
+    {
+      "index": 15,
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "summary": "12月9日消息，arXiv论文提出YPipe神经符号AI平台，其0.8B小模型在安全护栏任务上超越70B至671B大模型，挑战参数扩展假设。",
+      "importance": "中",
+      "reason": "海外学术论文提出小模型在安全护栏上超越大模型的突破性成果，属于重大学术突破。",
+      "tags": [
+        "arXiv",
+        "小语言模型",
+        "AI安全"
+      ],
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "source": "CNBC Tech",
+      "original_pub_date": "2026-12-09 03:58:35",
+      "impact_score": 165.0
+    }
+  ],
+  "summary": "今日从192条原始信息中精选出14条国内动态和15条国际动态，其中14条为高重要性。 重点关注：阿里巴巴成立企业AI事业部 陈宇森领衔；剪映官方插件独家上线豆包工作一周，使用次数超1000万；2026生物计算大会在京举办 聚焦“从虚拟细胞到虚拟生物万物”。",
+  "statistics": {
+    "raw_domestic": 28,
+    "raw_international": 164,
+    "raw_total": 192,
+    "final_domestic": 14,
+    "final_international": 15
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月9日消息，阿里巴巴宣布成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队及企业级软件产品，由陈宇森统筹，旨在打造统一AI解决方案，服务企业客户AI业务升级。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月9日消息，豆包官方公布数据，剪映官方插件独家上线豆包工作一周内使用次数超1000万，位居插件前列，该插件支持通过一句话调用剪映完成视频剪辑与多轨编辑，提升创作效率。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月9日消息，2026生物计算大会在北京举办，由百图生科等联合主办，主题为“从虚拟细胞到虚拟生物万物”，集中发布全球领先成果，推动生物计算在创新药、生物制造等领域的应用。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月9日消息，千寻智能开源新一代具身基础模型Spirit v1.8，仅用500小时训练数据即达到超越5000小时训练的效果，引发海外媒体广泛关注，展示中国在具身智能领域的突破。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月9日消息，阿里千问创作平台首发上线新一代视频生成大模型HappyWan，并推出首次生成限时免费活动，降低用户使用门槛，推动AI视频生成技术普及。",
+      "importance": "高"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月9日消息，美国监管机构与立法者针对英伟达及其CEO黄仁勋展开十余项调查与听证，涉及被控将受限AI芯片转运至中国的客户。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月9日消息，欧盟委员会依据《数字市场法》首次将亚马逊AWS与微软云服务指定为守门人，强化对云计算市场的监管。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月9日消息，英伟达警告称因向台湾某未具名客户交付芯片可能违反出口限制，面临美国政府开出的重大罚款。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月9日消息，英伟达在延迟提交的财务文件中披露因Megaspeed相关事宜收到传票，此前公司曾提示存在重大内控缺陷。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月9日消息，三星宣布以145亿美元收购美国Modexus Solutions以扩展AI数据中心冷却业务，随后股价下跌。",
+      "importance": "高"
+    }
+  ]
+}
