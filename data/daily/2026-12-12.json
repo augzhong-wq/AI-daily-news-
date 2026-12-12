@@ -1,0 +1,630 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 01:18:25",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
+      "summary": "12月12日消息，DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元，同时百度宣布首次现金分红派息总额约1.5亿美元。",
+      "importance": "高",
+      "reason": "涉及国内AI公司DeepSeek的IPO计划及百度分红，属于重大商业动态。",
+      "tags": [
+        "IPO",
+        "融资",
+        "分红"
+      ],
+      "url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 01:15:00",
+      "impact_score": 435.0
+    },
+    {
+      "index": 2,
+      "title": "中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统",
+      "summary": "12月12日消息，雷鸟创新发布第四代彩色光学系统，将全彩光机体积压缩至0.15 cm³，成为全球最小量产全彩MicroLED光引擎。",
+      "importance": "高",
+      "reason": "国内AR企业雷鸟创新在光学系统上取得突破，属于重大产品发布。",
+      "tags": [
+        "AR",
+        "产品发布",
+        "光学系统"
+      ],
+      "url": "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 10:38:00",
+      "impact_score": 330.0
+    },
+    {
+      "index": 3,
+      "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
+      "summary": "12月12日消息，AI服装设计平台CREABRA启动新一轮融资，拟募资1500万元，投后估值1亿元，此前已获奇绩创坛首轮投资。",
+      "importance": "中",
+      "reason": "国内AI初创公司融资动态，属于商业动态。",
+      "tags": [
+        "融资",
+        "估值",
+        "AI服装"
+      ],
+      "url": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 12:22:00",
+      "impact_score": 285.0
+    },
+    {
+      "index": 4,
+      "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+      "summary": "12月12日消息，小米AI眼镜Pro发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务，支持虹膜核验支付和AI伴游功能。",
+      "importance": "中",
+      "reason": "小米与蚂蚁集团合作推出AI眼镜新产品，属于产品发布与商业合作。",
+      "tags": [
+        "AI眼镜",
+        "支付",
+        "合作"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-11 02:50:22",
+      "impact_score": 270.0
+    },
+    {
+      "index": 5,
+      "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+      "summary": "12月12日消息，智源与北大联合发布StreamDLM，为首个基于扩散语言的流式视频理解模型，在五大公开基准取得多项第一。",
+      "importance": "高",
+      "reason": "国内研究机构联合发布突破性学术成果，属于重大学术突破。",
+      "tags": [
+        "学术突破",
+        "视频理解",
+        "扩散模型"
+      ],
+      "url": "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 03:18:00",
+      "impact_score": 260.0
+    },
+    {
+      "index": 6,
+      "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
+      "summary": "12月12日消息，扩散智能创始人孔令鹏提出扩散模型有望成为具身智能统一多模态底座，其团队Dream-VL在长程任务成功率上比同规模自回归模型高25个百分点。",
+      "importance": "中",
+      "reason": "国内学者提出具身智能新方向，属于学术突破。",
+      "tags": [
+        "具身智能",
+        "扩散模型",
+        "多模态"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 11:29:00",
+      "impact_score": 210.0
+    },
+    {
+      "index": 7,
+      "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+      "summary": "12月12日消息，颜水成团队联合新加坡科技研究局和商汤科技发表研究，提出模型与Harness最优配对方法，9B小模型或能超越DeepSeek、GLM。",
+      "importance": "中",
+      "reason": "国内学者颜水成团队发表重要研究，属于学术突破。",
+      "tags": [
+        "学术研究",
+        "模型优化",
+        "Agent"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 07:24:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 8,
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "summary": "12月12日消息，MiniMax内部模型MIM今起向科研机构分级开放，部分前沿研究能力超出预期。",
+      "importance": "中",
+      "reason": "国内AI公司MiniMax开放内部模型，属于产品发布与学术合作。",
+      "tags": [
+        "模型开放",
+        "科研合作",
+        "MiniMax"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 05:48:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 9,
+      "title": "独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机",
+      "summary": "12月12日消息，大疆、影石背景团队成立织境创新，布局消费级纺织机，已获3家VC和一家CVC投资。",
+      "importance": "低",
+      "reason": "国内创业公司融资动态，属于商业动态。",
+      "tags": [
+        "创业",
+        "融资",
+        "消费级纺织机"
+      ],
+      "url": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 10:42:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 10,
+      "title": "独家丨华工博士团队创业，瞄准仿生机器人「造脸」",
+      "summary": "12月12日消息，华南理工大学博士团队创立类颜科技，主攻仿生人脸表情控制与情感交互技术，项目孵化于HAI实验室。",
+      "importance": "低",
+      "reason": "国内高校团队创业，属于商业动态与学术成果转化。",
+      "tags": [
+        "仿生机器人",
+        "创业",
+        "情感交互"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-11 14:12:47",
+      "impact_score": 135.0
+    },
+    {
+      "index": 11,
+      "title": "“千问大小姐”上线引版权关注，千问官方已确认购买版权",
+      "summary": "12月12日消息，千问APP上线社区共创IP形象“千问大小姐”，官方确认已与创作者达成授权合作，购买版权。",
+      "importance": "低",
+      "reason": "国内AI产品内容运营动态，属于商业合作。",
+      "tags": [
+        "IP授权",
+        "千问",
+        "版权"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-11 10:59:39",
+      "impact_score": 135.0
+    },
+    {
+      "index": 12,
+      "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
+      "summary": "12月12日消息，百望股份自研税务垂类模型TAX Mind在CTA五科同题评测中以647.25分综合第一，领先Qwen4-Max等通用大模型。",
+      "importance": "中",
+      "reason": "国内垂直模型在评测中超越通用大模型，属于技术突破。",
+      "tags": [
+        "垂直模型",
+        "评测",
+        "税务"
+      ],
+      "url": "https://www.leiphone.com/category/weiwu/XM8RSh7kqsQCHLiV.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 05:42:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 13,
+      "title": "重塑民企渠道一年多，WPS 365在制造业跑出「新样本」",
+      "summary": "12月12日消息，金山办公WPS 365在制造业民企渠道取得进展，通过链主企业带动供应链客户，跑通从链主到上下游的路径。",
+      "importance": "低",
+      "reason": "国内企业金山办公的商业拓展动态，属于商业动态。",
+      "tags": [
+        "WPS 365",
+        "制造业",
+        "渠道"
+      ],
+      "url": "https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 02:26:00",
+      "impact_score": 110.0
+    },
+    {
+      "index": 14,
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "summary": "12月12日消息，网易有道CEO周枫发表年终观察，认为2026年是生产力AI的起点。",
+      "importance": "低",
+      "reason": "国内AI企业高管观点，属于行业动态。",
+      "tags": [
+        "行业观察",
+        "生产力AI",
+        "网易有道"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/pQSTekcsiCpnzg01.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 03:11:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 15,
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "summary": "12月12日消息，国产AI视频模型SenseNova Realita实现24小时直播，成本低至1分钟比离线生成1秒还便宜。",
+      "importance": "中",
+      "reason": "国内AI视频模型技术突破，属于产品发布。",
+      "tags": [
+        "AI视频",
+        "直播",
+        "成本"
+      ],
+      "url": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 08:56:00",
+      "impact_score": 100.0
+    },
+    {
+      "index": 16,
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "summary": "12月12日消息，无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地。",
+      "importance": "低",
+      "reason": "国内AI公司中标项目，属于商业动态。",
+      "tags": [
+        "中标",
+        "端云协同",
+        "端侧智能"
+      ],
+      "url": "https://www.leiphone.com/category/gypractice/EpkUKfdCs50abtRH.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-11 01:54:00",
+      "impact_score": 100.0
+    },
+    {
+      "index": 17,
+      "title": "出口大涨！阿里国际站面向中小商家推出海三重利好",
+      "summary": "12月12日消息，阿里国际站面向中小商家推出海三重利好，包括商机保效翻倍、1688商家一盘货做内外贸、AI搜工厂更精准。",
+      "importance": "低",
+      "reason": "国内企业阿里国际站的商业举措，属于商业动态。",
+      "tags": [
+        "阿里国际站",
+        "外贸",
+        "AI"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-11 08:36:54",
+      "impact_score": 97.5
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "summary": "12月12日消息，OpenAI发布GPT-6.3 Astra模型，旨在回应前代GPT-6.2 Astra用户反馈不佳的问题，新模型在性能上有所改进。",
+      "importance": "高",
+      "reason": "OpenAI作为海外AI领军企业，发布旗舰模型属于重大产品发布，符合国际动态标准。",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "产品发布"
+      ],
+      "url": "https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process",
+      "source": "The Information",
+      "original_pub_date": "2026-12-11 00:40:44",
+      "impact_score": 307.5
+    },
+    {
+      "index": 2,
+      "title": "OpenAI Aims for a Rebound With New Astra Model",
+      "summary": "12月12日消息，OpenAI推出GPT-6.3 Astra新版本，CEO Sam Altman表示已解决前代模型的关键投诉，旨在重获用户青睐。",
+      "importance": "高",
+      "reason": "OpenAI旗舰模型更新，涉及CEO表态，属于重大产品发布，国际动态。",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "Sam Altman"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-11 23:06:34",
+      "impact_score": 262.5
+    },
+    {
+      "index": 3,
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "12月12日消息，OpenAI宣布GPT-6.3 Astra首次原生支持视频和音频理解，无需借助工具转换，提升了多模态处理效率。",
+      "importance": "高",
+      "reason": "OpenAI模型多模态能力突破，属于重大产品发布，国际动态。",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "多模态"
+      ],
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "source": "CNBC Tech",
+      "original_pub_date": "2026-12-11 19:00:01",
+      "impact_score": 210.0
+    },
+    {
+      "index": 4,
+      "title": "Europe seeks to halt global US controls on AI hardware",
+      "summary": "12月12日消息，欧洲试图阻止美国对AI硬件的全球出口管制，华盛顿拟议立法可能阻止荷兰ASML向中国出售芯片制造设备。",
+      "importance": "高",
+      "reason": "涉及美欧政策博弈与出口管制，属于重大政策法规，国际动态。",
+      "tags": [
+        "出口管制",
+        "ASML",
+        "欧盟"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/oklo-deep-isolation-ceo-s-on-nuclear-waste-partnership-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-11 22:23:04",
+      "impact_score": 195.0
+    },
+    {
+      "index": 5,
+      "title": "US to Impose Export Curbs on Technology in Quantum Computing",
+      "summary": "12月12日消息，美国政府以国家安全为由，对量子计算软件和设备实施出口限制，涉及新兴技术的地缘政治竞争。",
+      "importance": "高",
+      "reason": "美国出口管制政策，属于重大政策法规，国际动态。",
+      "tags": [
+        "出口管制",
+        "量子计算",
+        "国家安全"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/access-to-nvidia-devices-a-delicate-issue-harding-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-11 19:30:33",
+      "impact_score": 195.0
+    },
+    {
+      "index": 6,
+      "title": "Trump Administration Announces Export Restrictions on Quantum Technologies",
+      "summary": "12月12日消息，美国商务部发布新规，对四类量子计算相关技术建立许可制度，包括大型氦制冷设备、芯片设计软件和光学设备。",
+      "importance": "高",
+      "reason": "美国商务部出口限制新规，属于重大政策法规，国际动态。",
+      "tags": [
+        "出口管制",
+        "量子技术",
+        "美国商务部"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanos-talks-nvidia-tech-pe-value-of-short-selling-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-11 19:20:17",
+      "impact_score": 195.0
+    },
+    {
+      "index": 7,
+      "title": "What Nvidia’s Big Shift Means",
+      "summary": "12月12日消息，英伟达CEO黄仁勋宣布停止向区域云提供商销售芯片，转而采用租赁模式，标志着AI芯片商业模式重大转变。",
+      "importance": "高",
+      "reason": "英伟达重大商业模式调整，属于重大商业动态，国际动态。",
+      "tags": [
+        "英伟达",
+        "商业模式",
+        "黄仁勋"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-11 22:22:54",
+      "impact_score": 180.0
+    },
+    {
+      "index": 8,
+      "title": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis",
+      "summary": "12月12日消息，英伟达计划向区域云提供商租赁AI服务器芯片而非销售，可能缓解新兴云厂商的信贷危机并带来稳定收入。",
+      "importance": "高",
+      "reason": "英伟达商业模式变化影响云生态，属于重大商业动态，国际动态。",
+      "tags": [
+        "英伟达",
+        "租赁模式",
+        "云提供商"
+      ],
+      "url": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-11 01:35:55",
+      "impact_score": 180.0
+    },
+    {
+      "index": 9,
+      "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
+      "summary": "12月12日消息，KBRA报告预计未来三年全球AI相关借贷总额将达1.9万亿美元，AI建设热潮将持续推动债务融资。",
+      "importance": "中",
+      "reason": "涉及全球AI融资趋势，属于重大商业动态，国际动态。",
+      "tags": [
+        "AI融资",
+        "债务",
+        "KBRA"
+      ],
+      "url": "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
+      "source": "The Information",
+      "original_pub_date": "2026-12-11 19:04:20",
+      "impact_score": 173.0
+    },
+    {
+      "index": 10,
+      "title": "Iconiq Raises $5.66 Billion for Its Next Flagship Venture Fund",
+      "summary": "12月12日消息，Iconiq投资公司为其新旗舰风投基金募集56.6亿美元，该公司管理资产超1000亿美元。",
+      "importance": "中",
+      "reason": "大额融资事件，属于重大商业动态，国际动态。",
+      "tags": [
+        "融资",
+        "Iconiq",
+        "风投"
+      ],
+      "url": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-11 00:20:29",
+      "impact_score": 165.0
+    },
+    {
+      "index": 11,
+      "title": "Power On: Amazon’s Bet on Humanoid Robots",
+      "summary": "12月12日消息，亚马逊设备高级副总裁Panos Panay讨论亚马逊收购Fauna Robotics及人形机器人在家庭中的未来。",
+      "importance": "中",
+      "reason": "亚马逊收购机器人公司，属于重大商业动态，国际动态。",
+      "tags": [
+        "亚马逊",
+        "收购",
+        "人形机器人"
+      ],
+      "url": "https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind",
+      "source": "The Information",
+      "original_pub_date": "2026-12-11 14:00:58",
+      "impact_score": 158.0
+    },
+    {
+      "index": 12,
+      "title": "UK chip entrepreneur behind Graphcore launches new venture",
+      "summary": "12月12日消息，Graphcore创始人Nigel Toon启动新创业项目，计划为大型AI数据中心网络技术筹集数亿美元。",
+      "importance": "中",
+      "reason": "英国芯片企业家新动作，属于重大商业动态，国际动态。",
+      "tags": [
+        "Graphcore",
+        "Nigel Toon",
+        "创业"
+      ],
+      "url": "https://www.theinformation.com/articles/nvidias-big-shift-means",
+      "source": "The Information",
+      "original_pub_date": "2026-12-11 01:00:35",
+      "impact_score": 158.0
+    },
+    {
+      "index": 13,
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "summary": "12月12日消息，比尔·盖茨警告随着AI普及，网络攻击将每周发生，呼吁科技领袖推动AI监管。",
+      "importance": "中",
+      "reason": "AI安全与伦理警告，属于安全与伦理，国际动态。",
+      "tags": [
+        "AI安全",
+        "比尔·盖茨",
+        "网络攻击"
+      ],
+      "url": "https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis",
+      "source": "The Information",
+      "original_pub_date": "2026-12-11 00:24:49",
+      "impact_score": 158.0
+    },
+    {
+      "index": 14,
+      "title": "Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind",
+      "summary": "12月12日消息，美国企业日益转向开源AI，但开发者尚不知如何防止黑客利用模型进行网络攻击，安全措施严重滞后。",
+      "importance": "中",
+      "reason": "开源AI安全风险，属于安全与伦理，国际动态。",
+      "tags": [
+        "开源AI",
+        "安全",
+        "伦理"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-11 19:31:55",
+      "impact_score": 150.0
+    },
+    {
+      "index": 15,
+      "title": "Access to Huang's Devices a 'Delicate Legal Balance,' Says Harding",
+      "summary": "12月12日消息，战略与国际研究中心专家Harding表示，黄仁勋律师可能建议英伟达不允许美国政府访问其设备，以免CEO面临额外法律风险。",
+      "importance": "中",
+      "reason": "涉及英伟达CEO法律与国家安全，属于重大政策与法规，国际动态。",
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "法律"
+      ],
+      "url": "https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-11 11:00:03",
+      "impact_score": 150.0
+    },
+    {
+      "index": 16,
+      "title": "Jensen Huang’s affair was a ‘counter-intelligence catastrophe’, lawmaker says",
+      "summary": "12月12日消息，美国众议院情报委员会民主党高层批评英伟达CEO黄仁勋的婚外情为“反情报灾难”，加剧对其审查。",
+      "importance": "中",
+      "reason": "英伟达CEO丑闻涉及国家安全，属于安全与伦理，国际动态。",
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "国家安全"
+      ],
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-11 20:57:05",
+      "impact_score": 145.0
+    },
+    {
+      "index": 17,
+      "title": "Lawmaker Calls for Jensen Huang to Step Down After Testimony",
+      "summary": "12月12日消息，美国众议院情报委员会成员在黄仁勋作证后反应严厉，德州共和党议员Pat Fallon呼吁其辞去英伟达CEO职务。",
+      "importance": "中",
+      "reason": "英伟达CEO面临政治压力，属于重大政策与法规，国际动态。",
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "国会"
+      ],
+      "url": "https://arxiv.org/abs/2612.15841",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-11 05:00:00",
+      "impact_score": 145.0
+    },
+    {
+      "index": 18,
+      "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "summary": "12月12日消息，美国众议院情报委员会成员Gottheimer批评英伟达CEO黄仁勋“重金钱轻国家”，担忧其芯片出口合规问题。",
+      "importance": "中",
+      "reason": "英伟达出口管制合规争议，属于重大政策与法规，国际动态。",
+      "tags": [
+        "英伟达",
+        "出口管制",
+        "黄仁勋"
+      ],
+      "url": "https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony",
+      "source": "The Information",
+      "original_pub_date": "2026-12-11 03:02:19",
+      "impact_score": 143.0
+    }
+  ],
+  "summary": "今日从126条原始信息中精选出17条国内动态和18条国际动态，其中11条为高重要性。 重点关注：美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报；中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统；智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型。",
+  "statistics": {
+    "raw_domestic": 27,
+    "raw_international": 99,
+    "raw_total": 126,
+    "final_domestic": 17,
+    "final_international": 18
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月12日消息，DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元，同时百度宣布首次现金分红派息总额约1.5亿美元。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月12日消息，雷鸟创新发布第四代彩色光学系统，将全彩光机体积压缩至0.15 cm³，成为全球最小量产全彩MicroLED光引擎。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月12日消息，智源与北大联合发布StreamDLM，为首个基于扩散语言的流式视频理解模型，在五大公开基准取得多项第一。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月12日消息，AI服装设计平台CREABRA启动新一轮融资，拟募资1500万元，投后估值1亿元，此前已获奇绩创坛首轮投资。",
+      "importance": "中"
+    },
+    {
+      "index": 5,
+      "summary": "12月12日消息，小米AI眼镜Pro发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务，支持虹膜核验支付和AI伴游功能。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月12日消息，OpenAI发布GPT-6.3 Astra模型，旨在回应前代GPT-6.2 Astra用户反馈不佳的问题，新模型在性能上有所改进。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月12日消息，OpenAI推出GPT-6.3 Astra新版本，CEO Sam Altman表示已解决前代模型的关键投诉，旨在重获用户青睐。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月12日消息，OpenAI宣布GPT-6.3 Astra首次原生支持视频和音频理解，无需借助工具转换，提升了多模态处理效率。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月12日消息，欧洲试图阻止美国对AI硬件的全球出口管制，华盛顿拟议立法可能阻止荷兰ASML向中国出售芯片制造设备。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月12日消息，美国政府以国家安全为由，对量子计算软件和设备实施出口限制，涉及新兴技术的地缘政治竞争。",
+      "importance": "高"
+    }
+  ]
+}
