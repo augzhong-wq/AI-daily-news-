@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 23:36:44",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+      "summary": "12月13日消息，金山办公推出面向组织级场景的AI办公智能体WPS Comate，依托政企客户基本盘和WPS 365优势，推动AI进入企业具体业务场景以帮助员工提效。",
+      "importance": "高",
+      "reason": "金山办公是中国公司，其AI办公产品WPS Comate的发布与商业化属于国内AI产业重大商业动态，且涉及企业级AI落地，影响力较大。",
+      "tags": [
+        "金山办公",
+        "WPS Comate",
+        "AI办公",
+        "企业服务"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-13 03:52:06",
+      "impact_score": 285.0
+    },
+    {
+      "index": 2,
+      "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
+      "summary": "12月13日消息，2026年度ATEC科技精英赛线下决赛在中国香港开幕，来自清华、北大、港大等全球20支赛队131位选手参与，围绕越野行进、垃圾拾取与分类投放、复杂地形越障三项任务展开角逐。",
+      "importance": "高",
+      "reason": "赛事在中国香港举办，由蚂蚁集团等中国机构主办，属于中国AI与机器人领域的重大学术竞赛活动，体现国内具身智能技术发展。",
+      "tags": [
+        "ATEC2026",
+        "具身智能",
+        "机器人",
+        "学术竞赛"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-13 06:21:00",
+      "impact_score": 210.0
+    },
+    {
+      "index": 3,
+      "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+      "summary": "12月13日消息，蚂蚁集团主办的ATEC2026科技精英赛在中国香港举行，20支赛队131位选手参与山地机器人挑战，旨在打造具身智能的“图灵测试”，推动机器人在真实复杂环境中的能力验证。",
+      "importance": "高",
+      "reason": "蚂蚁集团是中国公司，该赛事聚焦具身智能前沿，属于国内AI学术与产业重大活动，具有较高行业影响力。",
+      "tags": [
+        "蚂蚁集团",
+        "ATEC2026",
+        "具身智能",
+        "机器人"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-13 06:22:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 4,
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "summary": "12月13日消息，商汤大装置宣善明在MEET2027上介绍异构混推方案，该方案性价比最高可达海外主流算力方案的3倍，展现商汤在AI算力基础设施领域的成本优势与技术突破。",
+      "importance": "中",
+      "reason": "商汤是中国AI领军企业，其大装置算力方案的技术突破属于国内AI基础设施重要动态，对产业降本增效有积极意义。",
+      "tags": [
+        "商汤",
+        "算力",
+        "异构混推",
+        "MEET2027"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-13 06:21:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 5,
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "summary": "12月13日消息，昆仑万维方汉在MEET2027上表示，中国短剧正在成为全球第四大视听形态，并称“AI时代的奈飞正在冉冉升起”，展现中国AI+内容出海的商业潜力。",
+      "importance": "中",
+      "reason": "昆仑万维是中国公司，其关于中国短剧与AI结合出海的判断属于国内AI商业动态，涉及文化输出与AI应用，具有一定行业影响力。",
+      "tags": [
+        "昆仑万维",
+        "短剧",
+        "AI出海",
+        "MEET2027"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-13 14:40:54",
+      "impact_score": 150.0
+    },
+    {
+      "index": 6,
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "summary": "12月13日消息，酷哇科技在MEET2027上提出，通用大模型之外机器人还需“养成”物理直觉以应对环境变化，该观点为国内具身智能技术路径提供重要参考。",
+      "importance": "中",
+      "reason": "酷哇科技是中国机器人公司，其关于具身智能物理直觉的技术观点属于国内AI学术与产业前沿讨论，对机器人发展有启示意义。",
+      "tags": [
+        "酷哇科技",
+        "具身智能",
+        "物理直觉",
+        "MEET2027"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-12 13:49:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 7,
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "summary": "12月13日消息，业内指出“听懂”正成为端侧智能的第一瓶颈，从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”，呼吁提升端侧语音交互能力。",
+      "importance": "中",
+      "reason": "该新闻聚焦中国端侧智能与家庭AI应用的技术瓶颈，属于国内AI产业技术讨论，对端侧智能发展具有参考价值。",
+      "tags": [
+        "端侧智能",
+        "语音交互",
+        "家庭AI",
+        "技术瓶颈"
+      ],
+      "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-12 10:25:00",
+      "impact_score": 115.0
+    },
+    {
+      "index": 8,
+      "title": "追觅扫地机欧洲市场双第一，筑牢增长基本盘",
+      "summary": "12月13日消息，IDC报告显示2026年前三季度追觅扫地机欧洲市场出货量份额34.1%、销售额份额35.8%均列第一，凭借仿生机械臂等核心技术持续扩大高端市场份额。",
+      "importance": "低",
+      "reason": "追觅是中国科技公司，其欧洲市场领先属于国内企业出海商业动态，但扫地机品类AI属性较弱，重要性相对较低。",
+      "tags": [
+        "追觅",
+        "扫地机",
+        "欧洲市场",
+        "IDC"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-12 06:02:00",
+      "impact_score": 115.0
+    },
+    {
+      "index": 9,
+      "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
+      "summary": "12月13日消息，IDC数据显示追觅扫地机2026年前三季度欧洲出货量份额34.1%、销售额份额35.8%双双第一，围绕高速数字马达、仿生机械臂等技术持续创新巩固高端优势。",
+      "importance": "低",
+      "reason": "追觅为中国公司，该新闻反映其欧洲市场表现，属于国内企业出海商业动态，但AI技术含量有限，重要性偏低。",
+      "tags": [
+        "追觅",
+        "扫地机",
+        "欧洲第一",
+        "技术创新"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-13 06:21:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 10,
+      "title": "IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一",
+      "summary": "12月13日消息，IDC最新报告显示追觅扫地机2026年前三季度欧洲出货量与销售额均列第一，份额分别为34.1%和35.8%，体现其技术创新与产品价值获欧洲高端市场认可。",
+      "importance": "低",
+      "reason": "追觅是中国公司，该新闻属于国内企业海外商业成绩，但品类AI属性不强，重要性较低。",
+      "tags": [
+        "追觅",
+        "扫地机",
+        "欧洲市场",
+        "IDC"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-13 06:52:53",
+      "impact_score": 45.0
+    },
+    {
+      "index": 11,
+      "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+      "summary": "12月13日消息，IDC报告称追觅扫地机2026年前三季度欧洲出货量份额34.1%、销售额份额35.8%均第一，通过仿生机械臂、蒸汽清洁等技术迭代持续提升市场份额。",
+      "importance": "低",
+      "reason": "追觅为中国公司，该新闻重复其欧洲市场领先表现，属于国内企业出海动态，但AI相关性较弱，重要性低。",
+      "tags": [
+        "追觅",
+        "扫地机",
+        "欧洲第一",
+        "技术迭代"
+      ],
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-13 06:30:06",
+      "impact_score": 45.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Rep Quigley Seeks Nvidia National Security Assessment",
+      "summary": "12月13日消息，美国民主党众议员奎格利呼吁对英伟达芯片涉嫌流向中国一事进行独立调查和情报评估，此前英伟达CEO黄仁勋已赴国会作证。",
+      "importance": "高",
+      "reason": "涉及美国对华芯片出口管制的国家安全调查，属于重大政策与法规动态。",
+      "tags": [
+        "国家安全",
+        "出口管制",
+        "英伟达",
+        "国会调查"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-13 15:44:44",
+      "impact_score": 330.0
+    },
+    {
+      "index": 2,
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "summary": "12月13日消息，Anthropic首席执行官阿莫代伊表示AI技术具有不可预测性，并点名黄仁勋和扎克伯格等业界领袖并不理解AI系统的本质，呼吁行业深度关切。",
+      "importance": "高",
+      "reason": "头部AI公司CEO对AI安全风险发表重大公开警告，属于安全与伦理动态。",
+      "tags": [
+        "Anthropic",
+        "AI安全",
+        "行业领袖"
+      ],
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "source": "CNBC Tech",
+      "original_pub_date": "2026-12-13 15:46:31",
+      "impact_score": 180.0
+    },
+    {
+      "index": 3,
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "12月13日消息，OpenAI和Anthropic的前安全员工转向立法者，推动立法以减缓前沿AI开发，称实验室内部的竞争压力削弱了AI安全保障努力。",
+      "importance": "高",
+      "reason": "前头部AI公司安全人员推动AI立法，属于重大政策与法规动态。",
+      "tags": [
+        "AI安全",
+        "立法",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/disney-s-gaming-ambitions-raise-child-safety-concerns-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-13 14:41:30",
+      "impact_score": 180.0
+    },
+    {
+      "index": 4,
+      "title": "Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout",
+      "summary": "12月13日消息，英伟达CEO黄仁勋宣布将向部分区域云厂商出租芯片而非出售，这一商业模式重大转变可能减缓新兴云服务商的洗牌进程。",
+      "importance": "高",
+      "reason": "英伟达商业模式重大调整，影响AI芯片与云服务市场格局，属于重大商业动态。",
+      "tags": [
+        "英伟达",
+        "芯片租赁",
+        "云服务",
+        "商业模式"
+      ],
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-12 18:00:00",
+      "impact_score": 160.0
+    },
+    {
+      "index": 5,
+      "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+      "summary": "12月13日消息，Skype联合创始人、DeepMind早期投资人塔林指责AI公司利润优先于安全，称AI实验室正‘走向悬崖’，引发业界对AI安全治理的广泛关注。",
+      "importance": "高",
+      "reason": "知名投资人公开批评AI公司安全治理，属于安全与伦理重大争议。",
+      "tags": [
+        "AI安全",
+        "投资人",
+        "伦理争议"
+      ],
+      "url": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout",
+      "source": "The Information",
+      "original_pub_date": "2026-12-13 17:31:07",
+      "impact_score": 158.0
+    },
+    {
+      "index": 6,
+      "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+      "summary": "12月13日消息，三星电子考虑向韩国芯片设计公司Rebellions投资约3000亿韩元（约2.26亿美元），以强化AI芯片领域布局。",
+      "importance": "高",
+      "reason": "三星重大AI芯片投资，属于重大商业动态。",
+      "tags": [
+        "三星",
+        "AI芯片",
+        "投资",
+        "韩国"
+      ],
+      "url": "https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-13 05:00:09",
+      "impact_score": 142.5
+    },
+    {
+      "index": 7,
+      "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+      "summary": "12月13日消息，微软总裁布拉德·史密斯呼吁即将上任的民主党主导的国会加快AI监管立法，称需要法律护栏让美国人相信AI能成为向善的力量。",
+      "importance": "高",
+      "reason": "微软高管呼吁加快AI立法，属于重大政策与法规动态。",
+      "tags": [
+        "微软",
+        "AI监管",
+        "国会立法"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/wisetech-s-white-says-plan-in-place-but-he-s-not-retiring-soon",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-13 03:48:09",
+      "impact_score": 142.5
+    },
+    {
+      "index": 8,
+      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+      "summary": "12月13日消息，澳大利亚总理阿尔巴尼斯将与顶级AI领袖讨论网络安全问题，要求其保证协助加强在线安全，此前该国多家企业和公共服务遭遇网络攻击。",
+      "importance": "高",
+      "reason": "澳大利亚政府就网络安全与AI领袖交涉，属于海外政府政策动态。",
+      "tags": [
+        "澳大利亚",
+        "网络安全",
+        "AI领袖",
+        "政府"
+      ],
+      "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-12 05:00:27",
+      "impact_score": 142.5
+    },
+    {
+      "index": 9,
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "summary": "12月13日消息，前美国网络安全和基础设施安全局局长伊斯特利表示，AI安全风险已形成‘正在关闭的危险窗口’，并分享了她对当前黑客攻击和系统故障频发时期的思考。",
+      "importance": "高",
+      "reason": "前美国政府高官对AI安全风险发出重大警告，属于安全与伦理动态。",
+      "tags": [
+        "AI安全",
+        "网络安全",
+        "前政府官员"
+      ],
+      "url": "https://www.theinformation.com/articles/oracle-micron-deck-week",
+      "source": "The Information",
+      "original_pub_date": "2026-12-13 23:01:19",
+      "impact_score": 112.5
+    },
+    {
+      "index": 10,
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "summary": "12月13日消息，谷歌发布最新图像模型Nano Banana 3，支持调整光照、分离图层和精准编辑文字，使合成修改更易被伪装成真实内容，标志AI编辑时代正式到来。",
+      "importance": "中",
+      "reason": "谷歌重要AI图像模型发布，属于重大产品发布。",
+      "tags": [
+        "谷歌",
+        "AI图像模型",
+        "产品发布"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-13 06:45:42",
+      "impact_score": 112.5
+    },
+    {
+      "index": 11,
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "summary": "12月13日消息，美国研究人员发现边境网络安全漏洞，导致奥特曼、比尔·盖茨及英国王室等数十位知名人士的护照扫描件、生物识别数据和旅行记录可能被黑客获取。",
+      "importance": "中",
+      "reason": "重大网络安全事件涉及知名AI人物，属于安全与伦理动态。",
+      "tags": [
+        "网络安全",
+        "数据泄露",
+        "边境安全"
+      ],
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-13 19:33:17",
+      "impact_score": 93.0
+    },
+    {
+      "index": 12,
+      "title": "Chip-backed AI debt deals surpass $200bn",
+      "summary": "12月13日消息，以芯片为支撑的AI债务交易规模已超过2000亿美元，这一新资产类别预计未来几年将超过数据中心债务，但贷款方可能面临折旧风险。",
+      "importance": "中",
+      "reason": "AI相关债务市场重大动态，属于重大商业动态。",
+      "tags": [
+        "AI债务",
+        "芯片",
+        "金融市场"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-13 18:25:35",
+      "impact_score": 90.0
+    },
+    {
+      "index": 13,
+      "title": "AI boom drives record rise in computer prices",
+      "summary": "12月13日消息，AI热潮推动计算机价格创纪录上涨，美国、欧元区、加拿大和英国的电脑价格涨幅超过整体通胀率的两倍。",
+      "importance": "中",
+      "reason": "AI热潮对全球计算机价格的重大经济影响，属于商业动态。",
+      "tags": [
+        "AI热潮",
+        "计算机价格",
+        "通胀"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-13 00:07:45",
+      "impact_score": 90.0
+    },
+    {
+      "index": 14,
+      "title": "AI Crash Risk Gets Xi’s Attention as China Faces Off With US",
+      "summary": "12月13日消息，中国领导层对AI泡沫风险发出警示，与特朗普对AI的坚定信心形成鲜明对比，市场抛售、丑闻及选民对数据中心的反弹正加剧中美AI竞争的不确定性。",
+      "importance": "中",
+      "reason": "涉及中美AI竞争与政策取向对比，主体包含美国政策动态，属于国际动态。",
+      "tags": [
+        "中美竞争",
+        "AI风险",
+        "政策"
+      ],
+      "url": "https://www.theinformation.com/articles/guns-cash-air-filters-ai-doom-prep-widens-beyond-tech-super-rich",
+      "source": "The Information",
+      "original_pub_date": "2026-12-12 14:04:41",
+      "impact_score": 86.5
+    }
+  ],
+  "summary": "今日从53条原始信息中精选出11条国内动态和14条国际动态，其中12条为高重要性。 重点关注：AI办公进企业，WPS Comate的To B生意怎么做？；清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机；打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”。",
+  "statistics": {
+    "raw_domestic": 15,
+    "raw_international": 38,
+    "raw_total": 53,
+    "final_domestic": 11,
+    "final_international": 14
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月13日消息，金山办公推出面向组织级场景的AI办公智能体WPS Comate，依托政企客户基本盘和WPS 365优势，推动AI进入企业具体业务场景以帮助员工提效。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月13日消息，2026年度ATEC科技精英赛线下决赛在中国香港开幕，来自清华、北大、港大等全球20支赛队131位选手参与，围绕越野行进、垃圾拾取与分类投放、复杂地形越障三项任务展开角逐。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月13日消息，蚂蚁集团主办的ATEC2026科技精英赛在中国香港举行，20支赛队131位选手参与山地机器人挑战，旨在打造具身智能的“图灵测试”，推动机器人在真实复杂环境中的能力验证。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月13日消息，商汤大装置宣善明在MEET2027上介绍异构混推方案，该方案性价比最高可达海外主流算力方案的3倍，展现商汤在AI算力基础设施领域的成本优势与技术突破。",
+      "importance": "中"
+    },
+    {
+      "index": 5,
+      "summary": "12月13日消息，昆仑万维方汉在MEET2027上表示，中国短剧正在成为全球第四大视听形态，并称“AI时代的奈飞正在冉冉升起”，展现中国AI+内容出海的商业潜力。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月13日消息，美国民主党众议员奎格利呼吁对英伟达芯片涉嫌流向中国一事进行独立调查和情报评估，此前英伟达CEO黄仁勋已赴国会作证。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月13日消息，Anthropic首席执行官阿莫代伊表示AI技术具有不可预测性，并点名黄仁勋和扎克伯格等业界领袖并不理解AI系统的本质，呼吁行业深度关切。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月13日消息，OpenAI和Anthropic的前安全员工转向立法者，推动立法以减缓前沿AI开发，称实验室内部的竞争压力削弱了AI安全保障努力。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月13日消息，英伟达CEO黄仁勋宣布将向部分区域云厂商出租芯片而非出售，这一商业模式重大转变可能减缓新兴云服务商的洗牌进程。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月13日消息，Skype联合创始人、DeepMind早期投资人塔林指责AI公司利润优先于安全，称AI实验室正‘走向悬崖’，引发业界对AI安全治理的广泛关注。",
+      "importance": "高"
+    }
+  ]
+}
