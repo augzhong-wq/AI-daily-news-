@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15 04:44:09",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "Kling 4.5 Preview来了！打造视频模型理解与叙事能力新标杆",
+      "summary": "12月15日消息，可灵AI正式发布全新视频生成模型Kling 4.5 Preview，支持单次最长45秒视频直出，在复杂提示词理解、高速运动、角色表演及对白音效等方面全面升级，并新增样片模式，目前已对会员优先开放体验。",
+      "importance": "高",
+      "reason": "国内头部AI视频模型重大版本发布，45秒直出能力显著提升行业标杆，属于重大产品发布。",
+      "tags": [
+        "可灵AI",
+        "视频生成",
+        "模型发布"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-14 04:35:00",
+      "impact_score": 335.0
+    },
+    {
+      "index": 2,
+      "title": "Apple智能正式上线，iPhone、iPad和Mac均可调用千问",
+      "summary": "12月15日消息，Apple在中国正式上线Apple智能，用户可通过Siri调用千问进行照片文档提问和写作创作，复杂任务可跳转千问APP处理，此前阿里巴巴与Apple达成合作将千问集成至Apple智能。",
+      "importance": "高",
+      "reason": "阿里千问与苹果达成重大战略合作并正式落地，覆盖数亿苹果设备用户，属于重大商业动态。",
+      "tags": [
+        "阿里巴巴",
+        "千问",
+        "Apple智能",
+        "战略合作"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/tAIDTrGr4aJLafmq.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-15 01:08:00",
+      "impact_score": 285.0
+    },
+    {
+      "index": 3,
+      "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
+      "summary": "12月15日消息，材料物理智能引擎公司元材新界完成近亿元人民币种子+轮融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，两个月内连融两轮累计超亿元，资金将用于跨尺度材料基础模型迭代及产业试点。",
+      "importance": "高",
+      "reason": "国内AI材料科学领域大额融资，两个月连融两轮累计超亿元，属于重大商业动态。",
+      "tags": [
+        "元材新界",
+        "融资",
+        "材料AI",
+        "基础模型"
+      ],
+      "url": "https://www.qbitai.com/2026/12/517161.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-14 07:20:58",
+      "impact_score": 270.0
+    },
+    {
+      "index": 4,
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "summary": "12月15日消息，消费级AR品牌雷鸟创新举办iO系列技术发布会，正式发布第四代彩色光学系统，其全彩光引擎体积仅0.15立方厘米为全球最小量产方案，进一步推动AR眼镜轻量化与全彩显示能力升级。",
+      "importance": "高",
+      "reason": "国内AR头部企业发布全球最小量产全彩光引擎，属于重大产品发布。",
+      "tags": [
+        "雷鸟创新",
+        "AR",
+        "光引擎",
+        "产品发布"
+      ],
+      "url": "https://www.qbitai.com/2026/12/517024.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-14 04:36:32",
+      "impact_score": 155.0
+    },
+    {
+      "index": 5,
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "summary": "12月15日消息，百曜科技宣布完成连续两轮融资，半年内累计完成四轮融资，并正式启动登月计划，聚焦攻克虚拟细胞领域的三座大山，加速AI驱动的细胞模拟与生物计算平台研发。",
+      "importance": "高",
+      "reason": "国内AI生物计算公司半年四轮融资并启动重大研发计划，属于重大商业动态。",
+      "tags": [
+        "百曜科技",
+        "融资",
+        "虚拟细胞",
+        "AI生物"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-14 01:46:00",
+      "impact_score": 150.0
+    },
+    {
+      "index": 6,
+      "title": "为什么这家新成立具身智能公司能连获产业方投资？",
+      "summary": "12月15日消息，具身智能公司慧启动元获多家产业方数千万元新一轮投资，上海某头部具身智能公司等多个产投方参与，公司聚焦机器人从单机能力走向真实作业的系统问题，打造具身智能规模化应用的基础设施。",
+      "importance": "中",
+      "reason": "国内具身智能领域产业方连续下注的融资事件，反映行业基础设施方向受资本关注。",
+      "tags": [
+        "慧启动元",
+        "具身智能",
+        "融资"
+      ],
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-14 08:29:25",
+      "impact_score": 135.0
+    },
+    {
+      "index": 7,
+      "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+      "summary": "12月15日消息，光鉴科技正式发布Nova第一人称具身数据系统，采用头环、双腕环与随身背包可穿戴形态，整机配置10路相机，从机器人本体数据需求出发在光学参数、轨迹精度等方面形成系统优势，让训练数据从采集源头对齐本体。",
+      "importance": "中",
+      "reason": "国内具身智能数据采集领域重要产品发布，解决行业数据源头瓶颈问题。",
+      "tags": [
+        "光鉴科技",
+        "具身智能",
+        "数据系统",
+        "产品发布"
+      ],
+      "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-14 06:41:00",
+      "impact_score": 135.0
+    },
+    {
+      "index": 8,
+      "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+      "summary": "12月15日消息，即梦桌面端重磅上线，携手英特尔与联想优化创作体验，面向短剧与影像创作场景提升工作流畅度，帮助创作者减少卡顿与无效等待，将更多精力投入故事与画面表达。",
+      "importance": "中",
+      "reason": "国内AI创作工具重要产品上线，联合英特尔联想拓展桌面端生态。",
+      "tags": [
+        "即梦",
+        "桌面端",
+        "AI创作",
+        "产品上线"
+      ],
+      "url": "https://www.qbitai.com/2026/12/517110.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-14 06:40:07",
+      "impact_score": 135.0
+    },
+    {
+      "index": 9,
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "summary": "12月15日消息，TRAE正式上线Agent Team功能，以多智能体协作模式告别Session牢笼，面向开发者与办公场景提供分工协作的智能体团队能力，提升复杂任务的处理效率。",
+      "importance": "中",
+      "reason": "国内AI编程工具TRAE推出多智能体协作功能，属于重要产品更新。",
+      "tags": [
+        "TRAE",
+        "Agent",
+        "多智能体",
+        "产品上线"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/fHwArfGVnlaPqNdO.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-15 01:47:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 10,
+      "title": "清华金融博士用千问APP搭建工具实测“大A祖训”，“高开不追”十年亏掉99.68%",
+      "summary": "12月15日消息，五位清华大学五道口金融学院博士生借助千问APP搭建股市策略回测引擎拣字，将上百条大A祖训转化为买卖规则并用十年A股行情模拟验证，52组组合策略中36组取得正向收益，最高收益率达73.38%。",
+      "importance": "中",
+      "reason": "国内AI应用在金融量化回测场景的典型实践，体现千问APP工具化能力。",
+      "tags": [
+        "千问",
+        "金融AI",
+        "回测",
+        "应用案例"
+      ],
+      "url": "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-14 06:41:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 11,
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "summary": "12月15日消息，超过2万名大学生涌入华为CANN开源社区参与算子开发，从调库侠转向手搓算子，反映出国内AI基础软件开源生态对年轻开发者的吸引力持续增强。",
+      "importance": "中",
+      "reason": "华为CANN开源社区生态建设重要进展，体现国内AI基础软件人才培养。",
+      "tags": [
+        "华为",
+        "CANN",
+        "开源",
+        "算子开发"
+      ],
+      "url": "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-14 04:04:00",
+      "impact_score": 115.0
+    },
+    {
+      "index": 12,
+      "title": "九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦",
+      "summary": "12月15日消息，九章云极DataCanvas参展第46届GITEX GLOBAL，围绕主权AI与AI工厂两条主线展示可在本地部署、由本地伙伴运营、按实际用量结算的智算云能力，推动算力建在本地与效率算到每瓦。",
+      "importance": "中",
+      "reason": "国内智算云企业出海参展，展示主权AI与本地化算力方案。",
+      "tags": [
+        "九章云极",
+        "智算云",
+        "主权AI",
+        "出海"
+      ],
+      "url": "https://www.leiphone.com/category/chips/3Bd7lmv9Qjo9VLby.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-14 01:59:00",
+      "impact_score": 115.0
+    },
+    {
+      "index": 13,
+      "title": "物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目",
+      "summary": "12月15日消息，2026沧州零碳产业大会在河北沧州举办，由全联新能源商会主办、远景科技集团承办，400余位政产学研嘉宾共探人工智能加能源背景下的零碳产业高质量发展之路，并启动链聚锂电动能共创零碳新城仪式。",
+      "importance": "中",
+      "reason": "国内AI加能源零碳产业重要会议，远景科技集团承办体现产业落地。",
+      "tags": [
+        "沧州",
+        "零碳",
+        "物理AI",
+        "远景科技"
+      ],
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-14 07:27:50",
+      "impact_score": 112.5
+    },
+    {
+      "index": 14,
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "summary": "12月15日消息，B站build in bilibili AI创造公开赛第二赛季公布首期入围黑马榜，00后占比过半，近九成参赛者为新面孔，展现出国内年轻群体在AI创造领域的活跃度与创造力。",
+      "importance": "低",
+      "reason": "国内AI开发者社区赛事动态，反映年轻群体AI创作热情。",
+      "tags": [
+        "B站",
+        "AI创造公开赛",
+        "开发者生态"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/iNEvr2fQJ6beoTBl.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-15 01:49:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 15,
+      "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+      "summary": "12月15日消息，网易有道张艺在MEET2027大会上表示，AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点，让Agent主动适应人的习惯成为产品演进方向。",
+      "importance": "低",
+      "reason": "国内AI企业高管对行业趋势的判断，涉及语音交互与Agent方向。",
+      "tags": [
+        "网易有道",
+        "语音交互",
+        "Agent",
+        "行业观点"
+      ],
+      "url": "https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-14 06:23:00",
+      "impact_score": 105.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "美国参议员提出两党法案监管先进AI",
+      "summary": "12月15日消息，美国两位参议员提出两党立法提案，要求AI开发者向商务部提供即将推出的模型网络安全威胁信息及内部模型评估结果，并授权商务部对先进AI模型进行监管。",
+      "importance": "高",
+      "reason": "美国联邦层面重大AI立法动向，涉及AI安全监管与合规要求，对全球AI产业政策具有示范效应。",
+      "tags": [
+        "AI立法",
+        "监管",
+        "美国政策"
+      ],
+      "url": "https://www.theinformation.com/articles/security-credit-nvidia-will-define-ai-2027",
+      "source": "The Information",
+      "original_pub_date": "2026-12-14 17:00:58",
+      "impact_score": 290.0
+    },
+    {
+      "index": 2,
+      "title": "OpenAI发布Skydive语音控制工具，声称比人操作电脑更快",
+      "summary": "12月15日消息，OpenAI为ChatGPT macOS桌面应用推出重大升级Skydive，基于新GPT-6.1 Terra模型，可通过语音控制电脑完成打开应用、写消息、管理窗口等操作，声称速度远超人类。",
+      "importance": "高",
+      "reason": "OpenAI旗舰级产品功能发布，GPT-6.1 Terra模型首次亮相，标志AI代理操控计算机能力的重要突破。",
+      "tags": [
+        "OpenAI",
+        "GPT-6.1",
+        "产品发布",
+        "AI代理"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-14 23:15:29",
+      "impact_score": 277.5
+    },
+    {
+      "index": 3,
+      "title": "Cloudflare宣布与未具名客户达成86亿美元大单",
+      "summary": "12月15日消息，Cloudflare宣布与一家未具名的美国领先AI公司签署七年期86亿美元协议，其中79亿美元用于CPU算力容量，其余用于云服务，消息公布后盘后股价涨超5%。",
+      "importance": "高",
+      "reason": "AI基础设施领域巨额商业合同，反映AI算力需求持续爆发，对云计算与AI产业链有重要信号意义。",
+      "tags": [
+        "Cloudflare",
+        "AI算力",
+        "大额合同"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-15 00:20:26",
+      "impact_score": 225.0
+    },
+    {
+      "index": 4,
+      "title": "Perplexity以350亿美元估值融资，英伟达参投",
+      "summary": "12月15日消息，AI搜索公司Perplexity以350亿美元估值完成新一轮融资，英伟达参与投资，其向企业AI转型的战略初见成效。",
+      "importance": "高",
+      "reason": "AI搜索赛道最大规模融资之一，英伟达参投凸显芯片巨头对AI应用层的战略布局。",
+      "tags": [
+        "Perplexity",
+        "融资",
+        "英伟达",
+        "AI搜索"
+      ],
+      "url": "https://www.ft.com/content/117d5451-1586-4e11-8fb5-99f31d94989d?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-14 13:17:18",
+      "impact_score": 195.0
+    },
+    {
+      "index": 5,
+      "title": "出版商指控Meta策划大规模图书扫描以训练AI",
+      "summary": "12月15日消息，据Politico报道，出版商在版权诉讼中披露的内部文件显示，Meta为规避图书盗版争议，购买数百万册实体书并通过工业扫描仪扫描以训练AI模型，过程中可能销毁原书。",
+      "importance": "高",
+      "reason": "涉及Meta重大版权争议与AI训练数据合规问题，可能对全球AI训练数据获取方式产生深远法律影响。",
+      "tags": [
+        "Meta",
+        "版权诉讼",
+        "AI训练数据",
+        "伦理争议"
+      ],
+      "url": "https://arxiv.org/abs/2612.17452",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-14 05:00:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 6,
+      "title": "美国支持阿根廷页岩区35亿美元AI投资",
+      "summary": "12月15日消息，美国进出口银行表示愿为阿根廷瓦卡穆埃尔塔页岩区的一个AI计算园区提供高达35亿美元融资，此举体现特朗普总统对阿根廷总统米莱的支持。",
+      "importance": "高",
+      "reason": "美国政府通过金融工具推动海外AI基础设施布局，具有地缘政治与AI产业竞争双重意义。",
+      "tags": [
+        "美国",
+        "阿根廷",
+        "AI基础设施",
+        "地缘政治"
+      ],
+      "url": "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai",
+      "source": "The Information",
+      "original_pub_date": "2026-12-14 19:13:12",
+      "impact_score": 160.0
+    },
+    {
+      "index": 7,
+      "title": "甲骨文云业务收入超预期，AI数据中心需求强劲",
+      "summary": "12月15日消息，甲骨文公布云基础设施业务收入翻倍至100亿美元，超出分析师预期，显示其为OpenAI等客户交付大规模数据中心项目进展顺利。",
+      "importance": "中",
+      "reason": "Oracle作为AI云基础设施关键玩家，业绩超预期验证AI算力需求持续性，对市场情绪有重要影响。",
+      "tags": [
+        "甲骨文",
+        "云基础设施",
+        "AI数据中心",
+        "财报"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/openai-s-skydive-brings-mac-voice-control-privacy-risks-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-15 00:17:44",
+      "impact_score": 157.5
+    },
+    {
+      "index": 8,
+      "title": "甲骨文11月季度烧钱244亿美元但称趋势将逆转",
+      "summary": "12月15日消息，甲骨文披露截至11月30日季度因AI数据中心支出创纪录烧钱244亿美元，但公司表示随着客户预付AI服务器租赁费用增加，未来几个季度现金消耗将显著放缓。",
+      "importance": "中",
+      "reason": "揭示AI数据中心建设的巨额资本开支压力与商业模式转变，对评估AI基础设施投资回报有参考价值。",
+      "tags": [
+        "甲骨文",
+        "AI数据中心",
+        "资本开支",
+        "现金流"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source": "MIT Technology Review",
+      "original_pub_date": "2026-12-14 13:10:00",
+      "impact_score": 157.5
+    },
+    {
+      "index": 9,
+      "title": "OpenAI推出Skydive Mac语音控制功能，引发隐私风险担忧",
+      "summary": "12月15日消息，OpenAI为ChatGPT推出名为Skydive的新功能，允许用户通过语音控制Mac电脑，可打开应用、写消息和管理窗口，但彭博社指出该工具在苹果竞争力不足之际推出，同时引发隐私风险担忧。",
+      "importance": "中",
+      "reason": "OpenAI桌面端AI代理功能落地，但隐私安全问题值得关注，反映AI操控个人设备的新趋势与争议。",
+      "tags": [
+        "OpenAI",
+        "Skydive",
+        "隐私风险",
+        "AI代理"
+      ],
+      "url": "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer",
+      "source": "The Information",
+      "original_pub_date": "2026-12-15 00:07:49",
+      "impact_score": 147.0
+    },
+    {
+      "index": 10,
+      "title": "OpenAI招募中国广告公司以在IPO前提升收入",
+      "summary": "12月15日消息，OpenAI已开始招募中国广告公司，试图在明年备受关注的IPO前提升收入，显示其商业化步伐加快。",
+      "importance": "中",
+      "reason": "OpenAI IPO前商业化策略的重要信号，涉及中国市场合作，但主体为海外公司故归入国际动态。",
+      "tags": [
+        "OpenAI",
+        "IPO",
+        "商业化",
+        "广告"
+      ],
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-14 19:32:28",
+      "impact_score": 145.0
+    },
+    {
+      "index": 11,
+      "title": "苹果称Siri Recap和Live Rewind不会随最新软件更新发布",
+      "summary": "12月15日消息，苹果表示Siri Recap和Live Rewind两项功能将不会随最新软件更新发布，公司称正在继续优化音频智能功能，同时在应用和设备中推出新的Siri AI工具。",
+      "importance": "中",
+      "reason": "苹果AI功能延迟发布，反映其在AI助手领域面临的技术挑战与竞争压力。",
+      "tags": [
+        "苹果",
+        "Siri",
+        "AI功能",
+        "产品延迟"
+      ],
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-14 18:16:12",
+      "impact_score": 145.0
+    },
+    {
+      "index": 12,
+      "title": "苹果推迟Siri Recap和Live Rewind功能",
+      "summary": "12月15日消息，苹果推迟Siri Recap和Live Rewind两项功能，该功能原计划让Apple Watch Series 12和Ultra 4成为常听设备，苹果称因需继续优化并处理客户反馈而延迟公开发布。",
+      "importance": "中",
+      "reason": "苹果可穿戴设备AI功能延期，影响其AI生态布局节奏，值得关注。",
+      "tags": [
+        "苹果",
+        "Siri",
+        "Apple Watch",
+        "产品延迟"
+      ],
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-14 15:27:04",
+      "impact_score": 145.0
+    },
+    {
+      "index": 13,
+      "title": "SmartNews东京上市首日下跌，IPO估值缩水80%",
+      "summary": "12月15日消息，日本公司SmartNews在东京上市首日股价下跌，其IPO估值较峰值大幅折让80%，反映市场对AI相关科技股估值趋于谨慎。",
+      "importance": "中",
+      "reason": "日本AI科技公司IPO表现不佳，反映全球AI投资情绪变化，对亚洲AI资本市场有参考意义。",
+      "tags": [
+        "SmartNews",
+        "IPO",
+        "日本",
+        "估值"
+      ],
+      "url": "https://www.theinformation.com/briefings/openai-unveils-new-voice-command-tool-pro-premium-users",
+      "source": "The Information",
+      "original_pub_date": "2026-12-14 19:44:36",
+      "impact_score": 132.0
+    },
+    {
+      "index": 14,
+      "title": "日本是否错失打造芯片产业冠军的机会？",
+      "summary": "12月15日消息，批评人士指出三井化学以110亿美元收购JSR可能浪费日本在下一代半导体技术领域的领先优势，引发对日本芯片产业战略的担忧。",
+      "importance": "中",
+      "reason": "日本半导体产业重大并购引发战略反思，涉及AI芯片供应链关键材料领域。",
+      "tags": [
+        "日本",
+        "半导体",
+        "并购",
+        "JSR"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-14 19:00:00",
+      "impact_score": 132.0
+    },
+    {
+      "index": 15,
+      "title": "安全、信贷与英伟达：2027年AI的关键定义因素",
+      "summary": "12月15日消息，The Information分析指出，2027年AI行业面临三大核心问题：互联网安全架构能否抵御AI驱动的新攻击、AI融资能否承受利率上升压力、以及英伟达能否在接连调查中保持正轨。",
+      "importance": "中",
+      "reason": "对AI产业未来一年关键风险与趋势的宏观分析，涉及英伟达监管调查等重大议题。",
+      "tags": [
+        "英伟达",
+        "AI安全",
+        "融资",
+        "行业展望"
+      ],
+      "url": "https://arxiv.org/abs/2612.17422",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-14 05:00:00",
+      "impact_score": 130.0
+    },
+    {
+      "index": 16,
+      "title": "AI担忧与美联储加息拖累股市下跌",
+      "summary": "12月15日消息，受AI行业担忧和美联储加息影响，华尔街股市下滑，市场对AI估值泡沫和利率环境的双重压力表示关注。",
+      "importance": "中",
+      "reason": "反映市场对AI板块估值与宏观利率环境的担忧，对AI投资情绪有指示作用。",
+      "tags": [
+        "股市",
+        "AI估值",
+        "美联储",
+        "市场动态"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-15 04:00:03",
+      "impact_score": 127.5
+    },
+    {
+      "index": 17,
+      "title": "医生每小时收费500美元创建AI克隆体",
+      "summary": "12月15日消息，制药公司每年向医生支付数十亿美元市场调研费用，一批初创公司正押注以更便宜快捷的方式替代——付费采访医生的AI克隆体而非真人，医生每小时可获500美元。",
+      "importance": "低",
+      "reason": "AI克隆技术在医疗市场调研中的新兴应用，反映AI商业化新场景但影响范围有限。",
+      "tags": [
+        "AI克隆",
+        "医疗",
+        "商业化"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-14 22:05:46",
+      "impact_score": 127.5
+    },
+    {
+      "index": 18,
+      "title": "医生每小时收费500美元打造自身AI克隆",
+      "summary": "12月15日消息，制药公司每年花费数十亿美元进行医生市场调研，初创公司正以付费采访医生AI克隆体的方式提供更便宜快捷的替代方案，医生每小时可获500美元报酬。",
+      "importance": "低",
+      "reason": "与第8条为同一主题报道，AI克隆在医疗调研领域的应用探索，属细分场景动态。",
+      "tags": [
+        "AI克隆",
+        "医疗",
+        "初创公司"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-14 21:47:34",
+      "impact_score": 127.5
+    }
+  ],
+  "summary": "今日从133条原始信息中精选出15条国内动态和18条国际动态，其中11条为高重要性。 重点关注：Kling 4.5 Preview来了！打造视频模型理解与叙事能力新标杆；Apple智能正式上线，iPhone、iPad和Mac均可调用千问；独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎。",
+  "statistics": {
+    "raw_domestic": 21,
+    "raw_international": 112,
+    "raw_total": 133,
+    "final_domestic": 15,
+    "final_international": 18
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月15日消息，可灵AI正式发布全新视频生成模型Kling 4.5 Preview，支持单次最长45秒视频直出，在复杂提示词理解、高速运动、角色表演及对白音效等方面全面升级，并新增样片模式，目前已对会员优先开放体验。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月15日消息，Apple在中国正式上线Apple智能，用户可通过Siri调用千问进行照片文档提问和写作创作，复杂任务可跳转千问APP处理，此前阿里巴巴与Apple达成合作将千问集成至Apple智能。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月15日消息，材料物理智能引擎公司元材新界完成近亿元人民币种子+轮融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，两个月内连融两轮累计超亿元，资金将用于跨尺度材料基础模型迭代及产业试点。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月15日消息，消费级AR品牌雷鸟创新举办iO系列技术发布会，正式发布第四代彩色光学系统，其全彩光引擎体积仅0.15立方厘米为全球最小量产方案，进一步推动AR眼镜轻量化与全彩显示能力升级。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月15日消息，百曜科技宣布完成连续两轮融资，半年内累计完成四轮融资，并正式启动登月计划，聚焦攻克虚拟细胞领域的三座大山，加速AI驱动的细胞模拟与生物计算平台研发。",
+      "importance": "高"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月15日消息，美国两位参议员提出两党立法提案，要求AI开发者向商务部提供即将推出的模型网络安全威胁信息及内部模型评估结果，并授权商务部对先进AI模型进行监管。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月15日消息，OpenAI为ChatGPT macOS桌面应用推出重大升级Skydive，基于新GPT-6.1 Terra模型，可通过语音控制电脑完成打开应用、写消息、管理窗口等操作，声称速度远超人类。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月15日消息，Cloudflare宣布与一家未具名的美国领先AI公司签署七年期86亿美元协议，其中79亿美元用于CPU算力容量，其余用于云服务，消息公布后盘后股价涨超5%。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月15日消息，AI搜索公司Perplexity以350亿美元估值完成新一轮融资，英伟达参与投资，其向企业AI转型的战略初见成效。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月15日消息，据Politico报道，出版商在版权诉讼中披露的内部文件显示，Meta为规避图书盗版争议，购买数百万册实体书并通过工业扫描仪扫描以训练AI模型，过程中可能销毁原书。",
+      "importance": "高"
+    }
+  ]
+}
