@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17 14:58:19",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
+      "summary": "12月17日消息，阿里巴巴旗下MaaS业务ARR在新模型HappyWan推动下突破300亿元，提前三个月完成财年目标，视频模型单日收入一周暴增250%，已吸引大批企业客户并开始替代其他头部视频模型采购预算。",
+      "importance": "高",
+      "reason": "阿里旗舰AI模型发布并带动商业化重大突破，ARR超300亿体现国内AI商业化里程碑。",
+      "tags": [
+        "阿里巴巴",
+        "AI模型",
+        "商业化",
+        "视频生成"
+      ],
+      "url": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 11:38:00",
+      "impact_score": 360.0
+    },
+    {
+      "index": 2,
+      "title": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
+      "summary": "12月17日消息，国产算力厂商海光推出单柜可装192颗DCU-4G的超节点方案，整机功耗突破1兆瓦、重量超4吨，但在十万卡集群建设中却选择96卡方案，反映国产芯片在先进制程受限下以系统工程换取性能的路径与数据中心供电散热承重等现实挑战。",
+      "importance": "高",
+      "reason": "国产AI芯片重大产品与集群方案动态，涉及海光DCU-4G及国产算力系统级突破。",
+      "tags": [
+        "海光",
+        "国产算力",
+        "AI芯片",
+        "数据中心"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 06:18:00",
+      "impact_score": 300.0
+    },
+    {
+      "index": 3,
+      "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
+      "summary": "12月17日消息，北京智源人工智能研究院OpenComplex团队正式发布开源模块化药物设计引擎OCDDE v0.1，构建于全原子生成式基础模型OpenComplex 2.5之上，打通从结构预测到药物研发决策的闭环，解决隐蔽口袋、立体化学违规等实际药物发现难题。",
+      "importance": "高",
+      "reason": "中国研究机构智源发布开源药物设计引擎，属重大学术与开源突破。",
+      "tags": [
+        "智源",
+        "开源",
+        "药物研发",
+        "AI制药"
+      ],
+      "url": "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 07:19:00",
+      "impact_score": 230.0
+    },
+    {
+      "index": 4,
+      "title": "独家丨梁锋华职位调整：从长线智能总经理到阿维塔智驾总监",
+      "summary": "12月17日消息，长安智能化体系技术型管理者梁锋华已于数月前从长线智能总经理职位调整，以智驾总监身份进入阿维塔，其长期负责长安智能驾驶技术规划与开发，曾牵头完成17项关键技术中国品牌量产首发，并是地平线进入长安的早期引路人之一。",
+      "importance": "中",
+      "reason": "国内智能驾驶领域重要人事调整，涉及长安、阿维塔及地平线产业链。",
+      "tags": [
+        "长安汽车",
+        "阿维塔",
+        "智能驾驶",
+        "人事变动"
+      ],
+      "url": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 09:57:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 5,
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "summary": "12月17日消息，模思智能MOSS正式发布旗下全双工实时交互系统MOSS-Live的全新迭代版本MOSS-Live 1.1，推动AI交互向持续在线方向演进，提升实时多模态交互能力。",
+      "importance": "中",
+      "reason": "国内AI公司模思智能发布实时交互系统新版本，属重要产品发布。",
+      "tags": [
+        "模思智能",
+        "MOSS-Live",
+        "实时交互",
+        "AI产品"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/QS2mhAvT8ha2qZmU.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 08:16:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 6,
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "summary": "12月17日消息，华为云携手任意门、元汐共同发布多场景交互AI硬件解决方案，整合云端AI能力与硬件终端，覆盖多种交互场景，推动AI硬件生态落地。",
+      "importance": "中",
+      "reason": "华为云联合国内伙伴发布AI硬件解决方案，属重要产品与生态合作动态。",
+      "tags": [
+        "华为云",
+        "AI硬件",
+        "生态合作",
+        "多场景交互"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 10:33:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 7,
+      "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
+      "summary": "12月17日消息，首届PULSE 2026国际AI硬件科技大秀在深圳湾BASE数字艺术中心开场，距CES 2027开幕不到一个月，20余款AI硬件在此提前亮相，涵盖人形机器人、灵巧手、智能戒指、智能运动眼镜、脑机交互设备等，覆盖AI进入生活的多条路径。",
+      "importance": "中",
+      "reason": "在深圳举办的国际AI硬件科技大秀，属中国境内AI产业重要事件。",
+      "tags": [
+        "深圳",
+        "AI硬件",
+        "PULSE",
+        "产业活动"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 03:39:00",
+      "impact_score": 150.0
+    },
+    {
+      "index": 8,
+      "title": "如果AI能看懂你的身体，会发生什么？",
+      "summary": "12月17日消息，德适科技发布人体世界模型iMed-6 Horus，能够基于影像追踪人体内部立体结构、对比数月间细微变化，并在一张超过8亿像素的病理切片中寻找疾病线索，尝试跨越空间、时间与尺度看懂人体。",
+      "importance": "中",
+      "reason": "国内公司德适科技发布医疗AI世界模型，属重要产品发布。",
+      "tags": [
+        "德适科技",
+        "医疗AI",
+        "世界模型",
+        "医学影像"
+      ],
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-16 07:33:27",
+      "impact_score": 150.0
+    },
+    {
+      "index": 9,
+      "title": "SuperMimic作者廖洽源开源roto，让动作重定向不再穿模",
+      "summary": "12月17日消息，CoRL 2026最佳论文《SuperMimic》第一作者、加州大学伯克利分校博士生廖洽源在GitHub开源新项目roto，聚焦机器人训练前的动作数据处理环节，解决人类动作映射到人形机器人时出现的手臂穿体、身体陷地、关节超限等问题。",
+      "importance": "中",
+      "reason": "中国籍研究者开源机器人动作重定向项目，属学术开源动态。",
+      "tags": [
+        "开源",
+        "机器人",
+        "动作重定向",
+        "具身智能"
+      ],
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-16 07:17:20",
+      "impact_score": 150.0
+    },
+    {
+      "index": 10,
+      "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
+      "summary": "12月17日消息，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”首批入驻千问办公应用市场，基于海量企业信用数据和AI驱动，为中小企业提供从寻找潜在客户到赢得订单的全链路助力，用户搜索即可使用。",
+      "importance": "中",
+      "reason": "蚂蚁集团AI产品接入千问办公生态，属国内AI商业应用动态。",
+      "tags": [
+        "蚂蚁集团",
+        "千问办公",
+        "中小企业",
+        "AI拓客"
+      ],
+      "url": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 11:23:00",
+      "impact_score": 135.0
+    },
+    {
+      "index": 11,
+      "title": "比亚迪就钛7外观争议在英国起诉捷豹路虎",
+      "summary": "12月17日消息，比亚迪在英国对捷豹路虎提起诉讼，以法律行动捍卫自身权益，坚称方程豹钛7为自主独立设计成果，坚决否认侵犯捷豹路虎知识产权，并针对荷兰海牙地区法院此前发布的临时禁令表示将提起上诉。",
+      "importance": "中",
+      "reason": "中国公司比亚迪海外知识产权诉讼，属国内企业重大商业法律动态。",
+      "tags": [
+        "比亚迪",
+        "知识产权",
+        "诉讼",
+        "海外市场"
+      ],
+      "url": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 03:30:00",
+      "impact_score": 135.0
+    },
+    {
+      "index": 12,
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "summary": "12月17日消息，百曜科技亮出AI虚拟细胞“登月”计划，旨在打造生命科学版EDA，AI虚拟细胞有望成为Bio-EDA中的核心仿真和预测引擎之一，推动生命科学研发范式变革。",
+      "importance": "低",
+      "reason": "国内公司百曜科技发布AI虚拟细胞计划，属AI+生命科学前沿动态。",
+      "tags": [
+        "百曜科技",
+        "AI虚拟细胞",
+        "生命科学",
+        "Bio-EDA"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-17 08:47:00",
+      "impact_score": 105.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "EU fines TikTok almost €2bn for being too addictive",
+      "summary": "12月17日消息，欧盟对TikTok处以近20亿欧元罚款，创下数字服务法下最高罚单，并责令其修改无限滚动和自动播放功能。",
+      "importance": "高",
+      "reason": "欧盟对TikTok的重大监管处罚，涉及AI推荐算法和成瘾性设计，属于重大政策法规。",
+      "tags": [
+        "欧盟",
+        "TikTok",
+        "罚款",
+        "数字服务法"
+      ],
+      "url": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-17 11:00:07",
+      "impact_score": 300.0
+    },
+    {
+      "index": 2,
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "12月17日消息，英伟达联合创始人兼CEO黄仁勋经历辞职与复职风波，事件时间线持续更新，引发公司治理和国家安全担忧。",
+      "importance": "高",
+      "reason": "英伟达CEO重大丑闻，涉及公司治理和国家安全，影响全球AI芯片龙头。",
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "丑闻",
+        "公司治理"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-16 20:40:00",
+      "impact_score": 214.5
+    },
+    {
+      "index": 3,
+      "title": "Databricks Valued at $236 Billion, Passes $8 Billion Revenue Pace",
+      "summary": "12月17日消息，Databricks以2360亿美元估值完成40亿美元融资，年化营收突破80亿美元，估值较7月上涨24%。",
+      "importance": "高",
+      "reason": "AI数据平台巨头大额融资，估值2360亿美元，属于重大商业动态。",
+      "tags": [
+        "Databricks",
+        "融资",
+        "估值",
+        "AI"
+      ],
+      "url": "https://www.theinformation.com/briefings/databricks-valued-236-billion-passes-8-billion-revenue-pace",
+      "source": "The Information",
+      "original_pub_date": "2026-12-16 21:40:26",
+      "impact_score": 210.0
+    },
+    {
+      "index": 4,
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "summary": "12月17日消息，金融运营平台Ramp以780亿美元估值融资30亿美元，估值半年内近乎翻倍，将扩展AI工具套件。",
+      "importance": "高",
+      "reason": "AI金融平台大额融资，估值半年翻倍，属于重大商业动态。",
+      "tags": [
+        "Ramp",
+        "融资",
+        "估值",
+        "AI"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-16 15:54:58",
+      "impact_score": 210.0
+    },
+    {
+      "index": 5,
+      "title": "Replit Buys Small Coding Rival, Paying $6.5 Million Per Employee",
+      "summary": "12月17日消息，AI编程初创公司Replit收购开源编程公司Cline，人均支付650万美元，AI编程行业整合潮持续。",
+      "importance": "中",
+      "reason": "AI编程领域重要并购，反映行业整合趋势，属于重大商业动态。",
+      "tags": [
+        "Replit",
+        "Cline",
+        "并购",
+        "AI编程"
+      ],
+      "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
+      "source": "The Information",
+      "original_pub_date": "2026-12-16 15:00:38",
+      "impact_score": 210.0
+    },
+    {
+      "index": 6,
+      "title": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
+      "summary": "12月17日消息，美国众议院资深民主党人指控司法部和FBI对英伟达CEO黄仁勋涉中国资产事件视而不见，要求展开调查。",
+      "importance": "高",
+      "reason": "英伟达丑闻引发美国国会调查，涉及国家安全和执法机构，属于重大政策动态。",
+      "tags": [
+        "英伟达",
+        "国会调查",
+        "国家安全",
+        "FBI"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-17 09:45:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 7,
+      "title": "What Will It Take to Revive Nvidia Shares?",
+      "summary": "12月17日消息，英伟达股价本周从历史高点暴跌50%，市值蒸发约2.9万亿美元，市场关注如何重振股价。",
+      "importance": "高",
+      "reason": "英伟达市值蒸发2.9万亿美元，全球AI芯片龙头股价崩盘，属于重大市场动态。",
+      "tags": [
+        "英伟达",
+        "股价",
+        "市值",
+        "市场"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/what-will-it-take-to-revive-nvidia-shares-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-17 12:17:16",
+      "impact_score": 172.5
+    },
+    {
+      "index": 8,
+      "title": "Europe Fines TikTok Record €1.9 Billion for Addictive Design",
+      "summary": "12月17日消息，欧盟以成瘾性设计为由对字节跳动旗下TikTok处以19.1亿欧元罚款，创下在线内容规则下最高罚单。",
+      "importance": "高",
+      "reason": "与第1条为同一事件的不同来源报道，欧盟对TikTok创纪录罚款，属于重大政策法规。",
+      "tags": [
+        "欧盟",
+        "TikTok",
+        "罚款",
+        "成瘾性设计"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/president-of-nasdaq-texas-outlines-plans-for-the-state-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-17 14:02:31",
+      "impact_score": 165.0
+    },
+    {
+      "index": 9,
+      "title": "OpenAI Foundation emerges as a major funder of biomedical research",
+      "summary": "12月17日消息，OpenAI基金会以约1600亿美元资产成为生物医学研究重要资助方，宣布2亿美元资助结核病和新生儿死亡研究。",
+      "importance": "中",
+      "reason": "OpenAI基金会重大慈善资助，涉及AI在生物医学领域的应用，属于重要商业与社会动态。",
+      "tags": [
+        "OpenAI",
+        "基金会",
+        "生物医学",
+        "资助"
+      ],
+      "url": "https://www.ft.com/content/e6a04833-d4a2-4c36-946a-9e1c6dc51b18?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-17 12:37:30",
+      "impact_score": 165.0
+    },
+    {
+      "index": 10,
+      "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
+      "summary": "12月17日消息，OpenAI首款硬件设备发布时间推迟，奥特曼和布罗克曼正寻求企业级应用场景以配合公司战略调整。",
+      "importance": "中",
+      "reason": "OpenAI硬件设备延期，涉及公司战略调整，属于重要产品动态。",
+      "tags": [
+        "OpenAI",
+        "硬件",
+        "奥特曼",
+        "企业应用"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-17 11:00:00",
+      "impact_score": 165.0
+    },
+    {
+      "index": 11,
+      "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+      "summary": "12月17日消息，OpenAI推出语音控制电脑工具Skydive，早期用户称赞其为消费级AI新突破，但隐私和token需求引发质疑。",
+      "importance": "中",
+      "reason": "OpenAI消费级AI新产品发布，涉及隐私争议，属于重要产品动态。",
+      "tags": [
+        "OpenAI",
+        "Skydive",
+        "消费AI",
+        "隐私"
+      ],
+      "url": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+      "source": "Science Magazine",
+      "original_pub_date": "2026-12-16 09:00:00",
+      "impact_score": 165.0
+    },
+    {
+      "index": 12,
+      "title": "House Democrats Release AI Bill of Rights",
+      "summary": "12月17日消息，美国众议院民主党人发布“AI权利法案”，列出儿童安全、模型开发护栏等十大优先领域。",
+      "importance": "高",
+      "reason": "美国国会AI立法重要进展，涉及AI监管框架，属于重大政策法规。",
+      "tags": [
+        "美国",
+        "AI权利法案",
+        "立法",
+        "监管"
+      ],
+      "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+      "source": "The Information",
+      "original_pub_date": "2026-12-17 14:01:03",
+      "impact_score": 158.0
+    },
+    {
+      "index": 13,
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "12月17日消息，美国四州总检察长援引过失法和公共妨害法等现行法律，试图遏制前沿AI开发，无需等待新立法。",
+      "importance": "中",
+      "reason": "美国州级AI监管执法新动向，涉及前沿AI安全，属于重要政策动态。",
+      "tags": [
+        "美国",
+        "州总检察长",
+        "AI监管",
+        "前沿AI"
+      ],
+      "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-16 18:57:29",
+      "impact_score": 157.5
+    },
+    {
+      "index": 14,
+      "title": "U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators",
+      "summary": "12月17日消息，美国四州在罗德岛联邦法院起诉Anthropic、OpenAI、谷歌、Meta和SpaceX，要求将AI安全监督权移交独立评估机构。",
+      "importance": "高",
+      "reason": "美国多州对AI巨头提起重大诉讼，要求独立安全评估，属于重大政策法规。",
+      "tags": [
+        "美国",
+        "诉讼",
+        "AI安全",
+        "独立评估"
+      ],
+      "url": "https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights",
+      "source": "The Information",
+      "original_pub_date": "2026-12-16 22:07:41",
+      "impact_score": 145.0
+    },
+    {
+      "index": 15,
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "summary": "12月17日消息，美国四州起诉OpenAI、Anthropic、谷歌、Meta和SpaceX，要求停止开发被指对公共安全构成威胁的超危险AI模型。",
+      "importance": "高",
+      "reason": "与第16条为同一诉讼的不同报道，美国多州起诉AI巨头，属于重大政策法规。",
+      "tags": [
+        "美国",
+        "诉讼",
+        "AI安全",
+        "超危险AI"
+      ],
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-16 20:48:54",
+      "impact_score": 145.0
+    },
+    {
+      "index": 16,
+      "title": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
+      "summary": "12月17日消息，以色列间谍软件公司Candiru利用AI工具攻击微信用户，研究人员称此为间谍软件公司首次部署AI的已知案例。",
+      "importance": "中",
+      "reason": "以色列公司利用AI攻击微信，涉及AI安全和网络安全，属于国际安全事件。",
+      "tags": [
+        "以色列",
+        "Candiru",
+        "AI攻击",
+        "微信"
+      ],
+      "url": "https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms",
+      "source": "The Information",
+      "original_pub_date": "2026-12-16 16:55:38",
+      "impact_score": 145.0
+    },
+    {
+      "index": 17,
+      "title": "Google Unveils New Cybersecurity Model, Gemini Titanium",
+      "summary": "12月17日消息，谷歌发布Gemini 4系列网络安全模型Gemini Titanium，将驱动Wiz安全部门内的AI代理，并向Fairwind项目部分参与者开放。",
+      "importance": "中",
+      "reason": "谷歌发布新AI安全模型，属于重要产品发布。",
+      "tags": [
+        "谷歌",
+        "Gemini",
+        "网络安全",
+        "AI模型"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-16 13:13:06",
+      "impact_score": 145.0
+    },
+    {
+      "index": 18,
+      "title": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week",
+      "summary": "12月17日消息，美国商务部长卢特尼克在OpenAI准备发布GPT-6.2时提出安全担忧并延迟审查，本周将面临参议院质询。",
+      "importance": "高",
+      "reason": "美国商务部长对AI模型发布进行审查干预，涉及政府AI监管，属于重大政策动态。",
+      "tags": [
+        "美国",
+        "卢特尼克",
+        "GPT-6",
+        "参议院"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-17 12:00:00",
+      "impact_score": 142.5
+    },
+    {
+      "index": 19,
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "summary": "12月17日消息，美国商务部长卢特尼克就英伟达丑闻中延迟将Megaspeed列入黑名单一事在参议院作证，议员追问知情时间。",
+      "importance": "高",
+      "reason": "美国商务部长就英伟达相关黑名单延迟在参议院作证，涉及国家安全和出口管制，属于重大政策动态。",
+      "tags": [
+        "美国",
+        "卢特尼克",
+        "Megaspeed",
+        "参议院"
+      ],
+      "url": "https://arxiv.org/abs/2612.25357",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-17 05:00:00",
+      "impact_score": 135.0
+    },
+    {
+      "index": 20,
+      "title": "Hyundai Motor’s AI Project Secures $1.3 Billion Loan for Chips",
+      "summary": "12月17日消息，现代汽车AI项目获韩国开发银行安排的13亿美元贷款用于购买GPU，为韩国首笔此类融资。",
+      "importance": "中",
+      "reason": "韩国现代汽车AI项目大额贷款，涉及AI芯片采购，属于重要商业动态。",
+      "tags": [
+        "现代汽车",
+        "韩国",
+        "AI芯片",
+        "贷款"
+      ],
+      "url": "https://arxiv.org/abs/2612.25603",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-17 05:00:00",
+      "impact_score": 135.0
+    }
+  ],
+  "summary": "今日从179条原始信息中精选出12条国内动态和20条国际动态，其中15条为高重要性。 重点关注：HappyWan上线一周，阿里MaaS ARR突破300亿元；单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？；智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环。",
+  "statistics": {
+    "raw_domestic": 25,
+    "raw_international": 154,
+    "raw_total": 179,
+    "final_domestic": 12,
+    "final_international": 20
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月17日消息，阿里巴巴旗下MaaS业务ARR在新模型HappyWan推动下突破300亿元，提前三个月完成财年目标，视频模型单日收入一周暴增250%，已吸引大批企业客户并开始替代其他头部视频模型采购预算。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月17日消息，国产算力厂商海光推出单柜可装192颗DCU-4G的超节点方案，整机功耗突破1兆瓦、重量超4吨，但在十万卡集群建设中却选择96卡方案，反映国产芯片在先进制程受限下以系统工程换取性能的路径与数据中心供电散热承重等现实挑战。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月17日消息，北京智源人工智能研究院OpenComplex团队正式发布开源模块化药物设计引擎OCDDE v0.1，构建于全原子生成式基础模型OpenComplex 2.5之上，打通从结构预测到药物研发决策的闭环，解决隐蔽口袋、立体化学违规等实际药物发现难题。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月17日消息，长安智能化体系技术型管理者梁锋华已于数月前从长线智能总经理职位调整，以智驾总监身份进入阿维塔，其长期负责长安智能驾驶技术规划与开发，曾牵头完成17项关键技术中国品牌量产首发，并是地平线进入长安的早期引路人之一。",
+      "importance": "中"
+    },
+    {
+      "index": 5,
+      "summary": "12月17日消息，模思智能MOSS正式发布旗下全双工实时交互系统MOSS-Live的全新迭代版本MOSS-Live 1.1，推动AI交互向持续在线方向演进，提升实时多模态交互能力。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月17日消息，欧盟对TikTok处以近20亿欧元罚款，创下数字服务法下最高罚单，并责令其修改无限滚动和自动播放功能。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月17日消息，英伟达联合创始人兼CEO黄仁勋经历辞职与复职风波，事件时间线持续更新，引发公司治理和国家安全担忧。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月17日消息，Databricks以2360亿美元估值完成40亿美元融资，年化营收突破80亿美元，估值较7月上涨24%。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月17日消息，金融运营平台Ramp以780亿美元估值融资30亿美元，估值半年内近乎翻倍，将扩展AI工具套件。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月17日消息，美国众议院资深民主党人指控司法部和FBI对英伟达CEO黄仁勋涉中国资产事件视而不见，要求展开调查。",
+      "importance": "高"
+    }
+  ]
+}
