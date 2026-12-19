@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19 13:56:50",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "summary": "12月19日消息，地平线在深圳举办2026技术生态大会，创始人兼CEO余凯发表主旨演讲，汇聚整车与具身智能领域产业伙伴，围绕智能汽车与机器人技术演进、量产落地和生态协同展开探讨，共议物理AI从技术突破走向规模化产业应用的新征程。",
+      "importance": "高",
+      "reason": "地平线作为中国AI芯片与智能驾驶领军企业，其技术生态大会涉及物理AI规模化应用，属于重大产品与生态动态。",
+      "tags": [
+        "地平线",
+        "物理AI",
+        "智能驾驶",
+        "生态大会"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-19 06:45:00",
+      "impact_score": 315.0
+    },
+    {
+      "index": 2,
+      "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+      "summary": "12月19日消息，地平线与奇瑞汽车在第二届技术生态大会上共同宣布，全新风云T9L成为全球首款量产搭载地平线星空6P舱驾融合芯片与咖咖虾整车智能体操作系统的车型，双方携手打造中国首款整车智能体SUV，标志着舱驾融合方案正式迈入量产上车新阶段。",
+      "importance": "高",
+      "reason": "地平线与奇瑞合作实现舱驾融合芯片与整车智能体操作系统全球首搭量产，属于重大产品发布与商业落地。",
+      "tags": [
+        "地平线",
+        "奇瑞",
+        "舱驾融合",
+        "量产"
+      ],
+      "url": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-18 10:48:00",
+      "impact_score": 230.0
+    },
+    {
+      "index": 3,
+      "title": "MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "summary": "12月19日消息，中国AI公司MiniMax发布金融AI评测基准，由40位金融领域专家联手共创，旨在为金融AI能力提供权威评估标准，推动行业应用规范化发展。",
+      "importance": "高",
+      "reason": "MiniMax作为中国头部AI大模型公司，发布金融AI评测基准属于重要产品与行业标准动态。",
+      "tags": [
+        "MiniMax",
+        "金融AI",
+        "评测基准",
+        "大模型"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-19 06:37:00",
+      "impact_score": 215.0
+    },
+    {
+      "index": 4,
+      "title": "从好莱坞工作室到车企与机器人团队，Seedance客户生态亮相FORCE大会",
+      "summary": "12月19日消息，字节跳动旗下火山引擎在上海举办FORCE原动力大会，Seedance视频生成模型及其创作生态集中亮相，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，展示AI进入真实生产链路的实践案例。",
+      "importance": "高",
+      "reason": "字节跳动火山引擎展示Seedance视频生成模型生态，属于中国公司重大产品与商业动态。",
+      "tags": [
+        "字节跳动",
+        "火山引擎",
+        "Seedance",
+        "视频生成"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-18 08:28:00",
+      "impact_score": 170.0
+    },
+    {
+      "index": 5,
+      "title": "GAIR 2026空间智能与多模态分论坛：MMLab首次四代同台，十位产学先锋拆解产业下一程",
+      "summary": "12月19日消息，第九届GAIR全球人工智能与机器人大会在深圳举行，空间智能与多模态分论坛汇聚MMLab四代学者及十位产学先锋，围绕多模态理解能力如何接入空间表示与真机执行、实现可交付落地展开深入探讨。",
+      "importance": "中",
+      "reason": "GAIR大会在中国深圳举办，聚焦空间智能与多模态学术前沿，属于国内重大学术会议动态。",
+      "tags": [
+        "GAIR",
+        "空间智能",
+        "多模态",
+        "学术论坛"
+      ],
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-18 13:33:17",
+      "impact_score": 150.0
+    },
+    {
+      "index": 6,
+      "title": "云图知行张凡：放弃地面采集，押注AI生成地图",
+      "summary": "12月19日消息，中国创业公司云图知行创始人张凡表示，公司放弃传统大规模地面采集路径，转而利用大模型重新生产全球地图，通过卫星影像、航拍照片、车辆轨迹及互联网地理标注照片等数据源，以AI生成方式变革地图生产方式。",
+      "importance": "中",
+      "reason": "云图知行为中国AI地图创业公司，其AI生成地图技术路径属于国内AI创新商业动态。",
+      "tags": [
+        "云图知行",
+        "AI生成地图",
+        "大模型",
+        "创业公司"
+      ],
+      "url": "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-18 10:42:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 7,
+      "title": "金山世游《鹅鸭杀》入选2026年度精选移动游戏案例",
+      "summary": "12月19日消息，金山世游旗下社交推理手游《鹅鸭杀》在2026年度中国游戏产业年会上入选年度精选移动游戏案例，该年会由国家新闻出版署主管，入选是对产品品质、市场表现及品牌建设成果的行业认可。",
+      "importance": "低",
+      "reason": "金山世游为中国游戏公司，其产品入选国家级游戏产业年会案例，属于国内游戏产业动态，与AI关联度较低。",
+      "tags": [
+        "金山世游",
+        "鹅鸭杀",
+        "游戏产业年会"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-18 06:10:00",
+      "impact_score": 110.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "DOJ and FTC Issue New Guidance on 'Reverse Acquihire' Deals",
+      "summary": "12月19日消息，美国司法部与联邦贸易委员会发布新指南，明确企业通过挖角员工和授权技术而非直接收购的方式仍可能面临反垄断审查，相关方须按并购法提交申报。",
+      "importance": "高",
+      "reason": "美国两大反垄断机构针对AI时代常见的'反向收购'交易发布新规，直接影响科技巨头吸纳AI初创公司的路径，属于重大政策法规。",
+      "tags": [
+        "反垄断",
+        "并购",
+        "政策法规"
+      ],
+      "url": "https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals",
+      "source": "The Information",
+      "original_pub_date": "2026-12-18 19:51:06",
+      "impact_score": 225.0
+    },
+    {
+      "index": 2,
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "12月19日消息，美国政府正考虑强制要求AI芯片在进入黑名单地区时自动失效，安全专家和英伟达强烈反对该'杀死开关'方案，认为将带来严重安全隐患。",
+      "importance": "高",
+      "reason": "美国考虑对AI芯片实施远程禁用机制，涉及出口管制重大政策升级，对全球AI芯片供应链影响深远。",
+      "tags": [
+        "出口管制",
+        "AI芯片",
+        "国家安全"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/the-close-12-18-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-18 23:00:45",
+      "impact_score": 180.0
+    },
+    {
+      "index": 3,
+      "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+      "summary": "12月19日消息，台湾经济部宣布将调查因AI芯片走私被美国列入贸易黑名单的本地企业是否同时违反岛内法规，涉及先进芯片转运管控问题。",
+      "importance": "高",
+      "reason": "美国芯片出口管制延伸至台湾企业调查，涉及AI芯片走私与地缘政治博弈，属于重大政策执法动态。",
+      "tags": [
+        "出口管制",
+        "AI芯片",
+        "制裁"
+      ],
+      "url": "https://www.ft.com/content/2427d882-a192-47e1-87e0-8da450b3a1a4?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-18 05:02:01",
+      "impact_score": 180.0
+    },
+    {
+      "index": 4,
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "summary": "12月19日消息，美国商务部在卢特尼克参议院听证会后将印尼Megaspeed等数十家实体列入黑名单，此前该部门因先进英伟达芯片流向中国而受到批评。",
+      "importance": "高",
+      "reason": "美国商务部扩大实体清单，针对AI芯片转运网络实施制裁，属于重大出口管制政策动态。",
+      "tags": [
+        "出口管制",
+        "实体清单",
+        "AI芯片"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-19 08:44:06",
+      "impact_score": 165.0
+    },
+    {
+      "index": 5,
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "summary": "12月19日消息，谷歌发布Gemini Helium人工智能模型，声称可将部分编程任务成本降低最多30%，进一步加码AI编程工具市场竞争。",
+      "importance": "高",
+      "reason": "谷歌发布重要AI模型产品，直接降低编程成本，属于重大产品发布。",
+      "tags": [
+        "谷歌",
+        "Gemini",
+        "产品发布"
+      ],
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "Wired AI",
+      "original_pub_date": "2026-12-19 13:00:00",
+      "impact_score": 145.0
+    },
+    {
+      "index": 6,
+      "title": "FT People of the Year: Dario and Daniela Amodei",
+      "summary": "12月19日消息，英国金融时报将Anthropic联合创始人达里奥和丹妮拉·阿莫代伊评为年度人物，称其在经历史上最大规模IPO后正定义AI发展轨迹。",
+      "importance": "高",
+      "reason": "Anthropic完成史上最大IPO，创始人获评FT年度人物，属于重大商业动态与行业里程碑。",
+      "tags": [
+        "Anthropic",
+        "IPO",
+        "年度人物"
+      ],
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-18 22:37:33",
+      "impact_score": 145.0
+    },
+    {
+      "index": 7,
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "12月19日消息，穆拉蒂创立的Thinking Machines在经历波折的一年后推出实时AI模型有限预览版，该公司称该产品即将正式面世。",
+      "importance": "中",
+      "reason": "前OpenAI CTO穆拉蒂的AI初创公司发布实时模型，属于重要产品发布和商业动态。",
+      "tags": [
+        "Thinking Machines",
+        "产品发布",
+        "实时AI"
+      ],
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "source": "Wired AI",
+      "original_pub_date": "2026-12-18 16:00:00",
+      "impact_score": 145.0
+    },
+    {
+      "index": 8,
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "summary": "12月19日消息，在美国国家安全局警告AI发现可能加速量子计算威胁后，微软将后量子密码学就绪时间表提前至2027年，敦促供应商加快采用抗量子加密系统。",
+      "importance": "中",
+      "reason": "NSA因AI发现发出量子安全警告，微软加速后量子加密部署，涉及国家安全与AI安全交叉领域。",
+      "tags": [
+        "微软",
+        "后量子加密",
+        "国家安全"
+      ],
+      "url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-18 13:00:10",
+      "impact_score": 142.5
+    },
+    {
+      "index": 9,
+      "title": "What's next for Nvidia after Lutnick's grilling in Congress",
+      "summary": "12月19日消息，英伟达股价周四大涨近12%，创黄仁勋回归CEO消息公布以来最大单日涨幅，此前卢特尼克在国会就芯片出口问题对英伟达进行质询。",
+      "importance": "中",
+      "reason": "英伟达面临国会质询但股价大涨，反映AI芯片龙头在政策压力下的市场表现，属于重要商业与政策交叉动态。",
+      "tags": [
+        "英伟达",
+        "国会质询",
+        "股价"
+      ],
+      "url": "https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams",
+      "source": "The Information",
+      "original_pub_date": "2026-12-18 22:44:30",
+      "impact_score": 140.5
+    },
+    {
+      "index": 10,
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "12月19日消息，美国联邦贸易委员会和司法部发布政策声明，明确科技巨头通过'反向收购'吸纳AI初创公司人才和技术的交易须接受反垄断审查。",
+      "importance": "中",
+      "reason": "与第1条为同一事件的不同来源报道，进一步确认反垄断政策对AI并购的影响。",
+      "tags": [
+        "反垄断",
+        "反向收购",
+        "AI并购"
+      ],
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-18 22:19:44",
+      "impact_score": 132.0
+    },
+    {
+      "index": 11,
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "12月19日消息，电子前沿基金会呼吁谷歌允许用户关闭搜索中的AI功能，并推出免费浏览器扩展程序用于移除谷歌和必应搜索中的AI生成摘要。",
+      "importance": "中",
+      "reason": "数字权利组织对谷歌AI搜索功能发起倡议并推出工具，涉及AI伦理与用户权利争议。",
+      "tags": [
+        "EFF",
+        "谷歌",
+        "AI伦理"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-18 01:32:25",
+      "impact_score": 132.0
+    },
+    {
+      "index": 12,
+      "title": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
+      "summary": "12月19日消息，一名举报人指控美国联邦航空管理局快速部署的AI工具旨在减少航班延误，却在空管人员中造成混乱并危及飞行安全。",
+      "importance": "中",
+      "reason": "FAA的AI工具被举报危及航空安全，属于AI安全事件与政府AI部署争议。",
+      "tags": [
+        "FAA",
+        "AI安全",
+        "航空"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-18 21:42:09",
+      "impact_score": 127.5
+    },
+    {
+      "index": 13,
+      "title": "Axa chief says using Chinese AI is 'unavoidable'",
+      "summary": "12月19日消息，安盛集团首席执行官托马斯·布伯尔表示使用中国AI模型'不可避免'，并认为该技术可能增加而非减少对劳动力的需求。",
+      "importance": "中",
+      "reason": "欧洲大型保险集团CEO公开表态使用中国AI不可避免，反映国际企业对中国AI模型的务实态度，属于重要商业观点。",
+      "tags": [
+        "安盛",
+        "中国AI",
+        "商业观点"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source": "MIT Technology Review",
+      "original_pub_date": "2026-12-18 10:00:00",
+      "impact_score": 127.5
+    },
+    {
+      "index": 14,
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "summary": "12月19日消息，美光科技财报超预期，营收同比增长超过四倍，受AI需求和存储芯片涨价推动，但股价仍然下跌。",
+      "importance": "中",
+      "reason": "美光作为AI存储芯片关键供应商业绩暴增，反映AI硬件需求强劲，属于重要商业动态。",
+      "tags": [
+        "美光",
+        "AI芯片",
+        "财报"
+      ],
+      "url": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+      "source": "Science Magazine",
+      "original_pub_date": "2026-12-18 01:35:00",
+      "impact_score": 127.5
+    },
+    {
+      "index": 15,
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron's $100 billion AI chip bet",
+      "summary": "12月19日消息，美光科技在纽约州铁锈地带投资1000亿美元建设AI芯片工厂，试图以AI产业带动当地经济复兴。",
+      "importance": "中",
+      "reason": "美光千亿美元AI芯片投资落地，属于重大商业投资动态，体现AI基础设施扩张。",
+      "tags": [
+        "美光",
+        "AI芯片",
+        "投资"
+      ],
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "source": "CNBC Tech",
+      "original_pub_date": "2026-12-18 13:24:32",
+      "impact_score": 125.0
+    }
+  ],
+  "summary": "今日从94条原始信息中精选出7条国内动态和15条国际动态，其中10条为高重要性。 重点关注：地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程；地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭；MiniMax发布金融AI「终极考卷」，40位专家联手共创。",
+  "statistics": {
+    "raw_domestic": 11,
+    "raw_international": 83,
+    "raw_total": 94,
+    "final_domestic": 7,
+    "final_international": 15
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月19日消息，地平线在深圳举办2026技术生态大会，创始人兼CEO余凯发表主旨演讲，汇聚整车与具身智能领域产业伙伴，围绕智能汽车与机器人技术演进、量产落地和生态协同展开探讨，共议物理AI从技术突破走向规模化产业应用的新征程。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月19日消息，地平线与奇瑞汽车在第二届技术生态大会上共同宣布，全新风云T9L成为全球首款量产搭载地平线星空6P舱驾融合芯片与咖咖虾整车智能体操作系统的车型，双方携手打造中国首款整车智能体SUV，标志着舱驾融合方案正式迈入量产上车新阶段。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月19日消息，中国AI公司MiniMax发布金融AI评测基准，由40位金融领域专家联手共创，旨在为金融AI能力提供权威评估标准，推动行业应用规范化发展。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月19日消息，字节跳动旗下火山引擎在上海举办FORCE原动力大会，Seedance视频生成模型及其创作生态集中亮相，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，展示AI进入真实生产链路的实践案例。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月19日消息，第九届GAIR全球人工智能与机器人大会在深圳举行，空间智能与多模态分论坛汇聚MMLab四代学者及十位产学先锋，围绕多模态理解能力如何接入空间表示与真机执行、实现可交付落地展开深入探讨。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月19日消息，美国司法部与联邦贸易委员会发布新指南，明确企业通过挖角员工和授权技术而非直接收购的方式仍可能面临反垄断审查，相关方须按并购法提交申报。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月19日消息，美国政府正考虑强制要求AI芯片在进入黑名单地区时自动失效，安全专家和英伟达强烈反对该'杀死开关'方案，认为将带来严重安全隐患。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月19日消息，台湾经济部宣布将调查因AI芯片走私被美国列入贸易黑名单的本地企业是否同时违反岛内法规，涉及先进芯片转运管控问题。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月19日消息，美国商务部在卢特尼克参议院听证会后将印尼Megaspeed等数十家实体列入黑名单，此前该部门因先进英伟达芯片流向中国而受到批评。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月19日消息，谷歌发布Gemini Helium人工智能模型，声称可将部分编程任务成本降低最多30%，进一步加码AI编程工具市场竞争。",
+      "importance": "高"
+    }
+  ]
+}
