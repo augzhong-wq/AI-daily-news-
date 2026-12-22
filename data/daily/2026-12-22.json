@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 15:41:10",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "DeepSeek将首次向普通用户收费，美参议院通过最严AI芯片出口管制法案",
+      "summary": "12月22日消息，DeepSeek宣布将首次向普通用户收费但非包月模式，同时美参议院通过史上最严AI芯片出口管制法案，中方回应坚决反对，阿里字节腾讯推动缩减与三星SK海力士内存芯片合同。",
+      "importance": "高",
+      "reason": "涉及国内AI龙头商业化转折、中美科技博弈升级及产业链重大调整，多重高影响力事件叠加。",
+      "tags": [
+        "DeepSeek",
+        "出口管制",
+        "芯片",
+        "商业化"
+      ],
+      "url": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 09:14:00",
+      "impact_score": 210.0
+    },
+    {
+      "index": 2,
+      "title": "逆矩阵发布自研芯片设计框架PhysisSilicon",
+      "summary": "12月22日消息，逆矩阵发布基于世界模型的递归自我改进芯片设计框架PhysisSilicon，20小时AI迭代对标20年行业进展，瞄准半导体器件设计与仿真难题。",
+      "importance": "高",
+      "reason": "国内AI公司发布突破性芯片设计框架，以AI加速半导体研发，属重大技术突破。",
+      "tags": [
+        "逆矩阵",
+        "芯片设计",
+        "世界模型",
+        "半导体"
+      ],
+      "url": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 05:47:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 3,
+      "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
+      "summary": "12月22日消息，杭州德睿智药发布结构预测模型InteraFold-2.1，在FoldBench抗体抗原评测中预测成功率达81.10%，较第二名高出9.15个百分点，并披露四类药物五个自研项目阶段性成果。",
+      "importance": "高",
+      "reason": "国内AI制药公司发布SOTA级结构预测模型，学术与商业价值兼具。",
+      "tags": [
+        "德睿智药",
+        "AI制药",
+        "结构预测",
+        "SOTA"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/SBcJhnEa7ZH63Hvc.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 07:16:00",
+      "impact_score": 180.0
+    },
+    {
+      "index": 4,
+      "title": "支付宝上线AI福利社，联合多家AI厂商提供优惠",
+      "summary": "12月22日消息，支付宝上线AI福利社，联合HappyWan、千问AI、Kimi、智谱等首批AI厂商，为用户提供AI视频、编程、办公等领域的产品优惠，涵盖免费体验、首购优惠和限时福利。",
+      "importance": "中",
+      "reason": "支付宝联合国内主流AI厂商打造AI产品分发平台，推动AI应用普惠化。",
+      "tags": [
+        "支付宝",
+        "AI福利社",
+        "AI应用",
+        "生态"
+      ],
+      "url": "https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 11:20:00",
+      "impact_score": 160.0
+    },
+    {
+      "index": 5,
+      "title": "地平线携手象形机器人打造通用型低速无人车平台",
+      "summary": "12月22日消息，地平线与象形机器人签署战略合作协议，基于征程6系列芯片共同推进L4级低速无人车平台升级，以算力底座加全栈算法深度协同加快多场景规模化商业应用。",
+      "importance": "中",
+      "reason": "国内AI芯片龙头与低速自动驾驶企业战略合作，推动L4级无人车商业化落地。",
+      "tags": [
+        "地平线",
+        "象形机器人",
+        "低速无人车",
+        "L4"
+      ],
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-22 12:54:47",
+      "impact_score": 135.0
+    },
+    {
+      "index": 6,
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "summary": "12月22日消息，元戎启行基于量产车辆打造的新一代Robotaxi在深圳开启示范运营，其智能辅助驾驶方案累计量产搭载超65万辆，获超60款车型定点，探索从辅助驾驶量产到自动驾驶出行服务的商业化路径。",
+      "importance": "中",
+      "reason": "国内自动驾驶公司Robotaxi示范运营落地，量产经验向出行服务延伸。",
+      "tags": [
+        "元戎启行",
+        "Robotaxi",
+        "自动驾驶",
+        "商业化"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/eGql6nJLuvT9y92D.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 05:16:00",
+      "impact_score": 135.0
+    },
+    {
+      "index": 7,
+      "title": "地平线苏治中：如何做好端侧具身智能",
+      "summary": "12月22日消息，地平线研究院副院长苏治中在技术生态大会分享端侧具身智能三层系统架构，提出系统2任务规划、系统1动作执行、系统0全身协调运动的技术共识。",
+      "importance": "中",
+      "reason": "国内AI芯片龙头高管阐述具身智能技术路线，对端侧机器人发展有指导意义。",
+      "tags": [
+        "地平线",
+        "具身智能",
+        "端侧AI",
+        "技术架构"
+      ],
+      "url": "https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 07:25:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 8,
+      "title": "纳米Work拍出2026年度温情大片，AI制作刷屏全网",
+      "summary": "12月22日消息，360旗下AI办公平台纳米Work助力导演团队制作年度温情MV《人生进度条》，从词曲脚本到画面均由AI辅助生成，零实拍零真人演员，核心制作耗时不到一天，上线后刷屏社交平台。",
+      "importance": "中",
+      "reason": "国内AI视频生成工具落地内容创作，展示AI在影视制作中的实际应用能力。",
+      "tags": [
+        "纳米Work",
+        "360",
+        "AI视频",
+        "内容创作"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/okbKGz1j6Cj1iO3J.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 06:52:00",
+      "impact_score": 120.0
+    },
+    {
+      "index": 9,
+      "title": "港科大刘缘：未来世界模型是智能体与生成式渲染的混合架构",
+      "summary": "12月22日消息，香港科技大学助理教授刘缘在GAIR 2026世界模型论坛提出未来世界模型将是智能体与生成式渲染的混合架构，用代码搭骨架、用生成填血肉。",
+      "importance": "中",
+      "reason": "国内高校学者提出世界模型前沿架构观点，对三维视觉与生成方向有学术参考价值。",
+      "tags": [
+        "港科大",
+        "世界模型",
+        "GAIR",
+        "学术前沿"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 08:46:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 10,
+      "title": "考拉悠然申恒涛：世界模型是下一波AI浪潮，核心是模拟器",
+      "summary": "12月22日消息，考拉悠然申恒涛在GAIR 2026大会指出世界模型是下一波AI浪潮，渲染器与规划器都是应用，只有模拟器是核心枢纽。",
+      "importance": "中",
+      "reason": "国内AI企业高管提出世界模型核心观点，对产业技术方向有启示意义。",
+      "tags": [
+        "考拉悠然",
+        "世界模型",
+        "模拟器",
+        "GAIR"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 08:14:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 11,
+      "title": "启鸣达人李牧青：AI能给出标准答案，却未必是好的教育交互",
+      "summary": "12月22日消息，启鸣达人联席CEO李牧青在GAIR 2026提出老师-学生-AI三元课堂模式，认为AI直接给出标准答案未必是好的教育交互，探索人机协同教育新范式。",
+      "importance": "中",
+      "reason": "国内AI教育企业提出三元课堂模式，对AI教育应用有实践参考价值。",
+      "tags": [
+        "启鸣达人",
+        "AI教育",
+        "GAIR",
+        "人机协同"
+      ],
+      "url": "https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 06:01:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 12,
+      "title": "国产AI翻出互联网30年的旧账，新一轮漏洞风暴要来了",
+      "summary": "12月22日消息，国产AI在漏洞挖掘中追溯至1996年互联网旧账，引发新一轮漏洞风暴关注，显示AI在网络安全领域的深度应用潜力。",
+      "importance": "低",
+      "reason": "国内AI在网络安全漏洞挖掘领域的应用案例，属关注级动态。",
+      "tags": [
+        "国产AI",
+        "网络安全",
+        "漏洞挖掘"
+      ],
+      "url": "https://www.leiphone.com/category/industrynews/8qiyf3o3uvV8ol10.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 05:03:00",
+      "impact_score": 105.0
+    },
+    {
+      "index": 13,
+      "title": "国产AI音乐年末杀回全球第一",
+      "summary": "12月22日消息，国产AI音乐产品年末杀回全球第一，用户用其将AI圈全年热点制作成专辑，展示国产AI音乐生成能力达到全球领先水平。",
+      "importance": "低",
+      "reason": "国产AI音乐产品表现突出，属关注级产品动态。",
+      "tags": [
+        "AI音乐",
+        "国产AI",
+        "全球第一"
+      ],
+      "url": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html",
+      "source": "AI科技评论",
+      "original_pub_date": "2026-12-22 03:13:00",
+      "impact_score": 105.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot",
+      "summary": "12月22日消息，美国国会通过限制对华AI芯片出口的《出口管制现代化法案》，引发全球半导体股抛售，中国威胁报复，特朗普将就此会晤艾森科特。",
+      "importance": "高",
+      "reason": "美国国会通过重大对华AI芯片出口管制立法，直接冲击全球半导体市场并引发中美贸易紧张，属于重大政策与法规。",
+      "tags": [
+        "出口管制",
+        "芯片",
+        "美国国会",
+        "中美关系"
+      ],
+      "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+      "source": "ZDNet AI",
+      "original_pub_date": "2026-12-21 19:42:34",
+      "impact_score": 375.0
+    },
+    {
+      "index": 2,
+      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+      "summary": "12月22日消息，美国两党议员投票支持全面管制对华AI芯片出口，此举被视为对特朗普政府处理英伟达事件方式的批评，立法获跨党派支持。",
+      "importance": "高",
+      "reason": "美国立法机构以两党共识推动对华AI芯片出口全面管制，是对特朗普政府政策的重大制衡，属于重大政策与法规。",
+      "tags": [
+        "出口管制",
+        "AI芯片",
+        "美国国会",
+        "英伟达"
+      ],
+      "url": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash",
+      "source": "The Information",
+      "original_pub_date": "2026-12-21 22:04:10",
+      "impact_score": 366.0
+    },
+    {
+      "index": 3,
+      "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "summary": "12月22日消息，美国众议院一致通过聚焦中国的《出口管制现代化法案》并送交特朗普总统签署，该法案此前已获参议院通过，包含多项AI出口管制条款。",
+      "importance": "高",
+      "reason": "美国众议院一致通过AI出口管制法案并送交总统签署，立法进程进入最后阶段，属于重大政策与法规。",
+      "tags": [
+        "出口管制",
+        "AI法案",
+        "美国众议院",
+        "特朗普"
+      ],
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-21 19:30:00",
+      "impact_score": 366.0
+    },
+    {
+      "index": 4,
+      "title": "Senate Passes Legislation to Tighten Chip Export Controls",
+      "summary": "12月22日消息，美国参议院通过《出口管制现代化法案》，收紧对先进AI芯片及芯片制造设备的出口管制，要求出口芯片具备位置追踪功能以阻止中国获取关键技术。",
+      "importance": "高",
+      "reason": "美国参议院通过收紧AI芯片出口管制的立法，要求芯片具备位置追踪功能，属于重大政策与法规。",
+      "tags": [
+        "出口管制",
+        "AI芯片",
+        "美国参议院",
+        "位置追踪"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-21 19:00:00",
+      "impact_score": 366.0
+    },
+    {
+      "index": 5,
+      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+      "summary": "12月22日消息，Anthropic发布Claude Opus 5.6和Sonnet 5.6两款新模型，并附加密码学使用限制，公司称此前六周训练暂停不适用于此次发布。",
+      "importance": "高",
+      "reason": "Anthropic发布旗舰级新模型Opus 5.6和Sonnet 5.6，属于重大产品发布。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型发布",
+        "Opus",
+        "Sonnet"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-22 08:02:32",
+      "impact_score": 337.5
+    },
+    {
+      "index": 6,
+      "title": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+      "summary": "12月22日消息，Anthropic发布Claude Opus 5.6和Sonnet 5.6更新版核心模型，限制其他开发者用其训练自有模型，Opus 5.6增强视觉与空间能力，引发开发者反弹。",
+      "importance": "高",
+      "reason": "Anthropic发布核心模型更新并附加开发者使用限制，引发行业争议，属于重大产品发布。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型发布",
+        "开发者限制"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-21 12:00:00",
+      "impact_score": 244.5
+    },
+    {
+      "index": 7,
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "12月22日消息，Anthropic推出Claude Opus 5.6和Sonnet 5.6两款新模型，定位为日常编程与专业工作的更智能模型，但限制模型协助AI研究引发争议。",
+      "importance": "高",
+      "reason": "Anthropic发布新模型并限制AI研究用途，引发学术界和开发者争议，属于重大产品发布与伦理争议。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型发布",
+        "AI研究限制"
+      ],
+      "url": "https://arxiv.org/abs/2612.31769",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-22 05:00:00",
+      "impact_score": 200.0
+    },
+    {
+      "index": 8,
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "12月22日消息，Anthropic发布Sonnet和Opus新模型，增强3D空间能力，两款模型定价与此前发布的模型保持一致。",
+      "importance": "高",
+      "reason": "Anthropic发布增强3D能力的新模型，属于重大产品发布。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型发布",
+        "3D能力"
+      ],
+      "url": "https://arxiv.org/abs/2612.31834",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-22 05:00:00",
+      "impact_score": 200.0
+    },
+    {
+      "index": 9,
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "summary": "12月22日消息，Claude Opus 5.6和Sonnet 5.6在亚马逊Bedrock及AWS上的Claude平台上线，开发者可开始构建应用。",
+      "importance": "中",
+      "reason": "Anthropic新模型在AWS平台上线，属于重要商业动态与产品发布。",
+      "tags": [
+        "Anthropic",
+        "AWS",
+        "Bedrock",
+        "模型上线"
+      ],
+      "url": "https://arxiv.org/abs/2612.31936",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-22 05:00:00",
+      "impact_score": 200.0
+    },
+    {
+      "index": 10,
+      "title": "Dronemaker Quantum Systems Extends Round to Hit $11 Billion Value on Path to IPO",
+      "summary": "12月22日消息，无人机初创公司Quantum Systems扩大7月融资轮，估值达110亿美元，较去年底融资后估值增长逾两倍，正推进IPO。",
+      "importance": "中",
+      "reason": "欧洲无人机公司估值达110亿美元并推进IPO，属于重大商业动态。",
+      "tags": [
+        "Quantum Systems",
+        "无人机",
+        "融资",
+        "IPO",
+        "估值"
+      ],
+      "url": "https://arxiv.org/abs/2612.31884",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-22 05:00:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 11,
+      "title": "SAP in Talks to Buy Pigment in Biggest Deal Under CEO Klein",
+      "summary": "12月22日消息，SAP正就收购法国AI企业软件初创公司Pigment进行独家谈判，后者10月融资估值23亿美元，此交易为CEO克莱因任内最大并购。",
+      "importance": "中",
+      "reason": "SAP洽谈收购AI企业软件公司Pigment，属于重大商业动态与并购。",
+      "tags": [
+        "SAP",
+        "Pigment",
+        "并购",
+        "AI软件"
+      ],
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "source": "Amazon AWS AI",
+      "original_pub_date": "2026-12-21 19:58:28",
+      "impact_score": 195.0
+    },
+    {
+      "index": 12,
+      "title": "Exclusive: OpenAI Hires More Top Communications Staff From Uber",
+      "summary": "12月22日消息，OpenAI从Uber挖走至少两名高级传播员工，此前已聘请前Uber总裁Jill Hazelbaker担任首席企业事务官，持续扩充传播团队。",
+      "importance": "中",
+      "reason": "OpenAI从Uber大规模挖角传播高管，属于重要商业动态与人事变动。",
+      "tags": [
+        "OpenAI",
+        "Uber",
+        "人事",
+        "传播"
+      ],
+      "url": "https://arxiv.org/abs/2612.31555",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-22 05:00:00",
+      "impact_score": 185.0
+    },
+    {
+      "index": 13,
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "summary": "12月22日消息，印度非营利组织要求竞争监管机构阻止Meta在WhatsApp上线Muse，除非允许竞争对手AI助手接入，Muse上线数日即面临反垄断挑战。",
+      "importance": "中",
+      "reason": "Meta的Muse在印度面临反垄断投诉，涉及AI助手市场竞争，属于重大政策与法规及商业动态。",
+      "tags": [
+        "Meta",
+        "Muse",
+        "WhatsApp",
+        "反垄断",
+        "印度"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-22 15:25:02",
+      "impact_score": 180.0
+    },
+    {
+      "index": 14,
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "12月22日消息，微软CEO纳德拉发文抨击AI实验室制造网络安全危机并从中获利，称其不仅制造问题还靠自身制造的危机赚钱。",
+      "importance": "中",
+      "reason": "微软CEO公开批评AI实验室制造网络安全危机并牟利，属于重要行业动态与安全伦理争议。",
+      "tags": [
+        "微软",
+        "纳德拉",
+        "网络安全",
+        "AI伦理"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-22 12:50:32",
+      "impact_score": 180.0
+    },
+    {
+      "index": 15,
+      "title": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
+      "summary": "12月22日消息，OpenAI宣布允许部分客户付费访问其最先进模型GPT-Ada，该模型被认为是循环Transformer技术的典型代表，预示未来前沿AI发布方向。",
+      "importance": "中",
+      "reason": "OpenAI发布GPT-Ada付费访问计划，涉及前沿模型与新技术路线，属于重大产品发布。",
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "循环Transformer",
+        "前沿模型"
+      ],
+      "url": "https://www.theinformation.com/briefings/openai-hires-top-communications-staff-uber",
+      "source": "The Information",
+      "original_pub_date": "2026-12-21 20:25:15",
+      "impact_score": 178.0
+    },
+    {
+      "index": 16,
+      "title": "What US chip export controls will mean for Nvidia and the world",
+      "summary": "12月22日消息，美国大规模芯片出口管制立法可能动摇荷兰、日本和韩国等美国盟友关系，对英伟达及全球半导体供应链产生深远影响。",
+      "importance": "中",
+      "reason": "分析美国芯片出口管制对英伟达及全球盟友的影响，属于重大政策与法规的延伸分析。",
+      "tags": [
+        "出口管制",
+        "英伟达",
+        "芯片",
+        "盟友关系"
+      ],
+      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-22 00:55:14",
+      "impact_score": 165.0
+    },
+    {
+      "index": 17,
+      "title": "Chip stocks fall on US export curbs",
+      "summary": "12月22日消息，美国通过出口管制立法后芯片股下跌，该立法可能重新点燃华盛顿与北京之间的贸易紧张局势。",
+      "importance": "中",
+      "reason": "美国出口管制立法引发芯片股下跌和贸易紧张，属于重大政策与法规的市场影响。",
+      "tags": [
+        "出口管制",
+        "芯片股",
+        "中美贸易"
+      ],
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-21 21:55:48",
+      "impact_score": 158.0
+    }
+  ],
+  "summary": "今日从170条原始信息中精选出13条国内动态和17条国际动态，其中11条为高重要性。 重点关注：DeepSeek将首次向普通用户收费，美参议院通过最严AI芯片出口管制法案；逆矩阵发布自研芯片设计框架PhysisSilicon；德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计。",
+  "statistics": {
+    "raw_domestic": 24,
+    "raw_international": 146,
+    "raw_total": 170,
+    "final_domestic": 13,
+    "final_international": 17
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月22日消息，DeepSeek宣布将首次向普通用户收费但非包月模式，同时美参议院通过史上最严AI芯片出口管制法案，中方回应坚决反对，阿里字节腾讯推动缩减与三星SK海力士内存芯片合同。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月22日消息，逆矩阵发布基于世界模型的递归自我改进芯片设计框架PhysisSilicon，20小时AI迭代对标20年行业进展，瞄准半导体器件设计与仿真难题。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月22日消息，杭州德睿智药发布结构预测模型InteraFold-2.1，在FoldBench抗体抗原评测中预测成功率达81.10%，较第二名高出9.15个百分点，并披露四类药物五个自研项目阶段性成果。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月22日消息，支付宝上线AI福利社，联合HappyWan、千问AI、Kimi、智谱等首批AI厂商，为用户提供AI视频、编程、办公等领域的产品优惠，涵盖免费体验、首购优惠和限时福利。",
+      "importance": "中"
+    },
+    {
+      "index": 5,
+      "summary": "12月22日消息，地平线与象形机器人签署战略合作协议，基于征程6系列芯片共同推进L4级低速无人车平台升级，以算力底座加全栈算法深度协同加快多场景规模化商业应用。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月22日消息，美国国会通过限制对华AI芯片出口的《出口管制现代化法案》，引发全球半导体股抛售，中国威胁报复，特朗普将就此会晤艾森科特。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月22日消息，美国两党议员投票支持全面管制对华AI芯片出口，此举被视为对特朗普政府处理英伟达事件方式的批评，立法获跨党派支持。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月22日消息，美国众议院一致通过聚焦中国的《出口管制现代化法案》并送交特朗普总统签署，该法案此前已获参议院通过，包含多项AI出口管制条款。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月22日消息，美国参议院通过《出口管制现代化法案》，收紧对先进AI芯片及芯片制造设备的出口管制，要求出口芯片具备位置追踪功能以阻止中国获取关键技术。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月22日消息，Anthropic发布Claude Opus 5.6和Sonnet 5.6两款新模型，并附加密码学使用限制，公司称此前六周训练暂停不适用于此次发布。",
+      "importance": "高"
+    }
+  ]
+}
