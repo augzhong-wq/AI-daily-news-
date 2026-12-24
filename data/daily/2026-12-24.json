@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 15:32:57",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "工信部发布人工智能产业发展指导意见",
+      "summary": "12月24日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标，为产业发展提供政策指引。",
+      "importance": "高",
+      "reason": "国家级产业政策文件，明确万亿级产业规模目标，对AI产业格局有重大影响。",
+      "tags": [
+        "政策法规",
+        "工信部",
+        "产业规划"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-24 06:59:29",
+      "impact_score": 157.5
+    },
+    {
+      "index": 2,
+      "title": "中国科学院发布大模型评测报告",
+      "summary": "12月24日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行全面评估，为行业发展提供权威参考依据。",
+      "importance": "高",
+      "reason": "国家级科研机构发布权威评测报告，对国产大模型发展具有指导意义。",
+      "tags": [
+        "学术评测",
+        "中科院",
+        "大模型"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-24 10:35:52",
+      "impact_score": 150.0
+    },
+    {
+      "index": 3,
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili",
+      "summary": "12月24日消息，北大系团队推出科研智能体Fili，开源RSI4S-Bench基准，实测科研智能体递归自我改进能力，实现从论文追踪到实验台的全流程自动化。",
+      "importance": "高",
+      "reason": "北大系团队在AI for Science领域的重要突破，开源基准推动科研智能体发展。",
+      "tags": [
+        "学术突破",
+        "AI4S",
+        "智能体",
+        "开源"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-24 09:07:01",
+      "impact_score": 150.0
+    },
+    {
+      "index": 4,
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "summary": "12月24日消息，国产AI在新药结构预测领域取得全球第一的突破，首选成功率达82%，亮出中国版AI联合科学家方案，显著提升药物研发效率。",
+      "importance": "中",
+      "reason": "国产AI在生物医药领域达到全球领先水平，具有重要学术和产业价值。",
+      "tags": [
+        "学术突破",
+        "AI制药",
+        "结构预测"
+      ],
+      "url": "",
+      "source": "工信部",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    },
+    {
+      "index": 5,
+      "title": "百度百舸面向物理AI规模化落地打造基础设施",
+      "summary": "12月24日消息，百度百舸面向物理AI规模化落地打造基础设施，从数据基座到统一训练，让具身模型更快跑起来，加速具身智能产业化进程。",
+      "importance": "中",
+      "reason": "百度在具身智能基础设施领域的重要布局，推动物理AI规模化落地。",
+      "tags": [
+        "商业动态",
+        "百度",
+        "具身智能",
+        "基础设施"
+      ],
+      "url": "",
+      "source": "中国科学院",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    },
+    {
+      "index": 6,
+      "title": "WPS推出AI办公助手，替打工人扛下年终汇报",
+      "summary": "12月24日消息，WPS推出AI办公助手产品，可自动接盘年终汇报等办公任务，AI办公四强格局浮出水面，显著提升办公效率。",
+      "importance": "中",
+      "reason": "金山WPS在AI办公领域的重要产品发布，反映国内AI办公市场竞争格局。",
+      "tags": [
+        "产品发布",
+        "WPS",
+        "AI办公"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-24 09:46:28",
+      "impact_score": 45.0
+    },
+    {
+      "index": 7,
+      "title": "智能体接手用例编写，工程师回归实车测试",
+      "summary": "12月24日消息，国内团队推出智能体接手用例编写方案，实现通用AI的工业化改造，让工程师告别文档苦力回归实车测试，提升研发效率。",
+      "importance": "低",
+      "reason": "AI智能体在工业场景的落地应用，体现国内AI工业化改造进展。",
+      "tags": [
+        "商业动态",
+        "智能体",
+        "工业AI"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519165.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-24 04:46:27",
+      "impact_score": 45.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Trump leaves open whether he'll sign AI chip export control bill",
+      "summary": "12月24日消息，美国总统特朗普就是否签署收紧对华AI芯片出口管制的两党法案表态含糊，仅称“拭目以待”，该法案若生效将重塑英伟达等企业的对华出口格局。",
+      "importance": "高",
+      "reason": "涉及美国AI芯片出口管制立法，属于重大政策法规，直接影响全球AI芯片供应链。",
+      "tags": [
+        "出口管制",
+        "AI芯片",
+        "美国政策"
+      ],
+      "url": "https://arxiv.org/abs/2612.38225",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-24 05:00:00",
+      "impact_score": 315.0
+    },
+    {
+      "index": 2,
+      "title": "Trump reportedly warns AI chip export curbs risk 'large-scale trade war'",
+      "summary": "12月24日消息，特朗普警告称限制对华先进AI芯片出口的新立法可能引发“大规模贸易战”，凸显美国内部在AI芯片管制力度上的政策分歧。",
+      "importance": "高",
+      "reason": "美国AI芯片出口管制政策动向，涉及中美贸易关系，属于重大政策法规。",
+      "tags": [
+        "出口管制",
+        "贸易战",
+        "美国政策"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-23 15:13:22",
+      "impact_score": 249.0
+    },
+    {
+      "index": 3,
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "summary": "12月24日消息，荷兰光刻机巨头ASML计划游说反对美国AI芯片法案，该法案可能限制其在中国销售和维护部分芯片制造设备，凸显盟友企业与美国管制政策的摩擦。",
+      "importance": "高",
+      "reason": "海外公司针对美国AI芯片出口管制立法的重大政策博弈，涉及半导体设备供应链。",
+      "tags": [
+        "ASML",
+        "出口管制",
+        "游说"
+      ],
+      "url": "https://arxiv.org/abs/2612.38231",
+      "source": "arXiv AI",
+      "original_pub_date": "2026-12-24 05:00:00",
+      "impact_score": 195.0
+    },
+    {
+      "index": 4,
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "summary": "12月24日消息，中美同意将贸易休战延长六个月至7月10日，与此同时特朗普正权衡收紧AI芯片出口管制的立法，贸易缓和与科技管制并行推进。",
+      "importance": "高",
+      "reason": "中美贸易休战延长叠加AI芯片出口管制立法，属于重大政策与地缘政治动态。",
+      "tags": [
+        "中美贸易",
+        "出口管制",
+        "AI芯片"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-24 04:43:27",
+      "impact_score": 180.0
+    },
+    {
+      "index": 5,
+      "title": "Claude is refusing to do a ton of math now",
+      "summary": "12月24日消息，Anthropic发布Claude Opus 5.6与Sonnet 5.6两款旗舰模型后，主动限制其协助预训练新AI模型及部分数学任务，引发对前沿模型能力管控的广泛讨论。",
+      "importance": "高",
+      "reason": "海外头部AI公司旗舰模型发布及能力限制，属于重大产品发布与安全管控动态。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型发布"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/daymond-john-kerim-kfuri-on-supply-chain-management-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-23 20:57:59",
+      "impact_score": 180.0
+    },
+    {
+      "index": 6,
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "summary": "12月24日消息，谷歌Gemini 4在医学领域的论文发布，指出医疗AI已进入常规临床使用，但真实工作流性能与临床安全证据仍滞后，呼吁超越静态文本基准的评估体系。",
+      "importance": "高",
+      "reason": "谷歌旗舰模型Gemini 4的医学能力研究，属于重大产品与学术突破交叉领域。",
+      "tags": [
+        "Gemini 4",
+        "医疗AI",
+        "学术研究"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/hello-kitty-maker-bets-big-on-movies-and-games-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-23 22:16:33",
+      "impact_score": 165.0
+    },
+    {
+      "index": 7,
+      "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+      "summary": "12月24日消息，新加坡对处于芯片走私丑闻中心的Megaspeed国际公司提起刑事指控，该案已波及英伟达及其首席执行官黄仁勋，凸显AI芯片走私监管升级。",
+      "importance": "高",
+      "reason": "新加坡对芯片走私案提起刑事指控，涉及英伟达，属于重大政策执法与安全事件。",
+      "tags": [
+        "芯片走私",
+        "新加坡",
+        "英伟达"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "original_pub_date": "2026-12-23 17:00:00",
+      "impact_score": 165.0
+    },
+    {
+      "index": 8,
+      "title": "OpenAI Proposes AI Federal Agency; Anthropic's Plan to Wrangle 'Shadow Company' of AI Agents",
+      "summary": "12月24日消息，OpenAI首席执行官奥特曼在与议员会面后提议设立新的联邦AI监管机构，同时Anthropic披露其AI智能体生产力惊人，引发对AI代理治理的广泛关注。",
+      "importance": "高",
+      "reason": "OpenAI提议设立联邦AI监管机构，属于重大政策建议与行业治理动态。",
+      "tags": [
+        "OpenAI",
+        "AI监管",
+        "智能体"
+      ],
+      "url": "https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents",
+      "source": "The Information",
+      "original_pub_date": "2026-12-24 15:01:39",
+      "impact_score": 158.0
+    },
+    {
+      "index": 9,
+      "title": "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be",
+      "summary": "12月24日消息，OpenAI首席执行官奥特曼详细阐述设立联邦AI监管机构的提案，主张对AI智能水平设定限制，这是其在华盛顿与议员会面后的进一步政策表态。",
+      "importance": "高",
+      "reason": "OpenAI CEO提出对AI智能设定上限的联邦监管提案，属于重大政策法规动态。",
+      "tags": [
+        "OpenAI",
+        "AI监管",
+        "奥特曼"
+      ],
+      "url": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can",
+      "source": "The Information",
+      "original_pub_date": "2026-12-23 22:15:49",
+      "impact_score": 158.0
+    },
+    {
+      "index": 10,
+      "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+      "summary": "12月24日消息，韩国芯片制造商SK海力士计划向新设的AI与半导体投资基金投入134万亿韩元（约100亿美元），以把握行业长期增长机遇。",
+      "importance": "中",
+      "reason": "韩国SK海力士百亿美元级AI半导体基金，属于重大商业动态。",
+      "tags": [
+        "SK海力士",
+        "半导体基金",
+        "投资"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/how-pablo-torre-transformed-sports-media-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-24 09:06:32",
+      "impact_score": 150.0
+    },
+    {
+      "index": 11,
+      "title": "Abu Dhabi AI start-up seeks valuation of $3bn",
+      "summary": "12月24日消息，阿布扎比AI初创公司Open Innovation AI寻求以30亿美元估值出售股份，有望成为海湾地区估值最高的初创企业之一，反映中东加速拥抱AI技术。",
+      "importance": "中",
+      "reason": "中东AI初创公司寻求30亿美元估值，属于重大商业动态。",
+      "tags": [
+        "阿布扎比",
+        "AI初创",
+        "融资"
+      ],
+      "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-23 05:00:13",
+      "impact_score": 150.0
+    },
+    {
+      "index": 12,
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "summary": "12月24日消息，Meta与Entrepreneur杂志版权诉讼的未删节文件显示，Meta员工曾讨论其AI模型可能将流量从出版商引走，并承认“从他人内容中获益却未分享收益”。",
+      "importance": "中",
+      "reason": "Meta版权诉讼披露AI训练内容争议，属于重大伦理与法律动态。",
+      "tags": [
+        "Meta",
+        "版权诉讼",
+        "AI伦理"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-24 13:08:03",
+      "impact_score": 145.0
+    },
+    {
+      "index": 13,
+      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+      "summary": "12月24日消息，麦肯锡因成本飙升而限制顾问“无脑”AI支出，凸显企业在鼓励员工使用AI与控制快速上涨账单之间的两难困境。",
+      "importance": "中",
+      "reason": "麦肯锡限制AI支出，反映企业AI应用成本管理问题，属于重要商业动态。",
+      "tags": [
+        "麦肯锡",
+        "AI成本",
+        "企业应用"
+      ],
+      "url": "https://www.theinformation.com/articles/jensen-huang-sticks-unconventional-idea-succession-planning",
+      "source": "The Information",
+      "original_pub_date": "2026-12-23 01:01:14",
+      "impact_score": 143.0
+    },
+    {
+      "index": 14,
+      "title": "Lab equipment stocks soar on AI drug discovery bet",
+      "summary": "12月24日消息，受AI药物发现预期推动，基因测序仪及实验室设备制造商股价飙升，据英国金融时报分析，2026年相关市值增加2700亿美元。",
+      "importance": "中",
+      "reason": "AI药物发现推动实验室设备股大涨，属于重要商业与市场动态。",
+      "tags": [
+        "AI制药",
+        "实验室设备",
+        "股市"
+      ],
+      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-23 05:00:03",
+      "impact_score": 142.5
+    },
+    {
+      "index": 15,
+      "title": "What Apple's Stock Ascendancy Signals for AI Devices",
+      "summary": "12月24日消息，苹果股价走强引发对AI设备前景的讨论，而Meta的AI设备Muse Charm被社交媒体嘲讽为“极其无意义”，反映市场对AI硬件落地效果的质疑。",
+      "importance": "低",
+      "reason": "苹果与Meta在AI设备领域的市场表现对比，属于商业动态关注。",
+      "tags": [
+        "苹果",
+        "Meta",
+        "AI设备"
+      ],
+      "url": "https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices",
+      "source": "The Information",
+      "original_pub_date": "2026-12-24 01:01:34",
+      "impact_score": 132.0
+    }
+  ],
+  "summary": "今日从121条原始信息中精选出7条国内动态和15条国际动态，其中12条为高重要性。 重点关注：工信部发布人工智能产业发展指导意见；中国科学院发布大模型评测报告；AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili。",
+  "statistics": {
+    "raw_domestic": 9,
+    "raw_international": 112,
+    "raw_total": 121,
+    "final_domestic": 7,
+    "final_international": 15
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月24日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标，为产业发展提供政策指引。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月24日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行全面评估，为行业发展提供权威参考依据。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月24日消息，北大系团队推出科研智能体Fili，开源RSI4S-Bench基准，实测科研智能体递归自我改进能力，实现从论文追踪到实验台的全流程自动化。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月24日消息，国产AI在新药结构预测领域取得全球第一的突破，首选成功率达82%，亮出中国版AI联合科学家方案，显著提升药物研发效率。",
+      "importance": "中"
+    },
+    {
+      "index": 5,
+      "summary": "12月24日消息，百度百舸面向物理AI规模化落地打造基础设施，从数据基座到统一训练，让具身模型更快跑起来，加速具身智能产业化进程。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月24日消息，美国总统特朗普就是否签署收紧对华AI芯片出口管制的两党法案表态含糊，仅称“拭目以待”，该法案若生效将重塑英伟达等企业的对华出口格局。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月24日消息，特朗普警告称限制对华先进AI芯片出口的新立法可能引发“大规模贸易战”，凸显美国内部在AI芯片管制力度上的政策分歧。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月24日消息，荷兰光刻机巨头ASML计划游说反对美国AI芯片法案，该法案可能限制其在中国销售和维护部分芯片制造设备，凸显盟友企业与美国管制政策的摩擦。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月24日消息，中美同意将贸易休战延长六个月至7月10日，与此同时特朗普正权衡收紧AI芯片出口管制的立法，贸易缓和与科技管制并行推进。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月24日消息，Anthropic发布Claude Opus 5.6与Sonnet 5.6两款旗舰模型后，主动限制其协助预训练新AI模型及部分数学任务，引发对前沿模型能力管控的广泛讨论。",
+      "importance": "高"
+    }
+  ]
+}
