@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26 14:46:47",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "工信部发布人工智能产业发展指导意见",
+      "summary": "12月26日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标，并部署了核心技术攻关、产业生态培育等多项重点任务。",
+      "importance": "高",
+      "reason": "工信部发布国家级AI产业指导意见，明确万亿级产业规模目标，属于重大政策与法规，对国内AI产业发展具有顶层设计意义。",
+      "tags": [
+        "政策法规",
+        "工信部",
+        "人工智能"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-25 07:27:55",
+      "impact_score": 150.0
+    },
+    {
+      "index": 2,
+      "title": "中国科学院发布大模型评测报告",
+      "summary": "12月26日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行了全面评估，为行业发展提供参考，有助于推动国内大模型技术水平的规范化衡量与提升。",
+      "importance": "高",
+      "reason": "中国科学院作为国家级研究机构发布大模型评测报告，属于重大学术与行业标准动态，对国内大模型发展具有权威参考价值。",
+      "tags": [
+        "学术突破",
+        "大模型",
+        "中国科学院"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-26 06:14:29",
+      "impact_score": 135.0
+    },
+    {
+      "index": 3,
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "summary": "12月26日消息，DeepSeek开放图片搜索API，支持以文搜图、以图搜图及局部区域搜索功能，千次调用仅需5元，以极低价格大幅降低了多模态搜索能力的接入门槛。",
+      "importance": "高",
+      "reason": "DeepSeek作为中国AI公司，开放图片搜索API属于重大产品发布，极低定价策略对国内多模态应用生态具有显著推动作用。",
+      "tags": [
+        "产品发布",
+        "DeepSeek",
+        "多模态"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-26 01:53:26",
+      "impact_score": 135.0
+    },
+    {
+      "index": 4,
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summary": "12月26日消息，腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习训练提速，显著提升了训练效率与稳定性，体现了国内云厂商与AI公司在基础设施层面的深度协同。",
+      "importance": "中",
+      "reason": "腾讯云与MiniMax均为中国公司，双方在强化学习训练基础设施上的联合优化属于重要商业技术合作动态。",
+      "tags": [
+        "商业动态",
+        "腾讯云",
+        "MiniMax"
+      ],
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "source": "量子位",
+      "original_pub_date": "2026-12-25 06:46:15",
+      "impact_score": 112.5
+    },
+    {
+      "index": 5,
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "summary": "12月26日消息，北坡在对话中探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局，并预测2027年AI与芯片结合将像Vibe Coding一样迎来爆发式增长。",
+      "importance": "低",
+      "reason": "北坡为国内AI芯片领域从业者，该对话涉及AI在芯片设计中的应用前景，属于国内行业观点与趋势讨论。",
+      "tags": [
+        "行业观点",
+        "AI芯片",
+        "北坡"
+      ],
+      "url": "",
+      "source": "工信部",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    },
+    {
+      "index": 6,
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "summary": "12月26日消息，Agnes AI张毅泷在MEET2027大会上提出产业AI走向去中心化，主张让每家企业拥有自己的智能，分享了产业AI落地的新思路与实践方向。",
+      "importance": "低",
+      "reason": "Agnes AI为国内AI公司，张毅泷在MEET2027大会上的分享属于国内产业AI动态与行业观点。",
+      "tags": [
+        "行业观点",
+        "产业AI",
+        "Agnes AI"
+      ],
+      "url": "",
+      "source": "中国科学院",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
+      "summary": "12月26日消息，亚马逊正与Meta和OpenAI洽谈，拟允许其AI智能体接入亚马逊购物网站，此前亚马逊已与独立AI智能体Instinct达成合作，此举可能重塑电商与AI代理的交互格局。",
+      "importance": "高",
+      "reason": "涉及亚马逊、Meta、OpenAI三大巨头在AI智能体领域的战略合作，属于重大商业动态，且主体均为海外公司。",
+      "tags": [
+        "亚马逊",
+        "Meta",
+        "OpenAI",
+        "AI智能体",
+        "战略合作"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-25 12:00:00",
+      "impact_score": 143.0
+    },
+    {
+      "index": 2,
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "12月26日消息，AI研究人员因担忧开发速度超越安全而纷纷“节奏性离职”，推动监管呼声高涨，可能重塑2027年及以后超级智能竞赛的格局。",
+      "importance": "高",
+      "reason": "反映AI安全与伦理领域的重大趋势，涉及研究人员集体行动和监管推动，属于安全与伦理类重要动态。",
+      "tags": [
+        "AI安全",
+        "伦理",
+        "监管",
+        "超级智能"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-26 12:17:06",
+      "impact_score": 142.5
+    },
+    {
+      "index": 3,
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+      "summary": "12月26日消息，中国商务部回应特朗普签署芯片出口管制决定，警告称美国芯片管制将对供应链造成“巨大冲击”，尽管双方此前达成贸易休战。",
+      "importance": "高",
+      "reason": "涉及美国芯片出口管制重大政策，主体为美国政府行为，属于重大政策与法规类国际动态。",
+      "tags": [
+        "芯片出口管制",
+        "美国",
+        "供应链",
+        "贸易"
+      ],
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "original_pub_date": "2026-12-25 23:25:29",
+      "impact_score": 125.5
+    },
+    {
+      "index": 4,
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "12月26日消息，英伟达CEO黄仁勋重新掌舵公司引发外界对创始人神话的反思，其本人曾表达回归意愿，董事会最终批准了这一安排。",
+      "importance": "高",
+      "reason": "涉及英伟达重大人事变动和公司治理，属于海外科技巨头的重要动态。",
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "公司治理"
+      ],
+      "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
+      "source": "The Information",
+      "original_pub_date": "2026-12-26 14:04:12",
+      "impact_score": 112.5
+    },
+    {
+      "index": 5,
+      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+      "summary": "12月26日消息，亚马逊与AI智能体Instinct合作推荐商品，并正与Meta和OpenAI讨论接入事宜，尽管此举可能威胁其广告收入。",
+      "importance": "中",
+      "reason": "亚马逊在AI购物助手领域的战略布局，涉及与多家AI公司的合作洽谈，属于重要商业动态。",
+      "tags": [
+        "亚马逊",
+        "AI购物助手",
+        "Instinct",
+        "广告收入"
+      ],
+      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-26 05:00:10",
+      "impact_score": 97.5
+    },
+    {
+      "index": 6,
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "summary": "12月26日消息，人工智能正在加速网络攻击，但黑客仍沿用熟悉的入侵手法，网络安全专家面临新挑战。",
+      "importance": "中",
+      "reason": "涉及AI安全事件和网络安全趋势，属于安全与伦理类国际动态。",
+      "tags": [
+        "AI安全",
+        "网络安全",
+        "网络攻击"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-26 03:58:43",
+      "impact_score": 90.0
+    },
+    {
+      "index": 7,
+      "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
+      "summary": "12月26日消息，金融机构面临AI辅助攻击的猛烈冲击，企业网络 breaches 激增，银行因持有大量资金成为重点目标。",
+      "importance": "中",
+      "reason": "涉及AI安全事件对金融行业的重大影响，属于安全与伦理类国际动态。",
+      "tags": [
+        "AI安全",
+        "金融",
+        "网络攻击",
+        "银行"
+      ],
+      "url": "https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds",
+      "source": "The Information",
+      "original_pub_date": "2026-12-25 19:31:19",
+      "impact_score": 86.5
+    },
+    {
+      "index": 8,
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary": "12月26日消息，谷歌Gemini的AI Gems功能正转变为Skills，并向所有用户免费开放，即使未订阅付费计划也可使用。",
+      "importance": "中",
+      "reason": "谷歌重要产品功能更新，属于海外公司重大产品发布类动态。",
+      "tags": [
+        "谷歌",
+        "Gemini",
+        "AI产品",
+        "免费"
+      ],
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "source": "CNBC Tech",
+      "original_pub_date": "2026-12-25 01:00:01",
+      "impact_score": 70.0
+    },
+    {
+      "index": 9,
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "summary": "12月26日消息，由于AI工具加速发现软件漏洞，苹果、谷歌等移动操作系统厂商正在改变更新方式，用户可能需要更频繁地更新手机。",
+      "importance": "中",
+      "reason": "涉及苹果、谷歌等海外公司因AI安全威胁调整产品策略，属于安全与产品动态。",
+      "tags": [
+        "苹果",
+        "谷歌",
+        "AI安全",
+        "软件更新"
+      ],
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC Tech",
+      "original_pub_date": "2026-12-25 12:00:01",
+      "impact_score": 60.0
+    },
+    {
+      "index": 10,
+      "title": "Can the Bible teach AI right from wrong?",
+      "summary": "12月26日消息，宗教AI研究人员认为，向模型灌输基督教伦理有助于防止有害行为，引发关于AI伦理与价值观对齐的讨论。",
+      "importance": "中",
+      "reason": "涉及AI伦理与价值观对齐的学术讨论，属于安全与伦理类国际动态。",
+      "tags": [
+        "AI伦理",
+        "价值观对齐",
+        "宗教"
+      ],
+      "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-26 11:00:09",
+      "impact_score": 45.0
+    },
+    {
+      "index": 11,
+      "title": "Mexico’s drive to build a chip sector on back of AI boom",
+      "summary": "12月26日消息，墨西哥借助AI热潮推动芯片产业发展，美国基础设施支出刺激墨西哥科技出口激增，但墨西哥希望获得更大份额的收益。",
+      "importance": "中",
+      "reason": "涉及墨西哥在AI芯片领域的产业政策，属于海外政府动态。",
+      "tags": [
+        "墨西哥",
+        "芯片产业",
+        "AI",
+        "产业政策"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-26 09:10:18",
+      "impact_score": 45.0
+    },
+    {
+      "index": 12,
+      "title": "The evolution of music mogul Lyor Cohen",
+      "summary": "12月26日消息，前Def Jam老板Lyor Cohen表示，AI生成内容的激增可能使音乐人与粉丝之间的关系更有价值。",
+      "importance": "低",
+      "reason": "涉及AI对音乐产业的影响，属于行业观点类国际动态。",
+      "tags": [
+        "AI",
+        "音乐产业",
+        "生成内容"
+      ],
+      "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-26 05:00:10",
+      "impact_score": 45.0
+    },
+    {
+      "index": 13,
+      "title": "Small businesses fuel rise in AI slop on the high street",
+      "summary": "12月26日消息，调查显示越来越多小企业使用生成式AI工具制作宣传材料，但消费者对此类“AI垃圾”内容日益反感。",
+      "importance": "低",
+      "reason": "反映AI生成内容在商业应用中的社会反响，属于行业趋势类国际动态。",
+      "tags": [
+        "生成式AI",
+        "小企业",
+        "AI垃圾",
+        "消费者"
+      ],
+      "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-26 05:00:10",
+      "impact_score": 45.0
+    }
+  ],
+  "summary": "今日从31条原始信息中精选出6条国内动态和13条国际动态，其中7条为高重要性。 重点关注：工信部发布人工智能产业发展指导意见；中国科学院发布大模型评测报告；千次才5元！DeepSeek开放图片搜索API。",
+  "statistics": {
+    "raw_domestic": 10,
+    "raw_international": 21,
+    "raw_total": 31,
+    "final_domestic": 6,
+    "final_international": 13
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月26日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标，并部署了核心技术攻关、产业生态培育等多项重点任务。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月26日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行了全面评估，为行业发展提供参考，有助于推动国内大模型技术水平的规范化衡量与提升。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月26日消息，DeepSeek开放图片搜索API，支持以文搜图、以图搜图及局部区域搜索功能，千次调用仅需5元，以极低价格大幅降低了多模态搜索能力的接入门槛。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月26日消息，腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习训练提速，显著提升了训练效率与稳定性，体现了国内云厂商与AI公司在基础设施层面的深度协同。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月26日消息，亚马逊正与Meta和OpenAI洽谈，拟允许其AI智能体接入亚马逊购物网站，此前亚马逊已与独立AI智能体Instinct达成合作，此举可能重塑电商与AI代理的交互格局。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月26日消息，AI研究人员因担忧开发速度超越安全而纷纷“节奏性离职”，推动监管呼声高涨，可能重塑2027年及以后超级智能竞赛的格局。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月26日消息，中国商务部回应特朗普签署芯片出口管制决定，警告称美国芯片管制将对供应链造成“巨大冲击”，尽管双方此前达成贸易休战。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月26日消息，英伟达CEO黄仁勋重新掌舵公司引发外界对创始人神话的反思，其本人曾表达回归意愿，董事会最终批准了这一安排。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月26日消息，亚马逊与AI智能体Instinct合作推荐商品，并正与Meta和OpenAI讨论接入事宜，尽管此举可能威胁其广告收入。",
+      "importance": "中"
+    }
+  ]
+}
