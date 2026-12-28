@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28 18:47:51",
+  "domestic": [
+    {
+      "index": 1,
+      "title": "工信部发布人工智能产业发展指导意见",
+      "summary": "12月28日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标。",
+      "importance": "高",
+      "reason": "工信部发布国家级AI产业指导意见，明确万亿级产业规模目标，属于重大政策与法规，对国内AI产业发展具有顶层设计意义。",
+      "tags": [
+        "政策法规",
+        "工信部",
+        "人工智能",
+        "产业规划"
+      ],
+      "url": "",
+      "source": "工信部",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    },
+    {
+      "index": 2,
+      "title": "中国科学院发布大模型评测报告",
+      "summary": "12月28日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行了全面评估，为行业发展提供参考。",
+      "importance": "中",
+      "reason": "中国科学院作为国家级研究机构发布大模型评测报告，属于重大学术与行业标准动态，对国产大模型发展具有参考价值。",
+      "tags": [
+        "学术研究",
+        "大模型",
+        "评测报告",
+        "中国科学院"
+      ],
+      "url": "",
+      "source": "中国科学院",
+      "original_pub_date": "",
+      "impact_score": 105.0
+    }
+  ],
+  "international": [
+    {
+      "index": 1,
+      "title": "Trump will not sign China export controls bill but says it will become law",
+      "summary": "12月28日消息，美国总统特朗普拒绝签署一项限制中国获取先进AI芯片的出口管制法案，但表示将允许该法案自动成为法律，并称该立法对美国关系具有破坏性。",
+      "importance": "高",
+      "reason": "重大政策与法规：美国总统对AI芯片出口管制法案的立场直接影响全球AI芯片供应链和中美科技竞争格局。",
+      "tags": [
+        "出口管制",
+        "AI芯片",
+        "美国政策"
+      ],
+      "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-28 05:00:11",
+      "impact_score": 240.0
+    },
+    {
+      "index": 2,
+      "title": "OpenAI's rocky road to IPO",
+      "summary": "12月28日消息，OpenAI正筹备IPO，投资者认为该公司需大幅提升营收才能支撑可能超过万亿美元的估值，其上市之路面临严峻的财务挑战。",
+      "importance": "高",
+      "reason": "重大商业动态：OpenAI作为全球AI领军企业，其IPO进程和估值逻辑对整个AI产业资本市场具有风向标意义。",
+      "tags": [
+        "OpenAI",
+        "IPO",
+        "估值"
+      ],
+      "url": "https://www.theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave",
+      "source": "The Information",
+      "original_pub_date": "2026-12-28 15:00:59",
+      "impact_score": 210.0
+    },
+    {
+      "index": 3,
+      "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
+      "summary": "12月28日消息，Anthropic在完成创纪录的IPO后，作为上市公司将在2027年面临销售业绩和AI安全方面的更严格审查，市场对其商业化能力高度关注。",
+      "importance": "高",
+      "reason": "重大商业动态与安全伦理：Anthropic上市后的表现和AI安全审查将影响整个行业对AI公司治理和商业模式的判断。",
+      "tags": [
+        "Anthropic",
+        "IPO",
+        "AI安全"
+      ],
+      "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-28 15:46:07",
+      "impact_score": 165.0
+    },
+    {
+      "index": 4,
+      "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
+      "summary": "12月28日消息，Anthropic以安全为由限制其最新模型功能，此举引发部分专注AI安全的研究人员不满，一些人甚至转向其他AI服务提供商。",
+      "importance": "高",
+      "reason": "安全与伦理：Anthropic的安全决策引发内部及行业争议，反映了AI安全与模型能力之间的深层矛盾。",
+      "tags": [
+        "Anthropic",
+        "AI安全",
+        "伦理争议"
+      ],
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trades-that-defined-2026-video",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-28 14:39:26",
+      "impact_score": 165.0
+    },
+    {
+      "index": 5,
+      "title": "France's Mistral AI Says It Was Hit by Cyberattack in November",
+      "summary": "12月28日消息，法国AI初创公司Mistral AI披露其在11月遭遇网络安全事件，部分沙盒环境受到影响，具体损失和攻击来源尚未公布。",
+      "importance": "高",
+      "reason": "安全与伦理：欧洲领先AI公司遭受网络攻击，凸显AI企业面临的安全威胁和基础设施脆弱性。",
+      "tags": [
+        "Mistral AI",
+        "网络安全",
+        "法国"
+      ],
+      "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+      "source": "The Information",
+      "original_pub_date": "2026-12-28 08:11:45",
+      "impact_score": 160.0
+    },
+    {
+      "index": 6,
+      "title": "Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave",
+      "summary": "12月28日消息，AI云服务商CoreWeave股价年内下跌20%，市场信心减弱，分析认为微软或私募股权机构可能考虑收购该公司，其估值或已具备吸引力。",
+      "importance": "中",
+      "reason": "重大商业动态：CoreWeave作为AI数据中心扩张的代表性企业，其潜在收购交易将影响AI基础设施竞争格局。",
+      "tags": [
+        "CoreWeave",
+        "收购",
+        "AI基础设施"
+      ],
+      "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "source": "Financial Times Tech",
+      "original_pub_date": "2026-12-27 23:35:47",
+      "impact_score": 150.0
+    },
+    {
+      "index": 7,
+      "title": "Quantum Computing Threat Offers Thales Years of Hardware Demand",
+      "summary": "12月28日消息，法国防务公司泰雷兹预计将从企业升级加密系统以应对量子计算威胁的数十亿美元支出浪潮中受益，量子安全需求将带来多年硬件订单。",
+      "importance": "中",
+      "reason": "重大商业动态：量子计算对加密的威胁正转化为实际商业需求，泰雷兹的预期反映了AI与量子安全交叉领域的市场机遇。",
+      "tags": [
+        "泰雷兹",
+        "量子计算",
+        "网络安全"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "original_pub_date": "2026-12-28 15:13:10",
+      "impact_score": 145.0
+    },
+    {
+      "index": 8,
+      "title": "Fluidstack's Messy Race to Build AI Data Centers",
+      "summary": "12月28日消息，曾助力谷歌推广自研AI芯片的云服务商Fluidstack在AI数据中心建设竞赛中与多方合作出现裂痕，其大规模数据中心园区合作关系正在瓦解。",
+      "importance": "中",
+      "reason": "重大商业动态：Fluidstack与谷歌AI芯片生态的关联及其合作破裂，反映了AI数据中心建设热潮中的运营风险和供应链挑战。",
+      "tags": [
+        "Fluidstack",
+        "AI数据中心",
+        "谷歌"
+      ],
+      "url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
+      "source": "The Information",
+      "original_pub_date": "2026-12-27 20:42:41",
+      "impact_score": 145.0
+    },
+    {
+      "index": 9,
+      "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+      "summary": "12月28日消息，日本川崎重工负责人表示，人形机器人对制造业的变革能力远未确定，不应指望人形机器人承担常规工厂工作，引发行业对机器人落地路径的讨论。",
+      "importance": "中",
+      "reason": "重大商业动态：日本机器人巨头对人形机器人前景的谨慎表态，对全球AI机器人产业的投资预期和技术路线具有参考价值。",
+      "tags": [
+        "川崎重工",
+        "人形机器人",
+        "制造业"
+      ],
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-28 12:02:01",
+      "impact_score": 142.5
+    },
+    {
+      "index": 10,
+      "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "summary": "12月28日消息，市场预计日本股市将在2027年延续涨势，政府政策支持和债券收益率压力缓解将推动涨幅从少数AI相关股票扩展至更广泛板块。",
+      "importance": "中",
+      "reason": "重大商业动态：日本AI相关股票的市场表现和宏观政策环境，反映了亚太地区AI产业资本市场的整体趋势。",
+      "tags": [
+        "日本股市",
+        "AI投资",
+        "宏观经济"
+      ],
+      "url": "https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks",
+      "source": "The Information",
+      "original_pub_date": "2026-12-28 15:01:24",
+      "impact_score": 132.0
+    },
+    {
+      "index": 11,
+      "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+      "summary": "12月28日消息，Marquette Associates投资策略师警告称，市场低估了AI融资风险，借贷成本上升和资本支出减弱可能拖累经济增长与消费。",
+      "importance": "中",
+      "reason": "重大商业动态：对AI投资过热风险的警示，涉及全球AI资本市场的系统性风险评估。",
+      "tags": [
+        "AI投资",
+        "融资风险",
+        "市场分析"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-28 05:15:00",
+      "impact_score": 127.5
+    },
+    {
+      "index": 12,
+      "title": "Cow monitoring and a 'chief vibes officer': how companies are embracing AI",
+      "summary": "12月28日消息，全球企业在2026年纷纷展示AI应用成果，从奶牛健康监测到设立首席氛围官，AI技术正加速渗透各行各业并重塑企业运营模式。",
+      "importance": "低",
+      "reason": "重大商业动态：企业AI应用普及的年度回顾，反映了AI商业化落地的广泛趋势。",
+      "tags": [
+        "企业AI",
+        "商业化",
+        "行业应用"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+      "source": "Bloomberg Technology",
+      "original_pub_date": "2026-12-28 03:49:15",
+      "impact_score": 127.5
+    }
+  ],
+  "summary": "今日从52条原始信息中精选出2条国内动态和12条国际动态，其中6条为高重要性。 重点关注：工信部发布人工智能产业发展指导意见；Trump will not sign China export controls bill but says it will become law；OpenAI's rocky road to IPO。",
+  "statistics": {
+    "raw_domestic": 2,
+    "raw_international": 50,
+    "raw_total": 52,
+    "final_domestic": 2,
+    "final_international": 12
+  },
+  "domestic_brief": [
+    {
+      "index": 1,
+      "summary": "12月28日消息，工业和信息化部发布《关于促进人工智能产业高质量发展的指导意见》，提出到2027年人工智能核心产业规模超过万亿元的目标。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月28日消息，中国科学院发布国产大模型能力评测报告，对主流大模型在多个维度进行了全面评估，为行业发展提供参考。",
+      "importance": "中"
+    }
+  ],
+  "international_brief": [
+    {
+      "index": 1,
+      "summary": "12月28日消息，美国总统特朗普拒绝签署一项限制中国获取先进AI芯片的出口管制法案，但表示将允许该法案自动成为法律，并称该立法对美国关系具有破坏性。",
+      "importance": "高"
+    },
+    {
+      "index": 2,
+      "summary": "12月28日消息，OpenAI正筹备IPO，投资者认为该公司需大幅提升营收才能支撑可能超过万亿美元的估值，其上市之路面临严峻的财务挑战。",
+      "importance": "高"
+    },
+    {
+      "index": 3,
+      "summary": "12月28日消息，Anthropic在完成创纪录的IPO后，作为上市公司将在2027年面临销售业绩和AI安全方面的更严格审查，市场对其商业化能力高度关注。",
+      "importance": "高"
+    },
+    {
+      "index": 4,
+      "summary": "12月28日消息，Anthropic以安全为由限制其最新模型功能，此举引发部分专注AI安全的研究人员不满，一些人甚至转向其他AI服务提供商。",
+      "importance": "高"
+    },
+    {
+      "index": 5,
+      "summary": "12月28日消息，法国AI初创公司Mistral AI披露其在11月遭遇网络安全事件，部分沙盒环境受到影响，具体损失和攻击来源尚未公布。",
+      "importance": "高"
+    }
+  ]
+}
